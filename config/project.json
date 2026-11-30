@@ -2622,11 +2622,11 @@
               "title": "Source to Pay Procurement Software: What It Covers and How to Evaluate It",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "writing",
+              "status": "ad-hoc-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 1,
+              "revision_count": 2,
               "primary_keyword": "source to pay procurement software",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -2645,13 +2645,18 @@
                   "stage": "writing",
                   "ts": "2026-11-27T12:54:55.840Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "ad-hoc-review",
+                  "ts": "2026-11-30T06:44:07.284Z",
+                  "by": "m-5jitd"
                 }
               ],
-              "last_updated": "2026-11-27T12:54:55.840Z",
-              "last_updated_by": "m-72umx",
+              "last_updated": "2026-11-30T06:44:07.284Z",
+              "last_updated_by": "m-5jitd",
               "deliverable_ext": "html",
-              "return_to_stage": "ad-hoc-review",
-              "last_upload": "2026-11-27T11:10:12.225Z",
+              "return_to_stage": null,
+              "last_upload": "2026-11-30T06:44:07.284Z",
               "last_upload_by": "m-5jitd",
               "seo": {
                 "meta_title": "Source to Pay Procurement Software: What It Covers",
