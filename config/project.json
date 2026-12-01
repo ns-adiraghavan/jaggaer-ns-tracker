@@ -2678,7 +2678,7 @@
               "title": "Source to Pay Procurement Software: What It Covers and How to Evaluate It",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ad-hoc-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -2706,10 +2706,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-11-30T06:44:07.284Z",
                   "by": "m-5jitd"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-01T11:22:47.634Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-11-30T06:44:07.284Z",
-              "last_updated_by": "m-5jitd",
+              "last_updated": "2026-12-01T11:22:47.634Z",
+              "last_updated_by": "m-72umx",
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-11-30T06:44:07.284Z",
@@ -13792,6 +13797,14 @@
         "verdict": "needs-revision",
         "body": "need few thing to be checked - interlinks , banners copy , and if we can mention the adoption rate of the software by diffrent industry or by role it will be usefull for the reader",
         "ts": "2026-11-27T12:54:55.835Z",
+        "stage": "ad-hoc-review"
+      },
+      {
+        "id": "fb-7giasn",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-01T11:22:47.631Z",
         "stage": "ad-hoc-review"
       }
     ],
