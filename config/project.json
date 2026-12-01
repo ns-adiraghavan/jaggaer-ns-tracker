@@ -2615,7 +2615,7 @@
               "title": "Supply Chain Risk Management: Steps, Supplier Risk and Solutions",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ad-hoc-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -2643,10 +2643,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-01T06:38:37.687Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-01T11:08:49.139Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-01T06:38:37.682Z",
-              "last_updated_by": "m-e10nz",
+              "last_updated": "2026-12-01T11:08:49.139Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supply_Chain_Risk_Management_Refresh.pdf",
@@ -13769,6 +13774,14 @@
         "verdict": "needs-revision",
         "body": "check",
         "ts": "2026-11-27T12:50:46.583Z",
+        "stage": "ad-hoc-review"
+      },
+      {
+        "id": "fb-ff3rcc",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-01T11:08:49.134Z",
         "stage": "ad-hoc-review"
       }
     ],
