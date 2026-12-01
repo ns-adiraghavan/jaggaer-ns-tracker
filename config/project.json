@@ -6041,7 +6041,7 @@
               "title": "Purchase Order Management: Process, Software and Best Practices",
               "format": "Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -6085,6 +6085,11 @@
                   "stage": "approved",
                   "ts": "2026-11-02T14:36:36.021Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-01T10:17:01.110Z",
+                  "by": "m-14bwv"
                 }
               ],
               "seo": {
@@ -6093,6 +6098,13 @@
                 "slug": "",
                 "updated_at": "2026-10-30T11:28:50.324Z",
                 "updated_by": "m-5jitd"
+              },
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-11-23",
+                "live_url": "https://www.jaggaer.com/blog/purchase-order-management-in-2027",
+                "performance_data": "",
+                "updated_at": "2026-12-01T10:17:01.109Z"
               }
             },
             {
