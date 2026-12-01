@@ -2524,7 +2524,7 @@
               "title": "AI Guardrails for Procurement: Permissions and Human Approval",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -2567,6 +2567,11 @@
                   "stage": "approved",
                   "ts": "2026-11-27T12:09:55.423Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-01T10:17:59.906Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-11-27T12:09:55.423Z",
@@ -2591,7 +2596,14 @@
                 "updated_at": "2026-11-18T07:40:26.836Z",
                 "updated_by": "orlagh"
               },
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-01",
+                "live_url": "https://www.jaggaer.com/blog/ai-guardrails-for-procurement",
+                "performance_data": "",
+                "updated_at": "2026-12-01T10:17:59.906Z"
+              }
             },
             {
               "id": "piece-ozdqfo",
