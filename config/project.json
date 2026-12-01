@@ -2869,7 +2869,7 @@
               "title": "Agentic AI in Procurement: The Complete Guide",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ad-hoc-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -2888,10 +2888,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-11-26T11:50:23.739Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-01T11:23:41.177Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-11-26T11:50:23.739Z",
-              "last_updated_by": "m-e10nz",
+              "last_updated": "2026-12-01T11:23:41.177Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Agentic_AI_in_Procurement_Guide (2).pdf",
@@ -13823,6 +13828,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-11-27T15:00:51.747Z",
+        "stage": "ad-hoc-review"
+      }
+    ],
+    "piece-0eovt0": [
+      {
+        "id": "fb-fg0glo",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-01T11:23:41.175Z",
         "stage": "ad-hoc-review"
       }
     ]
