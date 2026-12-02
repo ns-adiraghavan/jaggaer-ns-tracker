@@ -3484,8 +3484,17 @@
                   "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-02T23:11:59.390Z",
-              "last_updated_by": "m-pifrn"
+              "last_updated": "2026-12-02T23:12:01.576Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer_SEO_Brief_US_Tariffs_Direct_Procurement_2027.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-dciy8y/brief/Jaggaer_SEO_Brief_US_Tariffs_Direct_Procurement_2027.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-02T23:12:01.576Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-02T23:12:01.576Z"
             }
           ]
         }
