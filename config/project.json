@@ -2511,7 +2511,7 @@
               "title": "Off-Contract Buying in Higher Education: How Guided Buying Helps",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -2534,6 +2534,11 @@
                   "stage": "approved",
                   "ts": "2026-11-24T15:55:42.593Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-02T21:17:32.026Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-11-24T15:55:42.593Z",
@@ -2558,7 +2563,14 @@
                 "updated_at": "2026-11-17T11:50:48.721Z",
                 "updated_by": "m-5jitd"
               },
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "publishing": {
+                "published_by": "Visnja on behalf of Prashanth",
+                "launch_date": "2026-12-02",
+                "live_url": "https://www.jaggaer.com/blog/off-contract-buying-in-higher-education",
+                "performance_data": "",
+                "updated_at": "2026-12-02T21:17:32.026Z"
+              }
             },
             {
               "id": "piece-cw32cc",
