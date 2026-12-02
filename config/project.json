@@ -1685,7 +1685,7 @@
               "title": "What Is SRM? Supplier Relationship Management Meaning, Process and  Benefits",
               "format": "Ad-Hoc Article",
               "assignee": "m-72umx",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -1718,6 +1718,11 @@
                   "stage": "approved",
                   "ts": "2026-12-01T10:39:14.949Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-02T10:47:10.953Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-01T10:39:14.949Z",
@@ -1739,7 +1744,14 @@
               "return_to_stage": null,
               "last_upload": "2026-11-30T11:33:33.136Z",
               "last_upload_by": "jason",
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-02",
+                "live_url": "https://www.jaggaer.com/blog/complete-guide-srm",
+                "performance_data": "",
+                "updated_at": "2026-12-02T10:47:10.952Z"
+              }
             },
             {
               "id": "piece-fh8mc8",
