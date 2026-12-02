@@ -2439,7 +2439,7 @@
               "title": "MRO Spend Analysis with AI: How Manufacturers Control Indirect Spend",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -2472,6 +2472,11 @@
                   "stage": "approved",
                   "ts": "2026-11-25T12:31:42.374Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-02T19:02:30.416Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-11-25T12:31:42.374Z",
@@ -2492,7 +2497,14 @@
               "return_to_stage": null,
               "last_upload": "2026-11-25T09:09:33.564Z",
               "last_upload_by": "jason",
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "publishing": {
+                "published_by": "Visnja on behalf of Prashanth",
+                "launch_date": "2026-12-02",
+                "live_url": "https://www.jaggaer.com/blog/mro-spend-analysis-with-ai",
+                "performance_data": "",
+                "updated_at": "2026-12-02T19:02:30.416Z"
+              }
             },
             {
               "id": "piece-c46xog",
