@@ -2820,7 +2820,7 @@
               "title": "Category Management Tools for Procurement: A Practical Guide",
               "format": "Ad-Hoc Article",
               "assignee": "m-72umx",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -2843,6 +2843,11 @@
                   "stage": "approved",
                   "ts": "2026-12-01T11:24:13.064Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-02T11:50:59.378Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-01T11:24:13.064Z",
@@ -2879,7 +2884,14 @@
                 "updated_at": "2026-11-26T11:11:35.504Z",
                 "updated_by": "orlagh"
               },
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "publishing": {
+                "published_by": "Prashanth S",
+                "launch_date": "2026-12-02",
+                "live_url": "https://www.jaggaer.com/blog/category-management-tools-dashboards",
+                "performance_data": "",
+                "updated_at": "2026-12-02T11:50:59.378Z"
+              }
             },
             {
               "id": "piece-0eovt0",
