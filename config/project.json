@@ -3304,6 +3304,38 @@
               ],
               "last_updated": "2026-11-26T13:30:53.303Z",
               "last_updated_by": "m-14bwv"
+            },
+            {
+              "id": "piece-l3buxh",
+              "title": "12 Procurement Trends for 2027, Backed by the Latest CPO Surveys",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "procurement trends",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-02T11:43:47.993Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-02T11:43:51.101Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer_SEO_Brief_Procurement_Trends_2027.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-l3buxh/brief/Jaggaer_SEO_Brief_Procurement_Trends_2027.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-02T11:43:51.101Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-02T11:43:51.101Z"
             }
           ]
         }
