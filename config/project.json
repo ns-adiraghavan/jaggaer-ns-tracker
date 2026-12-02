@@ -3339,6 +3339,29 @@
               ],
               "last_updated": "2026-12-02T11:43:47.993Z",
               "last_updated_by": "m-pifrn"
+            },
+            {
+              "id": "piece-1mrfs7",
+              "title": "2027 Procurement Compliance Calendar: 8 Deadlines EU, UK and US Buyers Need on File",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "procurement compliance",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-02T12:09:38.059Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-02T12:09:38.059Z",
+              "last_updated_by": "m-pifrn"
             }
           ]
         }
