@@ -3471,6 +3471,29 @@
                 }
               ],
               "brief_last_updated": "2026-12-02T23:12:01.576Z"
+            },
+            {
+              "id": "piece-ud68i8",
+              "title": "Germany's 2027 E-Invoicing Mandate: What Buyers and Suppliers",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "germany e-invoicing",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-02T23:13:34.572Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-02T23:13:34.572Z",
+              "last_updated_by": "m-pifrn"
             }
           ]
         }
