@@ -3463,6 +3463,29 @@
               ],
               "last_updated": "2026-12-02T22:40:40.694Z",
               "last_updated_by": "m-pifrn"
+            },
+            {
+              "id": "piece-dciy8y",
+              "title": "US Tariffs and Direct Procurement in 2027: What to Recalculate",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "tariffs direct procurement",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-02T23:11:59.390Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-02T23:11:59.390Z",
+              "last_updated_by": "m-pifrn"
             }
           ]
         }
