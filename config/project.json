@@ -3428,8 +3428,17 @@
                   "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-02T22:05:37.969Z",
-              "last_updated_by": "m-pifrn"
+              "last_updated": "2026-12-02T22:05:40.803Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer_SEO_Brief_Germany_E-Invoicing_Mandate.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-u13jgk/brief/Jaggaer_SEO_Brief_Germany_E-Invoicing_Mandate.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-02T22:05:40.803Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-02T22:05:40.803Z"
             }
           ]
         }
