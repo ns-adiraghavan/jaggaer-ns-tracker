@@ -3439,6 +3439,39 @@
                 }
               ],
               "brief_last_updated": "2026-12-02T22:05:40.803Z"
+            },
+            {
+              "id": "piece-v0vlvz",
+              "title": "US Tariffs and Direct Procurement in 2027: What to Recalculate",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 1,
+              "schedule_month": "month-1",
+              "revision_count": 0,
+              "primary_keyword": "",
+              "geography": "all",
+              "notes": "https://www.jaggaer.com/blog/us-tariffs-direct-procurement-2026",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-02T22:40:40.694Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-02T22:40:43.926Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer_SEO_Brief_US_Tariffs_Direct_Procurement_2027.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-v0vlvz/brief/Jaggaer_SEO_Brief_US_Tariffs_Direct_Procurement_2027.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-02T22:40:43.926Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-02T22:40:43.926Z"
             }
           ]
         }
