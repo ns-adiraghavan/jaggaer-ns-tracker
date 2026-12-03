@@ -14113,6 +14113,18 @@
         "ts": "2026-12-01T11:24:13.061Z",
         "stage": "ad-hoc-review"
       }
+    ],
+    "piece-ag518l": [
+      {
+        "id": "ann-6wv0q9",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "Cut \"contract management\" keyword density from about 5% to about 3%. It appears in almost every heading and many sentences.",
+        "ts": "2026-12-03T07:58:05.456Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 2
+      }
     ]
   },
   "build_with_claude": [
