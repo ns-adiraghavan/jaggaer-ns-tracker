@@ -3750,6 +3750,29 @@
                 }
               ],
               "brief_last_updated": "2026-12-03T10:18:59.494Z"
+            },
+            {
+              "id": "piece-lj9jk2",
+              "title": "7 Agentic AI Use Cases in Procurement That Can Survive 2027",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "agentic ai in procurement",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-03T16:23:52.833Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-03T16:23:52.833Z",
+              "last_updated_by": "m-pifrn"
             }
           ]
         }
