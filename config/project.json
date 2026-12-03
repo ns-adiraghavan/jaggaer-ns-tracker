@@ -14534,6 +14534,16 @@
         "annotation": true,
         "section": "¶54 — \"Building a Vendor Scorecard (With a Reus…\"",
         "revision": 1
+      },
+      {
+        "id": "ann-vprj0q",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Remove 7 steps of procurement FAQ",
+        "ts": "2026-12-03T18:14:09.340Z",
+        "annotation": true,
+        "section": "¶56 — \"Frequently Asked Questions…\"",
+        "revision": 1
       }
     ]
   },
