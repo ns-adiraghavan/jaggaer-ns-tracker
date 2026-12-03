@@ -3375,7 +3375,14 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-12-03T13:45:51.516Z",
-              "last_upload_by": "m-5jitd"
+              "last_upload_by": "m-5jitd",
+              "seo": {
+                "meta_title": "15 Procurement KPIs to Report in 2027 (With Formulas)",
+                "meta_description": "15 procurement KPIs for 2027, each with a formula, who asks for it and a sourced benchmark,\ngrouped by cost, process, risk and AI value.",
+                "slug": "blog-important-areas-to-track-procurement-metrics",
+                "updated_at": "2026-12-03T13:47:17.786Z",
+                "updated_by": "m-5jitd"
+              }
             },
             {
               "id": "piece-7tvab1",
