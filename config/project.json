@@ -6448,8 +6448,8 @@
               "return_to_stage": null,
               "last_upload": "2026-10-07T08:11:05.386Z",
               "last_upload_by": "jason",
-              "last_updated": "2026-11-13T13:27:22.746Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-03T18:14:34.638Z",
+              "last_updated_by": "m-pifrn",
               "status_history": [
                 {
                   "stage": "marketing-review",
@@ -6464,7 +6464,16 @@
                 "updated_at": "2026-10-07T08:12:46.300Z",
                 "updated_by": "jason"
               },
-              "review_owner": "m-pifrn"
+              "review_owner": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer_SEO_Brief_Vendor_Selection_Process.pdf",
+                  "path": "content/month-1/p3-seo/p3-seo-w5/p3-seo-vendor-selection-process-a-step-by-step-guide-for-procuremen/brief/Jaggaer_SEO_Brief_Vendor_Selection_Process.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-03T18:14:34.638Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-03T18:14:34.638Z"
             },
             {
               "id": "p3-seo-cpg-tail-spend-optimization-sector-cuts-for-public-sector-cp",
