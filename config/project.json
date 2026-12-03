@@ -3771,8 +3771,17 @@
                   "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-03T16:23:52.833Z",
-              "last_updated_by": "m-pifrn"
+              "last_updated": "2026-12-03T16:23:55.200Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer_SEO_Brief_Agentic_AI_Procurement_Use_Cases.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-lj9jk2/brief/Jaggaer_SEO_Brief_Agentic_AI_Procurement_Use_Cases.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-03T16:23:55.200Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-03T16:23:55.200Z"
             }
           ]
         }
