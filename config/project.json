@@ -3600,6 +3600,29 @@
                 }
               ],
               "brief_last_updated": "2026-12-03T10:14:19.638Z"
+            },
+            {
+              "id": "piece-wcqzne",
+              "title": "Supplier Diversity Statistics for 2027",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "supplier diversity statistics",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-03T10:16:59.930Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-03T10:16:59.930Z",
+              "last_updated_by": "m-14bwv"
             }
           ]
         }
