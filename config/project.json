@@ -14124,6 +14124,16 @@
         "annotation": true,
         "section": "General",
         "revision": 2
+      },
+      {
+        "id": "ann-yn6mlr",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "\"Gartner's 2025 reports expects 40%…\" (grammar)\n\"JAI, Jaggaer' native AI…\" (typo, with no \"s\" in the possessive)\n\"JAI helps in extracting key terms… extracted automatically from any contract\" (ungrammatical)\n\"Jaggaer was named Leader\" (missing \"a\")",
+        "ts": "2026-12-03T07:58:17.633Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 2
       }
     ]
   },
