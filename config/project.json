@@ -2663,7 +2663,7 @@
               "title": "Supply Chain Risk Management: Steps, Supplier Risk and Solutions",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -2696,6 +2696,11 @@
                   "stage": "approved",
                   "ts": "2026-12-01T11:08:49.139Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-03T11:28:10.456Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-01T11:08:49.139Z",
@@ -2719,6 +2724,13 @@
                 "slug": "blog-supply-chain-risk-management",
                 "updated_at": "2026-11-26T10:17:59.056Z",
                 "updated_by": "m-e10nz"
+              },
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-03",
+                "live_url": "https://www.jaggaer.com/blog/supply-chain-risk-management",
+                "performance_data": "",
+                "updated_at": "2026-12-03T11:28:10.456Z"
               }
             },
             {
