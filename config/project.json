@@ -3621,7 +3621,39 @@
                   "by": "m-14bwv"
                 }
               ],
-              "last_updated": "2026-12-03T10:16:59.930Z",
+              "last_updated": "2026-12-03T10:17:03.454Z",
+              "last_updated_by": "m-14bwv",
+              "brief_files": [
+                {
+                  "filename": "JAGGAER_SEO_Brief_Supplier_Diversity_Statistics_2027_Rebuild.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-wcqzne/brief/JAGGAER_SEO_Brief_Supplier_Diversity_Statistics_2027_Rebuild.pdf",
+                  "uploaded_by": "m-14bwv",
+                  "uploaded_at": "2026-12-03T10:17:03.454Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-03T10:17:03.454Z"
+            },
+            {
+              "id": "piece-lz8974",
+              "title": "CLM Software: 8 Key Features and How to Choose One",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "clm software",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-03T10:17:45.375Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-03T10:17:45.375Z",
               "last_updated_by": "m-14bwv"
             }
           ]
