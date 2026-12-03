@@ -14524,6 +14524,16 @@
         "annotation": true,
         "section": "¶54 — \"Building a Vendor Scorecard (With a Reus…\"",
         "revision": 1
+      },
+      {
+        "id": "ann-zggzop",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Add a pre-award checklist of 8-10 items, or take \"checklist\" out of the heading.",
+        "ts": "2026-12-03T18:13:48.742Z",
+        "annotation": true,
+        "section": "¶54 — \"Building a Vendor Scorecard (With a Reus…\"",
+        "revision": 1
       }
     ]
   },
