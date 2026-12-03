@@ -14514,6 +14514,16 @@
         "annotation": true,
         "section": "¶72 — \"01\n        \n          Step 1 of 7¶58Iden…\"",
         "revision": 1
+      },
+      {
+        "id": "ann-z9k8s3",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Vendor Scorecard & Reusable Checklist",
+        "ts": "2026-12-03T18:12:40.097Z",
+        "annotation": true,
+        "section": "¶54 — \"Building a Vendor Scorecard (With a Reus…\"",
+        "revision": 1
       }
     ]
   },
