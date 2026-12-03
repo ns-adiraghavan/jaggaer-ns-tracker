@@ -3341,11 +3341,11 @@
               "title": "15 Procurement KPIs to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ad-hoc-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "procurement kpis",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3354,10 +3354,15 @@
                   "stage": "not-started",
                   "ts": "2026-11-26T10:28:26.865Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ad-hoc-review",
+                  "ts": "2026-12-03T13:45:51.516Z",
+                  "by": "m-5jitd"
                 }
               ],
-              "last_updated": "2026-11-26T10:28:30.107Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-03T13:45:51.516Z",
+              "last_updated_by": "m-5jitd",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Procurement_KPIs_2027_Refresh.pdf",
@@ -3366,7 +3371,11 @@
                   "uploaded_at": "2026-11-26T10:28:30.107Z"
                 }
               ],
-              "brief_last_updated": "2026-11-26T10:28:30.107Z"
+              "brief_last_updated": "2026-11-26T10:28:30.107Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "last_upload": "2026-12-03T13:45:51.516Z",
+              "last_upload_by": "m-5jitd"
             },
             {
               "id": "piece-7tvab1",
