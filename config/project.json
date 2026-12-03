@@ -3295,7 +3295,14 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-12-03T12:55:29.239Z",
-              "last_upload_by": "m-e10nz"
+              "last_upload_by": "m-e10nz",
+              "seo": {
+                "meta_title": "Public Procurement Trends: 6 Changes for 2027 (UK, US, EU)",
+                "meta_description": "Public procurement trends for 2027: 6 UK, US and EU changes with legal status, key dates, scope and the actions buyers should take now, plus a summary table.",
+                "slug": "blog-public-procurement-trends",
+                "updated_at": "2026-12-03T12:57:04.734Z",
+                "updated_by": "m-e10nz"
+              }
             },
             {
               "id": "piece-421j8g",
