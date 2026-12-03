@@ -14134,6 +14134,16 @@
         "annotation": true,
         "section": "General",
         "revision": 2
+      },
+      {
+        "id": "ann-3aegg5",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "FAQ section is missing",
+        "ts": "2026-12-03T07:59:11.778Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 2
       }
     ]
   },
