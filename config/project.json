@@ -14504,6 +14504,16 @@
         "annotation": true,
         "section": "¶1 — \"The vendor selection process has seven s…\"",
         "revision": 1
+      },
+      {
+        "id": "ann-c8yz3k",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Make the step headings verb phrases. Keep \"vendor screening process\" in step 2, and change step 6 to something like \"Verify compliance and financial stability\".",
+        "ts": "2026-12-03T18:11:51.788Z",
+        "annotation": true,
+        "section": "¶72 — \"01\n        \n          Step 1 of 7¶58Iden…\"",
+        "revision": 1
       }
     ]
   },
