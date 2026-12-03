@@ -3261,11 +3261,11 @@
               "title": "Public Procurement in 2027: 6 Changes for UK, US and EU Buyers",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ad-hoc-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "public procurement trends",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3274,10 +3274,15 @@
                   "stage": "not-started",
                   "ts": "2026-11-26T10:25:47.496Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ad-hoc-review",
+                  "ts": "2026-12-03T12:55:29.239Z",
+                  "by": "m-e10nz"
                 }
               ],
-              "last_updated": "2026-11-26T10:26:06.146Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-03T12:55:29.239Z",
+              "last_updated_by": "m-e10nz",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Public_Procurement_Trends_2027.pdf",
@@ -3286,7 +3291,11 @@
                   "uploaded_at": "2026-11-26T10:26:06.146Z"
                 }
               ],
-              "brief_last_updated": "2026-11-26T10:26:06.146Z"
+              "brief_last_updated": "2026-11-26T10:26:06.146Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "last_upload": "2026-12-03T12:55:29.239Z",
+              "last_upload_by": "m-e10nz"
             },
             {
               "id": "piece-421j8g",
