@@ -6293,8 +6293,8 @@
               "return_to_stage": null,
               "last_upload": "2026-10-06T12:02:45.276Z",
               "last_upload_by": "m-5jitd",
-              "last_updated": "2026-11-24T11:39:55.359Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-03T17:06:33.338Z",
+              "last_updated_by": "m-pifrn",
               "status_history": [
                 {
                   "stage": "marketing-review",
@@ -6314,7 +6314,16 @@
                 "updated_at": "2026-10-06T12:03:17.184Z",
                 "updated_by": "m-5jitd"
               },
-              "review_owner": "m-pifrn"
+              "review_owner": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer_SEO_Brief_Procurement_vs_Purchasing.pdf",
+                  "path": "content/month-1/p3-seo/p3-seo-w5/p3-seo-procurement-vs-purchasing-what-s-the-difference-and-why-it-m/brief/Jaggaer_SEO_Brief_Procurement_vs_Purchasing.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-03T17:06:33.338Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-03T17:06:33.338Z"
             },
             {
               "id": "p3-seo-top-procurement-software-alternatives-to-ariba-and-coupa",
