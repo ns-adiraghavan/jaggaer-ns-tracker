@@ -7836,7 +7836,7 @@
               "title": "Contract Management in 2027: Best Practices, AI and Automation",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7865,10 +7865,15 @@
                   "stage": "marketing-review",
                   "ts": "2026-12-02T12:56:01.699Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-03T07:59:44.219Z",
+                  "by": "m-14bwv"
                 }
               ],
-              "last_updated": "2026-12-02T12:56:01.699Z",
-              "last_updated_by": "jason",
+              "last_updated": "2026-12-03T07:59:44.219Z",
+              "last_updated_by": "m-14bwv",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Contract_Management_Refresh.pdf",
@@ -14144,6 +14149,14 @@
         "annotation": true,
         "section": "General",
         "revision": 2
+      },
+      {
+        "id": "fb-gbidlh",
+        "author": "m-14bwv",
+        "verdict": "approved",
+        "body": "Check comments",
+        "ts": "2026-12-03T07:59:44.215Z",
+        "stage": "marketing-review"
       }
     ]
   },
