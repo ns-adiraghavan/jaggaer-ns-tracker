@@ -14493,6 +14493,18 @@
         "section": "¶57 — \"FAQ…\"",
         "revision": 2
       }
+    ],
+    "p3-seo-vendor-selection-process-a-step-by-step-guide-for-procuremen": [
+      {
+        "id": "ann-c2bjni",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Cut the intro to a 40-60 word summary, and stop repeating the seven steps in the paragraph",
+        "ts": "2026-12-03T18:11:02.363Z",
+        "annotation": true,
+        "section": "¶1 — \"The vendor selection process has seven s…\"",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
