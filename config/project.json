@@ -14442,6 +14442,18 @@
         "ts": "2026-12-03T07:59:44.215Z",
         "stage": "marketing-review"
       }
+    ],
+    "p3-seo-procurement-vs-purchasing-what-s-the-difference-and-why-it-m": [
+      {
+        "id": "ann-2353h2",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "No need for dated H1",
+        "ts": "2026-12-03T16:54:00.551Z",
+        "annotation": true,
+        "section": "¶51 — \"Procurement vs. Purchasing: What's the D…\"",
+        "revision": 2
+      }
     ]
   },
   "build_with_claude": [
