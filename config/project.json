@@ -14482,6 +14482,16 @@
         "annotation": true,
         "section": "Brief",
         "revision": 2
+      },
+      {
+        "id": "ann-fmqxh0",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Consider adding: \"Is procurement broader than purchasing?\" or \"Is purchasing part of procurement?\"\nDoes procurement sit under finance or operations?",
+        "ts": "2026-12-03T17:12:14.523Z",
+        "annotation": true,
+        "section": "¶57 — \"FAQ…\"",
+        "revision": 2
       }
     ]
   },
