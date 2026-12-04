@@ -14702,6 +14702,16 @@
         "annotation": true,
         "section": "¶1 — \"Learning how to improve RFP process perf…\"",
         "revision": 2
+      },
+      {
+        "id": "ann-mn07jt",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Please stay away from dated headings as this should be a totally evergreen piece",
+        "ts": "2026-12-04T11:56:19.199Z",
+        "annotation": true,
+        "section": "¶110 — \"What changed in 2026…\"",
+        "revision": 2
       }
     ]
   },
