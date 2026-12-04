@@ -14681,6 +14681,18 @@
         "ts": "2026-12-04T11:30:55.558Z",
         "stage": "ad-hoc-review"
       }
+    ],
+    "p3-seo-how-to-improve-rfp-process-a-step-by-step-guide": [
+      {
+        "id": "ann-zmghxh",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Please return in allowed blog template",
+        "ts": "2026-12-04T11:54:39.259Z",
+        "annotation": true,
+        "section": "Overall comment",
+        "revision": 2
+      }
     ]
   },
   "build_with_claude": [
