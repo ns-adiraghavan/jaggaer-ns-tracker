@@ -3585,7 +3585,7 @@
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 1,
+              "revision_count": 2,
               "primary_keyword": "germany e-invoicing",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3599,9 +3599,14 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-04T12:12:29.965Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "ad-hoc-review",
+                  "ts": "2026-12-04T12:18:45.056Z",
+                  "by": "jason"
                 }
               ],
-              "last_updated": "2026-12-04T12:12:29.965Z",
+              "last_updated": "2026-12-04T12:18:45.056Z",
               "last_updated_by": "jason",
               "brief_files": [
                 {
@@ -3614,7 +3619,7 @@
               "brief_last_updated": "2026-12-02T23:13:36.698Z",
               "deliverable_ext": "html",
               "return_to_stage": null,
-              "last_upload": "2026-12-04T12:12:29.965Z",
+              "last_upload": "2026-12-04T12:18:45.056Z",
               "last_upload_by": "jason"
             },
             {
