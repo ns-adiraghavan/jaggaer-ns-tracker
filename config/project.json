@@ -3212,7 +3212,14 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-12-04T13:11:56.884Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Supplier Risk Monitoring That Predicts, Not Reacts",
+                "meta_description": "Supplier risk monitoring that predicts disruption instead of reacting to it: the signals, AI scoring\nand steps to get started. Read the guide today.",
+                "slug": "blog-how-procurement-is-moving-from-reactive-to-predictive-risk-management-in-2026",
+                "updated_at": "2026-12-04T13:12:44.108Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-l6oc1n",
