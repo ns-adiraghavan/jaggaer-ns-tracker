@@ -14692,6 +14692,16 @@
         "annotation": true,
         "section": "Overall comment",
         "revision": 2
+      },
+      {
+        "id": "ann-qvychq",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Intro is a bit too long - please revise",
+        "ts": "2026-12-04T11:55:28.548Z",
+        "annotation": true,
+        "section": "¶1 — \"Learning how to improve RFP process perf…\"",
+        "revision": 2
       }
     ]
   },
