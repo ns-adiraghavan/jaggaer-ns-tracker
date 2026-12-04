@@ -3179,7 +3179,14 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-12-04T13:11:37.079Z",
-              "last_upload_by": "m-e10nz"
+              "last_upload_by": "m-e10nz",
+              "seo": {
+                "meta_title": "Autonomous Procurement: AI Acts, People Approve | Jaggaer",
+                "meta_description": "Autonomous procurement explained: how it differs from automation, what AI agents do today\nand which controls matter. Read the guide today.",
+                "slug": "blog-autonomous-procurement-agents-hype-or-value",
+                "updated_at": "2026-12-04T13:13:07.970Z",
+                "updated_by": "m-e10nz"
+              }
             },
             {
               "id": "piece-0454gt",
