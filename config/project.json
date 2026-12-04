@@ -3503,7 +3503,14 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-12-04T11:56:37.562Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Procurement Compliance Calendar: 8 Deadlines for 2027",
+                "meta_description": "Plan procurement compliance for 2027 with a month-by-month calendar of EU, UK and US deadlines, who is in scope and what buyers must do",
+                "slug": "blog-procurement-compliance-calendar",
+                "updated_at": "2026-12-04T11:57:26.285Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-u13jgk",
