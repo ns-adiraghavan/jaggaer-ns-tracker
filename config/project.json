@@ -3789,7 +3789,14 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-12-04T12:45:41.120Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "CLM Software: 8 Key Features and How to Choose One",
+                "meta_description": "CLM software manages contracts from request to renewal. See 8 features to look for and 7\nquestions to ask before you choose one",
+                "slug": "blog-clm-software",
+                "updated_at": "2026-12-04T12:46:40.269Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-742lag",
