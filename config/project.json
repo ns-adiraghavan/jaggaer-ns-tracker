@@ -3829,6 +3829,29 @@
               ],
               "last_updated": "2026-12-03T16:43:13.293Z",
               "last_updated_by": "m-pifrn"
+            },
+            {
+              "id": "piece-4bym4y",
+              "title": "CBAM Compliance for Procurement Teams (2027): Dates, Costs and  Supplier Data",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "cbam",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-04T08:51:30.261Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-04T08:51:30.261Z",
+              "last_updated_by": "m-14bwv"
             }
           ]
         }
