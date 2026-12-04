@@ -14612,6 +14612,18 @@
         "section": "¶56 — \"Frequently Asked Questions…\"",
         "revision": 1
       }
+    ],
+    "piece-j0lfrn": [
+      {
+        "id": "ann-voffff",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "Reconcile the Deloitte GenAI return with other articles. The category management article says \"3.2x GenAI return for Digital Masters, Followers slightly above 1.5x\". Here it is \"roughly 2x overall and about 3x for Digital Masters\". Check the source and make the articles agree.",
+        "ts": "2026-12-04T10:57:11.553Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
