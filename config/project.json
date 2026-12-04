@@ -14623,6 +14623,16 @@
         "annotation": true,
         "section": "General",
         "revision": 1
+      },
+      {
+        "id": "ann-y62pfk",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "\"JAGGAER\" is used instead of \"Jaggaer\"",
+        "ts": "2026-12-04T11:00:16.809Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 1
       }
     ]
   },
