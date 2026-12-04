@@ -3328,11 +3328,11 @@
               "title": "10 Supplier Risk Signals to Watch in 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ad-hoc-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "supplier risk management",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3341,10 +3341,15 @@
                   "stage": "not-started",
                   "ts": "2026-11-26T10:26:33.545Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ad-hoc-review",
+                  "ts": "2026-12-04T12:38:29.773Z",
+                  "by": "jason"
                 }
               ],
-              "last_updated": "2026-11-26T10:26:52.237Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-04T12:38:29.773Z",
+              "last_updated_by": "jason",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Risk_Signals_2027_Rebuild.pdf",
@@ -3353,7 +3358,11 @@
                   "uploaded_at": "2026-11-26T10:26:52.237Z"
                 }
               ],
-              "brief_last_updated": "2026-11-26T10:26:52.237Z"
+              "brief_last_updated": "2026-11-26T10:26:52.237Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "last_upload": "2026-12-04T12:38:29.773Z",
+              "last_upload_by": "jason"
             },
             {
               "id": "piece-j0lfrn",
