@@ -3355,7 +3355,7 @@
               "title": "15 Procurement KPIs to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ad-hoc-review",
+              "status": "writing",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3373,10 +3373,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-03T13:45:51.516Z",
                   "by": "m-5jitd"
+                },
+                {
+                  "stage": "writing",
+                  "ts": "2026-12-04T11:02:03.649Z",
+                  "by": "m-14bwv"
                 }
               ],
-              "last_updated": "2026-12-03T13:45:51.516Z",
-              "last_updated_by": "m-5jitd",
+              "last_updated": "2026-12-04T11:02:03.649Z",
+              "last_updated_by": "m-14bwv",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Procurement_KPIs_2027_Refresh.pdf",
@@ -3387,7 +3392,7 @@
               ],
               "brief_last_updated": "2026-11-26T10:28:30.107Z",
               "deliverable_ext": "html",
-              "return_to_stage": null,
+              "return_to_stage": "ad-hoc-review",
               "last_upload": "2026-12-03T13:45:51.516Z",
               "last_upload_by": "m-5jitd",
               "seo": {
@@ -14630,6 +14635,26 @@
         "verdict": "question",
         "body": "\"JAGGAER\" is used instead of \"Jaggaer\"",
         "ts": "2026-12-04T11:00:16.809Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 1
+      },
+      {
+        "id": "fb-si7x6g",
+        "author": "m-14bwv",
+        "verdict": "needs-revision",
+        "body": "Check comments",
+        "ts": "2026-12-04T11:02:03.645Z",
+        "stage": "ad-hoc-review"
+      }
+    ],
+    "piece-madrph": [
+      {
+        "id": "ann-syw160",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "Reconcile the FAR wording. The summary says \"FAR final rules approach\" and the H3 says \"Moves Toward Final Rules\". The table and FAQ say \"Final-rule dates not announced\". Soften the first two so they don't imply final rules are imminent.",
+        "ts": "2026-12-04T11:29:40.822Z",
         "annotation": true,
         "section": "General",
         "revision": 1
