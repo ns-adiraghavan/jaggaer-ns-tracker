@@ -6574,8 +6574,8 @@
               "return_to_stage": null,
               "last_upload": "2026-10-07T08:14:22.640Z",
               "last_upload_by": "m-e10nz",
-              "last_updated": "2026-11-24T11:39:50.162Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-04T11:35:55.028Z",
+              "last_updated_by": "m-pifrn",
               "status_history": [
                 {
                   "stage": "marketing-review",
@@ -6595,7 +6595,16 @@
                 "updated_at": "2026-10-07T06:24:50.442Z",
                 "updated_by": "m-e10nz"
               },
-              "review_owner": "m-pifrn"
+              "review_owner": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "how-to-improve-rfp-process.pdf",
+                  "path": "content/month-1/p3-seo/p3-seo-w5/p3-seo-how-to-improve-rfp-process-a-step-by-step-guide/brief/how-to-improve-rfp-process.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-04T11:35:55.028Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-04T11:35:55.028Z"
             },
             {
               "id": "p3-seo-indirect-procurement-software-features-benefits-and-how-to-c",
