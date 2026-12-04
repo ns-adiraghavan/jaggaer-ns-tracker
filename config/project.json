@@ -14747,6 +14747,16 @@
         "annotation": true,
         "section": "¶66 — \"JAGGAER One connects spend analytics, ca…\"",
         "revision": 2
+      },
+      {
+        "id": "ann-d56x8i",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "Aditionally, the first ssentence just sounds weird - learning how to improce RDP process performance starts with the process?",
+        "ts": "2026-12-04T12:09:36.980Z",
+        "annotation": true,
+        "section": "¶1 — \"Learning how to improve RFP process perf…\"",
+        "revision": 2
       }
     ]
   },
