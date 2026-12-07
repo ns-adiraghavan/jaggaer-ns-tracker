@@ -14777,6 +14777,16 @@
         "annotation": true,
         "section": "General",
         "revision": 2
+      },
+      {
+        "id": "ann-vjcsk5",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "The Six Sigma PPM scale cites an ISM piece from 2018.",
+        "ts": "2026-12-07T10:13:10.801Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 2
       }
     ],
     "piece-madrph": [
