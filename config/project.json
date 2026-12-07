@@ -14893,6 +14893,18 @@
         "ts": "2026-12-07T10:04:15.661Z",
         "stage": "ad-hoc-review"
       }
+    ],
+    "piece-lz8974": [
+      {
+        "id": "ann-dv45k0",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "The keyword table puts \"how to choose clm software\" in the H2 and FAQ, but the 5 FAQs (which match the brief's plan) don't include it. A sixth FAQ would add it.",
+        "ts": "2026-12-07T10:54:05.082Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
