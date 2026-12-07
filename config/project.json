@@ -14757,6 +14757,16 @@
         "body": "Check comments",
         "ts": "2026-12-04T11:02:03.645Z",
         "stage": "ad-hoc-review"
+      },
+      {
+        "id": "ann-f39ond",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "Use the singular \"procurement kpi\" in the intro. It currently appears only in headings.",
+        "ts": "2026-12-07T10:12:39.981Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 2
       }
     ],
     "piece-madrph": [
