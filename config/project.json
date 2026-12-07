@@ -14767,6 +14767,16 @@
         "annotation": true,
         "section": "General",
         "revision": 2
+      },
+      {
+        "id": "ann-0k7pg2",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "AI-search variants. \"kpi in procurement\", \"kpi of procurement\" and \"procurement kpi's\" don't appear, though the brief's notes rank them high.",
+        "ts": "2026-12-07T10:13:00.108Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 2
       }
     ],
     "piece-madrph": [
