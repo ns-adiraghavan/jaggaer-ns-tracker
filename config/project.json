@@ -14914,6 +14914,16 @@
         "annotation": true,
         "section": "¶101 — \"Implementation effort: Who configures, w…\"",
         "revision": 1
+      },
+      {
+        "id": "ann-e3w7dr",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "Use Jaggaer instead of JAGGAER",
+        "ts": "2026-12-07T10:57:03.214Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 1
       }
     ]
   },
