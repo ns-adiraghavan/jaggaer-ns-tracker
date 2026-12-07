@@ -3802,7 +3802,7 @@
               "title": "CLM Software: 8 Key Features and How to Choose One",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ad-hoc-review",
+              "status": "writing",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3820,10 +3820,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-04T12:45:41.120Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "writing",
+                  "ts": "2026-12-07T10:57:18.691Z",
+                  "by": "m-14bwv"
                 }
               ],
-              "last_updated": "2026-12-04T12:45:41.120Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-07T10:57:18.691Z",
+              "last_updated_by": "m-14bwv",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_CLM_Software_New_Blog.pdf",
@@ -3834,7 +3839,7 @@
               ],
               "brief_last_updated": "2026-12-03T10:18:03.134Z",
               "deliverable_ext": "html",
-              "return_to_stage": null,
+              "return_to_stage": "ad-hoc-review",
               "last_upload": "2026-12-04T12:45:41.120Z",
               "last_upload_by": "orlagh",
               "seo": {
@@ -14924,6 +14929,14 @@
         "annotation": true,
         "section": "General",
         "revision": 1
+      },
+      {
+        "id": "fb-gzlmgu",
+        "author": "m-14bwv",
+        "verdict": "needs-revision",
+        "body": "Check comments",
+        "ts": "2026-12-07T10:57:18.687Z",
+        "stage": "ad-hoc-review"
       }
     ]
   },
