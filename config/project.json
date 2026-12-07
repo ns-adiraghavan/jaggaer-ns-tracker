@@ -3401,11 +3401,11 @@
               "title": "15 Procurement KPIs to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "writing",
+              "status": "ad-hoc-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 1,
+              "revision_count": 2,
               "primary_keyword": "procurement kpis",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3424,10 +3424,15 @@
                   "stage": "writing",
                   "ts": "2026-12-04T11:02:03.649Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ad-hoc-review",
+                  "ts": "2026-12-07T05:15:54.256Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-04T11:02:03.649Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-07T05:15:54.256Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Procurement_KPIs_2027_Refresh.pdf",
@@ -3438,9 +3443,9 @@
               ],
               "brief_last_updated": "2026-11-26T10:28:30.107Z",
               "deliverable_ext": "html",
-              "return_to_stage": "ad-hoc-review",
-              "last_upload": "2026-12-03T13:45:51.516Z",
-              "last_upload_by": "m-5jitd",
+              "return_to_stage": null,
+              "last_upload": "2026-12-07T05:15:54.256Z",
+              "last_upload_by": "orlagh",
               "seo": {
                 "meta_title": "15 Procurement KPIs to Report in 2027 (With Formulas)",
                 "meta_description": "15 procurement KPIs for 2027, each with a formula, who asks for it and a sourced benchmark,\ngrouped by cost, process, risk and AI value.",
