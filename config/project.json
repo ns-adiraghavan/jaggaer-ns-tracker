@@ -14825,6 +14825,18 @@
         "section": "¶1 — \"Learning how to improve RFP process perf…\"",
         "revision": 2
       }
+    ],
+    "piece-421j8g": [
+      {
+        "id": "ann-6rymuw",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "Only signals 1 to 4 have numeric triggers. Signals 3 to 10 have no clear action threshold. There is no \"where to find it\" data source line per signal.",
+        "ts": "2026-12-07T10:02:46.020Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
