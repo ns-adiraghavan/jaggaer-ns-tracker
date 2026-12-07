@@ -14904,6 +14904,16 @@
         "annotation": true,
         "section": "General",
         "revision": 1
+      },
+      {
+        "id": "ann-9s0vno",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "Row 6 asks \"Who configures, who migrates and how long will it take?\", but its \"good answer\" is \"KPIs set before you sign\". Rewrite it to address implementation effort (named team, migration scope, dated plan).",
+        "ts": "2026-12-07T10:56:18.486Z",
+        "annotation": true,
+        "section": "¶101 — \"Implementation effort: Who configures, w…\"",
+        "revision": 1
       }
     ]
   },
