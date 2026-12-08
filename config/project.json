@@ -3443,11 +3443,11 @@
               "title": "15 Procurement KPIs to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "writing",
+              "status": "ad-hoc-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 2,
+              "revision_count": 3,
               "primary_keyword": "procurement kpis",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3476,10 +3476,15 @@
                   "stage": "writing",
                   "ts": "2026-12-07T10:13:23.769Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ad-hoc-review",
+                  "ts": "2026-12-08T12:06:43.461Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-07T10:13:23.769Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-08T12:06:43.461Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Procurement_KPIs_2027_Refresh.pdf",
@@ -3490,8 +3495,8 @@
               ],
               "brief_last_updated": "2026-11-26T10:28:30.107Z",
               "deliverable_ext": "html",
-              "return_to_stage": "ad-hoc-review",
-              "last_upload": "2026-12-07T05:15:54.256Z",
+              "return_to_stage": null,
+              "last_upload": "2026-12-08T12:06:43.461Z",
               "last_upload_by": "orlagh",
               "seo": {
                 "meta_title": "15 Procurement KPIs to Report in 2027 (With Formulas)",
