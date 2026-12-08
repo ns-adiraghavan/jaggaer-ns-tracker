@@ -4012,7 +4012,14 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-12-08T10:10:23.552Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "CBAM Compliance for Procurement Teams (2027)",
+                "meta_description": "CBAM certificates go on sale on 1 February 2027. See the 2027 dates and what procurement \nmust do about supplier emissions data.",
+                "slug": "blog-cbam-procurement-compliance-manufacturing",
+                "updated_at": "2026-12-08T10:11:45.890Z",
+                "updated_by": "orlagh"
+              }
             }
           ]
         }
