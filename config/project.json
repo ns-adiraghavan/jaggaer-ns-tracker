@@ -490,7 +490,8 @@
               "return_to_stage": null,
               "last_upload": "2026-08-26T06:14:17.399Z",
               "last_upload_by": "jason",
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "review_owner": "m-14bwv"
             },
             {
               "id": "piece-14q7m0",
@@ -521,7 +522,8 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-09-10T07:40:17.589Z",
-              "last_upload_by": "manager"
+              "last_upload_by": "manager",
+              "review_owner": "m-14bwv"
             },
             {
               "id": "piece-p3ah01",
@@ -2028,7 +2030,8 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-11-09T07:18:00.852Z",
-              "last_upload_by": "manager"
+              "last_upload_by": "manager",
+              "review_owner": "m-14bwv"
             },
             {
               "id": "piece-60sdoa",
@@ -3111,7 +3114,7 @@
               "title": "Supplier Collaboration Benefits",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ad-hoc-review",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3130,10 +3133,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-08T11:51:13.212Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-08T11:51:13.212Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Collaboration_Update.pdf",
@@ -3166,7 +3174,7 @@
               "title": "Autonomous Procurement Agents: Hype or Real Value?",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ad-hoc-review",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3185,10 +3193,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-04T13:11:37.079Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-04T13:11:37.079Z",
-              "last_updated_by": "m-e10nz",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Autonomous_Procurement_Update.pdf",
@@ -3221,7 +3234,7 @@
               "title": "How Procurement Is Moving from Reactive to Predictive Risk Management in 2026",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ad-hoc-review",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3240,10 +3253,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-04T13:11:56.885Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-04T13:11:56.884Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Predictive_Supplier_Risk_Update.pdf",
@@ -3270,7 +3288,7 @@
               "title": "Supplier Financial Risk Signals Procurement Should Monitor in 2026",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ad-hoc-review",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3289,10 +3307,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-08T12:01:04.021Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-08T12:01:04.021Z",
-              "last_updated_by": "jason",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Financial_Risk_Signals_Update.pdf",
@@ -3344,7 +3367,7 @@
               "title": "Public Procurement in 2027: 6 Changes for UK, US and EU Buyers",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "writing",
+              "status": "revisions",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3367,10 +3390,15 @@
                   "stage": "writing",
                   "ts": "2026-12-04T11:30:55.562Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-04T11:30:55.562Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Public_Procurement_Trends_2027.pdf",
@@ -3381,7 +3409,7 @@
               ],
               "brief_last_updated": "2026-11-26T10:26:06.146Z",
               "deliverable_ext": "html",
-              "return_to_stage": "ad-hoc-review",
+              "return_to_stage": "ed-review",
               "last_upload": "2026-12-03T12:55:29.239Z",
               "last_upload_by": "m-e10nz",
               "seo": {
@@ -3390,14 +3418,15 @@
                 "slug": "blog-public-procurement-trends",
                 "updated_at": "2026-12-03T12:57:04.734Z",
                 "updated_by": "m-e10nz"
-              }
+              },
+              "revisions_from": "ed-review"
             },
             {
               "id": "piece-421j8g",
               "title": "10 Supplier Risk Signals to Watch in 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "writing",
+              "status": "revisions",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3420,10 +3449,15 @@
                   "stage": "writing",
                   "ts": "2026-12-07T10:04:15.664Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-07T10:04:15.664Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Risk_Signals_2027_Rebuild.pdf",
@@ -3434,16 +3468,17 @@
               ],
               "brief_last_updated": "2026-11-26T10:26:52.237Z",
               "deliverable_ext": "html",
-              "return_to_stage": "ad-hoc-review",
+              "return_to_stage": "ed-review",
               "last_upload": "2026-12-04T12:38:29.773Z",
-              "last_upload_by": "jason"
+              "last_upload_by": "jason",
+              "revisions_from": "ed-review"
             },
             {
               "id": "piece-j0lfrn",
               "title": "15 Procurement KPIs to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ad-hoc-review",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3481,10 +3516,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-08T12:06:43.461Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-08T12:06:43.461Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Procurement_KPIs_2027_Refresh.pdf",
@@ -3567,7 +3607,7 @@
               "title": "2027 Procurement Compliance Calendar: 8 Deadlines EU, UK and US Buyers Need on File",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ad-hoc-review",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3585,10 +3625,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-04T11:56:37.562Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-04T11:56:37.562Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Procurement_Compliance_Calendar (1).pdf",
@@ -3679,7 +3724,7 @@
               "title": "Germany's 2027 E-Invoicing Mandate: What Buyers and Suppliers",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ad-hoc-review",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3702,10 +3747,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-04T12:18:45.056Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-04T12:18:45.056Z",
-              "last_updated_by": "jason",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Germany_E-Invoicing_Mandate.pdf",
@@ -3844,7 +3894,7 @@
               "title": "CLM Software: 8 Key Features and How to Choose One",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ad-hoc-review",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3872,10 +3922,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-08T12:14:27.046Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-08T12:14:27.046Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_CLM_Software_New_Blog.pdf",
@@ -4013,7 +4068,7 @@
               "title": "CBAM Compliance for Procurement Teams (2027): Dates, Costs and  Supplier Data",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ad-hoc-review",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4031,10 +4086,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-08T10:10:23.552Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
-              "last_updated": "2026-12-08T10:10:23.552Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_CBAM_Compliance_Procurement_2027_Refresh.pdf",
@@ -4709,7 +4769,8 @@
               "brief_last_updated": "2026-07-28T21:06:57.639Z",
               "last_upload": "2026-08-11T12:24:09.090Z",
               "last_upload_by": "m-5jitd",
-              "deliverable_ext": "html"
+              "deliverable_ext": "html",
+              "review_owner": "m-pifrn"
             }
           ]
         }
@@ -6502,7 +6563,7 @@
               "title": "Procurement vs. Purchasing: What's the Difference and Why It Matters",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "revisions",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -6516,11 +6577,11 @@
               "planned_publish_date": "Oct 05, 2026",
               "revision_count": 2,
               "deliverable_ext": "html",
-              "return_to_stage": null,
+              "return_to_stage": "marketing-review",
               "last_upload": "2026-10-06T12:02:45.276Z",
               "last_upload_by": "m-5jitd",
-              "last_updated": "2026-12-03T17:06:33.338Z",
-              "last_updated_by": "m-pifrn",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "status_history": [
                 {
                   "stage": "marketing-review",
@@ -6531,6 +6592,11 @@
                   "stage": "ed-review",
                   "ts": "2026-10-06T12:02:45.276Z",
                   "by": "m-5jitd"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
               "seo": {
@@ -6549,7 +6615,8 @@
                   "uploaded_at": "2026-12-03T17:06:33.338Z"
                 }
               ],
-              "brief_last_updated": "2026-12-03T17:06:33.338Z"
+              "brief_last_updated": "2026-12-03T17:06:33.338Z",
+              "revisions_from": "marketing-review"
             },
             {
               "id": "p3-seo-top-procurement-software-alternatives-to-ariba-and-coupa",
@@ -6657,7 +6724,7 @@
               "title": "Vendor Selection Process: A Step-by-Step Guide for Procurement Teams",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "revisions",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -6671,16 +6738,21 @@
               "planned_publish_date": "Oct 05, 2026",
               "revision_count": 1,
               "deliverable_ext": "html",
-              "return_to_stage": null,
+              "return_to_stage": "marketing-review",
               "last_upload": "2026-10-07T08:11:05.386Z",
               "last_upload_by": "jason",
-              "last_updated": "2026-12-03T18:14:34.638Z",
-              "last_updated_by": "m-pifrn",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "status_history": [
                 {
                   "stage": "marketing-review",
                   "ts": "2026-10-07T08:11:05.386Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
               "seo": {
@@ -6699,7 +6771,8 @@
                   "uploaded_at": "2026-12-03T18:14:34.638Z"
                 }
               ],
-              "brief_last_updated": "2026-12-03T18:14:34.638Z"
+              "brief_last_updated": "2026-12-03T18:14:34.638Z",
+              "revisions_from": "marketing-review"
             },
             {
               "id": "p3-seo-cpg-tail-spend-optimization-sector-cuts-for-public-sector-cp",
@@ -6727,7 +6800,7 @@
               "title": "How to Improve RFP Process: A Step-by-Step Guide",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "revisions",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -6741,11 +6814,11 @@
               "planned_publish_date": "Oct 06, 2026",
               "revision_count": 2,
               "deliverable_ext": "html",
-              "return_to_stage": null,
+              "return_to_stage": "marketing-review",
               "last_upload": "2026-10-07T08:14:22.640Z",
               "last_upload_by": "m-e10nz",
-              "last_updated": "2026-12-04T11:35:55.028Z",
-              "last_updated_by": "m-pifrn",
+              "last_updated": "2026-12-08T12:15:20.000Z",
+              "last_updated_by": "system",
               "status_history": [
                 {
                   "stage": "marketing-review",
@@ -6756,6 +6829,11 @@
                   "stage": "ed-review",
                   "ts": "2026-10-07T08:14:22.641Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-08T12:15:20.000Z",
+                  "by": "system"
                 }
               ],
               "seo": {
@@ -6774,7 +6852,8 @@
                   "uploaded_at": "2026-12-04T11:35:55.028Z"
                 }
               ],
-              "brief_last_updated": "2026-12-04T11:35:55.028Z"
+              "brief_last_updated": "2026-12-04T11:35:55.028Z",
+              "revisions_from": "marketing-review"
             },
             {
               "id": "p3-seo-indirect-procurement-software-features-benefits-and-how-to-c",
@@ -15150,7 +15229,6 @@
       "id": "stage-nq11b",
       "label": "SME Review (Confirmation of topics)",
       "actor": [
-        "person:m-ny8dy",
         "person:m-pifrn"
       ],
       "color": "#0e6655",
@@ -15174,13 +15252,20 @@
       "actor": "ns"
     },
     {
+      "id": "revisions",
+      "label": "Revisions (with NS)",
+      "color": "#b45309",
+      "bg": "#fff4e5",
+      "actor": "ns",
+      "optional": true
+    },
+    {
       "id": "marketing-review",
       "label": "Visnja Review",
       "color": "#6c3483",
       "bg": "#f5eef8",
       "actor": [
         "person:abhishek",
-        "person:m-ny8dy",
         "person:m-pifrn"
       ]
     },
