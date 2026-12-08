@@ -3978,11 +3978,11 @@
               "title": "CBAM Compliance for Procurement Teams (2027): Dates, Costs and  Supplier Data",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ad-hoc-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "cbam",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3991,10 +3991,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-04T08:51:30.261Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ad-hoc-review",
+                  "ts": "2026-12-08T10:10:23.552Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-04T08:51:33.343Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-08T10:10:23.552Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_CBAM_Compliance_Procurement_2027_Refresh.pdf",
@@ -4003,7 +4008,11 @@
                   "uploaded_at": "2026-12-04T08:51:33.343Z"
                 }
               ],
-              "brief_last_updated": "2026-12-04T08:51:33.343Z"
+              "brief_last_updated": "2026-12-04T08:51:33.343Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "last_upload": "2026-12-08T10:10:23.552Z",
+              "last_upload_by": "orlagh"
             }
           ]
         }
