@@ -3152,7 +3152,14 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-12-08T11:51:13.212Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Supplier Collaboration Benefits That Fuel Innovation",
+                "meta_description": "Discover the supplier collaboration benefits that fuel innovation and resilience, plus the key drivers and trends behind them. Read the guide today",
+                "slug": "blog-supplier-collaboration-driving-innovation",
+                "updated_at": "2026-12-08T11:52:28.219Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-5eet87",
