@@ -6572,7 +6572,7 @@
               "title": "Procurement vs. Purchasing: What's the Difference and Why It Matters",
               "format": "Article",
               "assignee": "",
-              "status": "revisions",
+              "status": "marketing-review",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -6584,13 +6584,13 @@
               "schedule_week": 5,
               "publish_day": "Mon",
               "planned_publish_date": "Oct 05, 2026",
-              "revision_count": 2,
+              "revision_count": 3,
               "deliverable_ext": "html",
-              "return_to_stage": "marketing-review",
-              "last_upload": "2026-10-06T12:02:45.276Z",
-              "last_upload_by": "m-5jitd",
-              "last_updated": "2026-12-08T12:15:20.000Z",
-              "last_updated_by": "system",
+              "return_to_stage": null,
+              "last_upload": "2026-12-08T14:08:09.259Z",
+              "last_upload_by": "orlagh",
+              "last_updated": "2026-12-08T14:08:09.259Z",
+              "last_updated_by": "orlagh",
               "status_history": [
                 {
                   "stage": "marketing-review",
@@ -6606,6 +6606,11 @@
                   "stage": "revisions",
                   "ts": "2026-12-08T12:15:20.000Z",
                   "by": "system"
+                },
+                {
+                  "stage": "marketing-review",
+                  "ts": "2026-12-08T14:08:09.259Z",
+                  "by": "orlagh"
                 }
               ],
               "seo": {
@@ -6625,7 +6630,7 @@
                 }
               ],
               "brief_last_updated": "2026-12-03T17:06:33.338Z",
-              "revisions_from": "marketing-review"
+              "revisions_from": null
             },
             {
               "id": "p3-seo-top-procurement-software-alternatives-to-ariba-and-coupa",
