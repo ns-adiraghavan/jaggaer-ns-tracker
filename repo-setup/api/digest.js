@@ -76,6 +76,11 @@ function categoriseStages(stages) {
     }
   });
 
+  // Explicit overrides: "Revisions (with NS)" is THE send-back stage; Writing / Brief Uploaded are plain NS work
+  // (the positional rule above misread them as "sent back" once an SME stage sat earlier in the workflow).
+  if (stageOrder.includes("revisions")) { sendbackStages.add("revisions"); nsUploadStages.delete("revisions"); }
+  ["writing", "brief-uploaded"].forEach(id => { if (stageOrder.includes(id)) { sendbackStages.delete(id); nsUploadStages.add(id); } });
+
   return { nsUploadStages, reviewStages, sendbackStages };
 }
 
