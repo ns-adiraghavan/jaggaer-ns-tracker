@@ -37,17 +37,26 @@ function AdminPanel({ project, setProject, adminTarget, setAdminTarget }) {
   return (
     <main className="ns-admin">
       <header className="ns-admin-head">
-        <div className="ns-admin-eyebrow">Admin · Config Editor</div>
-        <h1 className="ns-admin-title">Edit the project, not the code.</h1>
+        <div className="ns-admin-eyebrow">Admin</div>
+        <h1 className="ns-admin-title">Manage the project</h1>
         <p className="ns-admin-deck">
-          Pillars, clusters, pieces and the team roster all live in <code>config/project.json</code>.
-          Changes save to GitHub automatically — the same way tracker status updates do.
+          Start with <strong>Overview</strong> — it flags anything that could leave a piece stuck.
+          Every change saves to GitHub automatically (watch for the "Saved" toast).
         </p>
       </header>
 
-      <nav className="ns-admin-tabs">
-        {[["overview","Overview"],["workflow","Workflow"],["pillars","Pillars & Clusters"],["schedule","Publishing Schedule"],["months","Months"],["team","Team"],["bwc","Build With Claude"],["notifications","Notifications"],["topics","Topic CSV Sync"],["raw","Raw JSON"]].map(([id, label]) => (
-          <button key={id} className={`ns-admin-tab ${tab===id?"is-active":""}`} onClick={() => setTab(id)}>{label}</button>
+      <nav className="ns-admin-tabs" style={{ alignItems: "center", flexWrap: "wrap" }}>
+        {[
+          ["Day to day", [["overview","Overview"],["workflow","Review Stages"],["pillars","Pillars & Pieces"],["team","Team"]]],
+          ["Setup", [["months","Months"],["schedule","Publishing Schedule"],["notifications","Notifications"],["topics","Topic CSV Sync"]]],
+          ["Advanced", [["bwc","Build With Claude"],["raw","Raw JSON"]]],
+        ].map(([group, items], gi) => (
+          <React.Fragment key={group}>
+            <span style={{ fontFamily: "Noto Sans, sans-serif", fontSize: "0.6rem", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: "#b5afa5", margin: gi ? "0 6px 0 18px" : "0 6px 0 0" }}>{group}</span>
+            {items.map(([id, label]) => (
+              <button key={id} className={`ns-admin-tab ${tab===id?"is-active":""}`} onClick={() => setTab(id)}>{label}</button>
+            ))}
+          </React.Fragment>
         ))}
       </nav>
 
@@ -84,6 +93,7 @@ function AdminOverview({ project }) {
   const contentSplit = project.content_type_split || [];
   return (
     <div>
+      <AdminPipelineHealth project={project} />
       <div className="ns-admin-overview">
         {tiles.map(t => (
           <div key={t.label} className={`ns-admin-stat-tile ${t.accent?"is-accent":""}`}>
@@ -126,6 +136,73 @@ function AdminOverview({ project }) {
           </div>
         </div>
       )}
+    </div>
+  );
+}
+
+
+// ─── Pipeline health — flags anything that could leave a piece stuck ──────────
+// Pure read-only checks against the live workflow. Each rule names the piece(s) so the fix is obvious.
+const AD_TERMINAL = ["not-started", "approved", "live"];
+const AD_IDLE_DAYS = 10;
+function adPipelineIssues(project) {
+  const stages = window.NS_getWorkflowStages ? window.NS_getWorkflowStages(project) : (project.workflow_stages || []);
+  const stageIds = new Set(stages.map(s => s.id));
+  const team = [...(project.team?.ns || []), ...(project.team?.jaggaer || [])];
+  const teamIds = new Set(team.map(m => m.id));
+  const issues = [];
+  const add = (level, title, hint, items) => { if (items.length) issues.push({ level, title, hint, items }); };
+  const unknown = [], nobody = [], badOwner = [], badReturn = [], strayReturn = [], legacy = [], idle = [];
+  const now = Date.now();
+  for (const pl of project.pillars || []) for (const cl of pl.clusters || []) for (const pc of cl.pieces || []) {
+    const st = pc.status, t = pc.title || pc.id;
+    if (pc.phase && pc.phase !== (window.NS_ACTIVE_PHASE || pc.phase) && AD_TERMINAL.includes(st)) continue;
+    if (st === "ad-hoc-review") legacy.push(t);
+    if (!stageIds.has(st) && st !== "ad-hoc-review") { unknown.push(`${t} (${st})`); continue; }
+    if (!AD_TERMINAL.includes(st) && window.NS_pieceTurnFor && !team.some(m => window.NS_pieceTurnFor(pc, m, project).isTurn)) nobody.push(`${t} (${st})`);
+    if (st === "marketing-review" && !(window.NS_reviewOwnerId && teamIds.has(window.NS_reviewOwnerId(pc, project)))) badOwner.push(t);
+    if (st === "revisions" && !(pc.return_to_stage && stageIds.has(pc.return_to_stage))) badReturn.push(t);
+    if (pc.return_to_stage && st !== "revisions") strayReturn.push(`${t} (${st})`);
+    if (!AD_TERMINAL.includes(st) && st !== "stage-nq11b") {
+      const hist = pc.status_history || [];
+      const ts = Date.parse((hist.length ? hist[hist.length - 1].ts : null) || pc.last_updated || pc.last_upload || "");
+      if (ts && (now - ts) / 86400000 > AD_IDLE_DAYS) idle.push(`${t} (${st}, ${Math.floor((now - ts) / 86400000)}d)`);
+    }
+  }
+  add("bad", "Pieces with an unknown status", "These show in no column. Set a valid status in Pillars & Pieces.", unknown);
+  add("bad", "Pieces nobody can act on", "No team member has a turn. Check the stage's actors in Review Stages.", nobody);
+  add("bad", "Pieces in review with no valid reviewer", "Pick an Assigned reviewer in the Briefs tab.", badOwner);
+  add("bad", "Pieces in Revisions with no return target", "NS can re-upload, but it will skip the reviewer. Set the status again from Pillars & Pieces.", badReturn);
+  add("warn", "Pieces still in the retired Ad-Hoc Review stage", "Move them to Rishabh Review from Pillars & Pieces.", legacy);
+  add("warn", "Stale return target on a piece not in Revisions", "Harmless but confusing; resave the status to clear it.", strayReturn);
+  for (const st of stages) {
+    const a = st.actor == null ? [] : (Array.isArray(st.actor) ? st.actor : [st.actor]);
+    const gone = a.filter(x => typeof x === "string" && x.startsWith("person:") && !teamIds.has(x.slice(7)));
+    add("warn", `Stage "${st.label}" lists someone who is no longer on the team`, "Open Review Stages → Edit and untick them.", gone.map(x => x.slice(7)));
+  }
+  add("info", `Pieces idle for more than ${AD_IDLE_DAYS} days in a stage`, "Worth a nudge to whoever's turn it is.", idle);
+  return issues;
+}
+function AdminPipelineHealth({ project }) {
+  const FONT = { fontFamily: "Noto Sans, sans-serif" };
+  const issues = adPipelineIssues(project);
+  const blocking = issues.filter(i => i.level === "bad").length;
+  const colour = { bad: ["#b42318", "#fdeceb", "#f5c6c1"], warn: ["#b05e00", "#fef3e8", "#f0cfa6"], info: ["#1e6fa8", "#eef5fb", "#c5ddef"] };
+  return (
+    <div style={{ marginBottom: "22px", padding: "14px 18px", background: "#fff", border: "1px solid #e8e3da", borderLeft: `4px solid ${blocking ? "#b42318" : issues.length ? "#d18f2e" : "#1e7a45"}`, borderRadius: "4px" }}>
+      <div style={{ ...FONT, fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: "#888", marginBottom: "6px" }}>Pipeline health</div>
+      {issues.length === 0 ? (
+        <div style={{ ...FONT, fontSize: "0.85rem", color: "#1e7a45", fontWeight: 600 }}>All clear — every piece has a valid status and someone whose turn it is.</div>
+      ) : issues.map((i, k) => {
+        const [fg, bg, bd] = colour[i.level];
+        return (
+          <div key={k} style={{ ...FONT, margin: "8px 0", padding: "8px 12px", background: bg, border: `1px solid ${bd}`, borderRadius: "3px" }}>
+            <div style={{ fontSize: "0.8rem", fontWeight: 700, color: fg }}>{i.items.length} · {i.title}</div>
+            <div style={{ fontSize: "0.72rem", color: "#555", margin: "2px 0 4px" }}>{i.hint}</div>
+            <div style={{ fontSize: "0.72rem", color: "#333", lineHeight: 1.5 }}>{i.items.slice(0, 6).join(" · ")}{i.items.length > 6 ? ` · +${i.items.length - 6} more` : ""}</div>
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -640,8 +717,16 @@ function AdminPillars({ project, setProject, adminTarget }) {
                               <select className="ns-admin-input-sm" value={piece.assignee} onChange={e => updatePiece(c.id, piece.id, { assignee: e.target.value })}>
                                 {allTeam.map(m => <option key={m.id} value={m.id}>{m.name.split(" ")[0]}</option>)}
                               </select>
-                              <select className="ns-admin-input-sm" value={piece.status} onChange={e => updatePiece(c.id, piece.id, { status: e.target.value })}>
-                                {Object.keys(window.STATUS_META).map(s => <option key={s} value={s}>{window.STATUS_META[s].label}</option>)}
+                              <select className="ns-admin-input-sm" value={piece.status} onChange={e => {
+                                  const v = e.target.value, ts = new Date().toISOString();
+                                  // Same rules as the piece edit panel: no stale return target, and the move shows in the timeline.
+                                  updatePiece(c.id, piece.id, { status: v, return_to_stage: v === "revisions" ? (piece.return_to_stage || null) : null, revisions_from: v === "revisions" ? (piece.revisions_from || null) : null, last_updated: ts, last_updated_by: "admin", status_history: [...(piece.status_history || []), { stage: v, ts, by: "admin" }] });
+                                }}>
+                                {(() => {
+                                  const live = window.NS_getWorkflowStages(project);
+                                  const opts = live.some(x => x.id === piece.status) ? live : [{ id: piece.status, label: `${piece.status} (retired stage)` }, ...live];
+                                  return opts.map(x => <option key={x.id} value={x.id}>{x.label}</option>);
+                                })()}
                               </select>
                               {confirmDelete?.pieceId === piece.id ? (
                                 <span className="ns-confirm-del">
@@ -680,6 +765,13 @@ function AdminTeam({ project, setProject }) {
     setProject(prev => { const next = JSON.parse(JSON.stringify(prev)); next.team[org].push({ id:"m-"+Math.random().toString(36).slice(2,7), name:"New member", role:"Researcher", org }); return next; });
   }
   function deleteMember(org, memberId) {
+    // Block removal of anyone the workflow itself depends on — otherwise pieces silently lose their reviewer.
+    const asActor = (project.workflow_stages || []).filter(st => (Array.isArray(st.actor) ? st.actor : [st.actor]).includes("person:" + memberId)).map(st => st.label);
+    const asOwner = (window.NS_REVIEW_OWNER_IDS || []).includes(memberId) || project.pillars.some(p => p.clusters.some(c => c.pieces.some(pc => pc.review_owner === memberId && !["approved","live"].includes(pc.status))));
+    if (asActor.length || asOwner) {
+      alert("Cannot remove this person: they are " + (asOwner ? "an assigned reviewer" : "") + (asOwner && asActor.length ? " and " : "") + (asActor.length ? "an actor on: " + asActor.join(", ") : "") + ". Reassign their stages/pieces first.");
+      setConfirmDelete(null); return;
+    }
     if (project.pillars.some(p => p.clusters.some(c => c.pieces.some(pc => pc.assignee===memberId && pc.status!=="not-started")))) {
       alert("Cannot remove a team member with pieces in progress. Reassign first."); setConfirmDelete(null); return;
     }
@@ -1074,199 +1166,116 @@ const DEFAULT_STAGE_COLORS = [
 
 function AdminWorkflow({ project, setProject }) {
   const FONT = { fontFamily: "Noto Sans, sans-serif" };
+  // Stages the tracker's logic is written around (upload routing, review gates, send-back, publishing).
+  // They can be renamed and re-assigned, but not deleted or moved — that would strand pieces.
+  const CORE = ["not-started", "brief-uploaded", "writing", "revisions", "marketing-review", "ed-review", "approved", "live"];
+  const SKIPPED = { revisions: "Holding stage after a reviewer comments — not part of the forward path", "ed-review": "Optional — reached only when routed there (ad-hoc pieces always go here)" };
+  const NOTES = { "marketing-review": "Reviewer is assigned per piece (Visnja or Prashanth) — only they get the turn" };
 
-  const defaultStages = [
-    { id: "not-started",      label: "Not Started",        color: "rgba(17,24,32,0.38)", bg: "rgba(17,24,32,0.06)", actor: "jaggaer" },
-    { id: "brief-uploaded",   label: "Brief Uploaded",     color: "#0e6655",             bg: "#e8f5f0",             actor: "ns" },
-    { id: "abhishek-review",  label: "Abhishek Review",    color: "#1a6b8a",             bg: "#e5f3f8",             actor: "person:abhishek" },
-    { id: "writing",          label: "Writing",            color: "#1e6fa8",             bg: "#e8f2fa",             actor: "ns" },
-    { id: "robert-review",    label: "Robert Review",      color: "#7d6608",             bg: "#fefde8",             actor: "person:m-9toiv" },
-    { id: "marketing-review", label: "Marketing Review",   color: "#6c3483",             bg: "#f5eef8",             actor: "jaggaer" },
-    { id: "editors",          label: "Editors",            color: "#b05e00",             bg: "#fdf0e0",             actor: "jaggaer" },
-    { id: "approved",         label: "Approved",           color: "#1e7a45",             bg: "#e6f5ec",             actor: null },
-  ];
-
-  const getStages = () => (project.workflow_stages && project.workflow_stages.length)
-    ? project.workflow_stages : defaultStages;
-
-  const [stages, setStages] = useStateAD(getStages);
+  // Always derive from the live project (no local mirror to drift out of sync).
+  const stages = window.NS_getWorkflowStages(project);
+  const [editingId, setEditingId] = useStateAD(null);
   const [dragging, setDragging] = useStateAD(null);
   const [dragOver, setDragOver] = useStateAD(null);
-  const [editingId, setEditingId] = useStateAD(null);
-  const counters = useRefAD({});
-
-  useEffectAD(() => {
-    if (project.workflow_stages && project.workflow_stages.length) setStages(project.workflow_stages);
-  }, [project.workflow_stages]);
-
   const allMembers = [...(project.team?.ns || []), ...(project.team?.jaggaer || [])];
 
-  function persist(next) {
-    setStages(next);
-    setProject(prev => ({ ...prev, workflow_stages: next }));
-  }
+  const counts = {};
+  for (const pl of project.pillars || []) for (const cl of pl.clusters || []) for (const pc of cl.pieces || []) counts[pc.status] = (counts[pc.status] || 0) + 1;
 
-  function updateStage(id, patch) {
-    persist(stages.map(s => s.id === id ? { ...s, ...patch } : s));
-  }
+  function persist(next) { setProject(prev => ({ ...prev, workflow_stages: next })); }
+  function updateStage(id, patch) { persist(stages.map(s => s.id === id ? { ...s, ...patch } : s)); }
+  const approvedIdx = stages.findIndex(s => s.id === "approved");
 
-  function moveStage(fromIdx, toIdx) {
-    if (fromIdx === toIdx) return;
-    const next = [...stages];
-    const [removed] = next.splice(fromIdx, 1);
-    next.splice(toIdx, 0, removed);
-    persist(next);
+  function moveStage(from, to) {
+    // Only custom stages move, and only between "Not Started" and "Approved".
+    if (from === to || to < 1 || to >= approvedIdx || CORE.includes(stages[from].id)) return;
+    const next = [...stages]; const [m] = next.splice(from, 1); next.splice(to, 0, m); persist(next);
   }
-
   function addStage() {
-    const colorIdx = stages.length % DEFAULT_STAGE_COLORS.length;
-    const newId = "stage-" + Math.random().toString(36).slice(2, 7);
-    const newStage = { id: newId, label: "New Stage", actor: "jaggaer", ...DEFAULT_STAGE_COLORS[colorIdx] };
-    persist([...stages.slice(0, -1), newStage, stages[stages.length - 1]]);
-    setEditingId(newId);
+    const c = DEFAULT_STAGE_COLORS[stages.length % DEFAULT_STAGE_COLORS.length];
+    const id = "stage-" + Math.random().toString(36).slice(2, 7);
+    const at = approvedIdx >= 0 ? approvedIdx : stages.length;   // always before Approved, never after Live
+    persist([...stages.slice(0, at), { id, label: "New Stage", actor: "jaggaer", ...c }, ...stages.slice(at)]);
+    setEditingId(id);
   }
-
   function removeStage(id) {
-    if (id === "not-started" || id === "approved") return; // guards
+    if (CORE.includes(id) || (counts[id] || 0) > 0) return;
     persist(stages.filter(s => s.id !== id));
   }
-
   function actorLabel(actor) {
-    if (!actor || (Array.isArray(actor) && actor.length === 0)) return "—";
-    const actors = Array.isArray(actor) ? actor : [actor];
-    return actors.map(a => {
-      if (a === "ns") return "NS (writers)";
-      if (a === "jaggaer") return "Jaggaer (any)";
-      if (a.startsWith("person:")) {
-        const m = allMembers.find(x => x.id === a.slice(7));
-        return m ? m.name : a.slice(7);
-      }
-      return a;
-    }).join(" + ");
+    const a = actor == null ? [] : (Array.isArray(actor) ? actor : [actor]);
+    if (!a.length) return "— (terminal)";
+    return a.map(x => x === "ns" ? "NS (writers)" : x === "jaggaer" ? "Any Jaggaer user" : (allMembers.find(m => m.id === x.slice(7))?.name || x.slice(7) + " (not on team)")).join(" + ");
   }
-
-  // Normalise actor to array for multi-select handling
-  function toActorArray(actor) {
-    if (!actor) return [];
-    return Array.isArray(actor) ? actor : [actor];
+  const toArr = a => a == null ? [] : (Array.isArray(a) ? a : [a]);
+  function toggleActor(stage, value) {
+    const cur = toArr(stage.actor);
+    const next = cur.includes(value) ? cur.filter(a => a !== value) : [...cur, value];
+    updateStage(stage.id, { actor: next.length === 0 ? null : next.length === 1 ? next[0] : next });
   }
-
-  function toggleActor(stageId, value, currentActor) {
-    const current = toActorArray(currentActor);
-    const next = current.includes(value)
-      ? current.filter(a => a !== value)
-      : [...current, value];
-    // Normalise: single value stored as string, multiple as array, empty as null
-    updateStage(stageId, { actor: next.length === 0 ? null : next.length === 1 ? next[0] : next });
-  }
-
   const actorOptions = [
-    { value: "ns",      label: "NS (writers)" },
-    { value: "jaggaer", label: "Jaggaer (any)" },
-    ...allMembers.map(m => ({ value: `person:${m.id}`, label: `${m.name} (${m.org === "ns" ? "NS" : "JG"})` })),
+    { value: "ns", label: "NS (writers)" },
+    { value: "jaggaer", label: "Any Jaggaer user" },
+    ...allMembers.map(m => ({ value: `person:${m.id}`, label: `${m.name} (${m.org === "ns" ? "NS" : "Jaggaer"})` })),
   ];
+  const chip = (txt, fg, bg, title) => <span title={title} style={{ ...FONT, fontSize: "0.62rem", fontWeight: 700, color: fg, background: bg, borderRadius: "999px", padding: "2px 8px", whiteSpace: "nowrap" }}>{txt}</span>;
 
   return (
     <div>
-      <div style={{ marginBottom: 24 }}>
-        <div className="ns-eyebrow ns-eyebrow-dark" style={{ marginBottom: 8 }}>Workflow Stage Editor</div>
-        <p style={{ ...FONT, fontSize: "0.85rem", color: "#666", lineHeight: 1.6, maxWidth: 600 }}>
-          Drag stages to reorder. Each stage has one or more <strong>actors</strong> — the person or team whose turn it is.
-          NS stages = upload. Jaggaer/named stages = review. Multiple actors = parallel review. The workflow reads live from this config — no code changes needed.
+      <div style={{ marginBottom: 20 }}>
+        <div className="ns-eyebrow ns-eyebrow-dark" style={{ marginBottom: 8 }}>Review stages</div>
+        <p style={{ ...FONT, fontSize: "0.85rem", color: "#666", lineHeight: 1.6, maxWidth: 640 }}>
+          The path a piece takes, top to bottom. Each stage has <strong>actors</strong> — whose turn it is there.
+          🔒 <strong>Core stages</strong> are built into how the tracker routes work: rename them or change who acts, but they can't be moved or deleted.
+          Custom stages can be added, dragged between Not Started and Approved, and removed once empty.
         </p>
       </div>
 
       <div style={{ display: "flex", flexDirection: "column", gap: "6px", marginBottom: "20px" }}>
         {stages.map((stage, idx) => {
-          const isFirst = idx === 0;
-          const isLast = idx === stages.length - 1;
+          const core = CORE.includes(stage.id);
+          const n = counts[stage.id] || 0;
           const isEditing = editingId === stage.id;
-          const isLocked = stage.id === "not-started" || stage.id === "approved";
-
           return (
-            <div
-              key={stage.id}
-              draggable={!isLocked}
+            <div key={stage.id}
+              draggable={!core}
               onDragStart={e => { setDragging(idx); e.dataTransfer.effectAllowed = "move"; }}
               onDragOver={e => { e.preventDefault(); setDragOver(idx); }}
-              onDrop={e => { e.preventDefault(); if (dragging !== null && dragging !== idx) moveStage(dragging, idx); setDragging(null); setDragOver(null); }}
+              onDrop={e => { e.preventDefault(); if (dragging !== null) moveStage(dragging, idx); setDragging(null); setDragOver(null); }}
               onDragEnd={() => { setDragging(null); setDragOver(null); }}
-              style={{
-                display: "flex", alignItems: "center", gap: "10px",
-                padding: "10px 14px",
-                background: dragOver === idx ? "#f0f7ff" : "#fff",
-                border: `1px solid ${dragOver === idx ? "#c5ddef" : "#e8e3da"}`,
-                borderLeft: `4px solid ${stage.color}`,
-                borderRadius: "4px",
-                cursor: isLocked ? "default" : "grab",
-                opacity: dragging === idx ? 0.5 : 1,
-                transition: "border-color 0.15s, background 0.15s",
-              }}
-            >
-              {/* drag handle */}
-              {!isLocked && <span style={{ color: "#ccc", fontSize: "1rem", cursor: "grab", userSelect: "none" }}>⠿</span>}
-              {isLocked && <span style={{ color: "#ddd", fontSize: "0.7rem", width: "16px" }}>🔒</span>}
-
-              {/* stage pill */}
-              <span style={{ ...FONT, fontSize: "0.72rem", fontWeight: 700, background: stage.bg, color: stage.color, padding: "3px 8px", borderRadius: "3px", whiteSpace: "nowrap", minWidth: "110px", textAlign: "center" }}>
-                {stage.label}
-              </span>
-
-              {/* step number */}
-              <span style={{ ...FONT, fontSize: "0.68rem", color: "#aaa", minWidth: "28px" }}>#{idx + 1}</span>
-
+              style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap", padding: "10px 14px", background: dragOver === idx && dragging !== null ? "#f0f7ff" : "#fff", border: "1px solid #e8e3da", borderLeft: `4px solid ${stage.color}`, borderRadius: "4px", cursor: core ? "default" : "grab", opacity: dragging === idx ? 0.5 : 1 }}>
+              <span style={{ color: core ? "#ccc" : "#bbb", fontSize: core ? "0.7rem" : "1rem", width: "16px", userSelect: "none" }}>{core ? "🔒" : "⠿"}</span>
+              <span style={{ ...FONT, fontSize: "0.68rem", color: "#aaa", minWidth: "24px" }}>#{idx + 1}</span>
+              <span style={{ ...FONT, fontSize: "0.72rem", fontWeight: 700, background: stage.bg, color: stage.color, padding: "3px 8px", borderRadius: "3px", whiteSpace: "nowrap", minWidth: "130px", textAlign: "center" }}>{stage.label}</span>
               {isEditing ? (
-                <div style={{ display: "flex", gap: "8px", flex: 1, flexWrap: "wrap", alignItems: "center" }}>
-                  <input
-                    autoFocus
-                    value={stage.label}
-                    onChange={e => updateStage(stage.id, { label: e.target.value })}
-                    style={{ ...FONT, fontSize: "0.82rem", padding: "5px 8px", border: "1px solid #c5ddef", borderRadius: "3px", width: "160px" }}
-                    placeholder="Stage name"
-                  />
-                  <div style={{ display: "flex", flexDirection: "column", gap: "4px", background: "#f8f8f8", border: "1px solid #c5ddef", borderRadius: "3px", padding: "6px 10px", minWidth: "200px" }}>
-                    <span style={{ ...FONT, fontSize: "0.68rem", color: "#888", fontWeight: 600, letterSpacing: "0.06em", textTransform: "uppercase", marginBottom: "2px" }}>Actors (select all that apply)</span>
-                    {actorOptions.map(o => {
-                      const checked = toActorArray(stage.actor).includes(o.value);
-                      return (
-                        <label key={o.value} style={{ ...FONT, fontSize: "0.78rem", display: "flex", alignItems: "center", gap: "6px", cursor: "pointer", color: checked ? "#1a2535" : "#666" }}>
-                          <input
-                            type="checkbox"
-                            checked={checked}
-                            onChange={() => toggleActor(stage.id, o.value, stage.actor)}
-                            style={{ margin: 0, cursor: "pointer" }}
-                          />
-                          {o.label}
-                        </label>
-                      );
-                    })}
-                    <label style={{ ...FONT, fontSize: "0.78rem", display: "flex", alignItems: "center", gap: "6px", cursor: "pointer", color: (!stage.actor || (Array.isArray(stage.actor) && stage.actor.length === 0)) ? "#c8401a" : "#999", borderTop: "1px solid #e8e3da", marginTop: "4px", paddingTop: "4px" }}>
-                      <input
-                        type="radio"
-                        checked={!stage.actor || (Array.isArray(stage.actor) && stage.actor.length === 0)}
-                        onChange={() => updateStage(stage.id, { actor: null })}
-                        style={{ margin: 0, cursor: "pointer" }}
-                      />
-                      — no actor (terminal)
-                    </label>
+                <div style={{ display: "flex", gap: "8px", flex: 1, flexWrap: "wrap", alignItems: "flex-start" }}>
+                  <input autoFocus value={stage.label} onChange={e => updateStage(stage.id, { label: e.target.value })} placeholder="Stage name"
+                    style={{ ...FONT, fontSize: "0.82rem", padding: "5px 8px", border: "1px solid #c5ddef", borderRadius: "3px", width: "180px" }} />
+                  <div style={{ display: "flex", flexDirection: "column", gap: "4px", background: "#f8f8f8", border: "1px solid #c5ddef", borderRadius: "3px", padding: "6px 10px", minWidth: "220px" }}>
+                    <span style={{ ...FONT, fontSize: "0.66rem", color: "#888", fontWeight: 700, letterSpacing: "0.06em", textTransform: "uppercase" }}>Who acts here (tick all that apply)</span>
+                    {actorOptions.map(o => (
+                      <label key={o.value} style={{ ...FONT, fontSize: "0.78rem", display: "flex", alignItems: "center", gap: "6px", cursor: "pointer", color: toArr(stage.actor).includes(o.value) ? "#1a2535" : "#666" }}>
+                        <input type="checkbox" checked={toArr(stage.actor).includes(o.value)} onChange={() => toggleActor(stage, o.value)} style={{ margin: 0 }} />{o.label}
+                      </label>
+                    ))}
                   </div>
-                  <button onClick={() => setEditingId(null)} style={{ ...FONT, fontSize: "0.72rem", fontWeight: 600, color: "#1e7a45", background: "#e6f5ec", border: "1px solid #86efac", padding: "5px 10px", borderRadius: "3px", cursor: "pointer" }}>Done</button>
+                  <button onClick={() => setEditingId(null)} style={{ ...FONT, fontSize: "0.72rem", fontWeight: 600, color: "#1e7a45", background: "#e6f5ec", border: "1px solid #86efac", padding: "5px 12px", borderRadius: "3px", cursor: "pointer" }}>Done</button>
                 </div>
               ) : (
-                <div style={{ flex: 1, display: "flex", alignItems: "center", gap: "10px" }}>
-                  <span style={{ ...FONT, fontSize: "0.78rem", color: "#555" }}>Actor: <strong>{actorLabel(stage.actor)}</strong></span>
-                  {!isLocked && (
+                <div style={{ flex: 1, display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
+                  <span style={{ ...FONT, fontSize: "0.78rem", color: "#555" }}>Acts: <strong>{actorLabel(stage.actor)}</strong></span>
+                  {n > 0 && chip(`${n} piece${n === 1 ? "" : "s"}`, "#1a3a52", "#e8f2fa", "Pieces currently in this stage (all phases)")}
+                  {SKIPPED[stage.id] && chip("not on the forward path", "#7a4a10", "#fff4e5", SKIPPED[stage.id])}
+                  {NOTES[stage.id] && chip("reviewer set per piece", "#6c3483", "#f5eef8", NOTES[stage.id])}
+                  {stage.actor != null && stage.id !== "live" && stage.id !== "approved" && (
                     <button onClick={() => setEditingId(stage.id)} style={{ ...FONT, fontSize: "0.68rem", color: "#888", background: "transparent", border: "1px solid #e8e3da", padding: "3px 8px", borderRadius: "3px", cursor: "pointer" }}>Edit</button>
                   )}
                 </div>
               )}
-
-              {!isLocked && (
-                <button
-                  onClick={() => removeStage(stage.id)}
-                  title="Remove stage"
-                  style={{ ...FONT, fontSize: "0.72rem", color: "#b03a2e", background: "transparent", border: "1px solid #fca5a5", padding: "3px 8px", borderRadius: "3px", cursor: "pointer", flexShrink: 0 }}
-                >✕</button>
+              {!core && (
+                <button onClick={() => removeStage(stage.id)} disabled={n > 0}
+                  title={n > 0 ? `Move the ${n} piece${n === 1 ? "" : "s"} out of this stage first` : "Remove stage"}
+                  style={{ ...FONT, fontSize: "0.72rem", color: n > 0 ? "#ccc" : "#b03a2e", background: "transparent", border: `1px solid ${n > 0 ? "#e8e3da" : "#fca5a5"}`, padding: "3px 8px", borderRadius: "3px", cursor: n > 0 ? "not-allowed" : "pointer", flexShrink: 0 }}>✕</button>
               )}
             </div>
           );
@@ -1274,30 +1283,17 @@ function AdminWorkflow({ project, setProject }) {
       </div>
 
       <div style={{ display: "flex", gap: "12px", alignItems: "center" }}>
-        <button
-          onClick={addStage}
-          style={{ ...FONT, fontSize: "0.78rem", fontWeight: 600, color: "#c8401a", background: "transparent", border: "1px solid #e8cfc8", padding: "8px 16px", borderRadius: "3px", cursor: "pointer" }}
-        >
-          + Add Stage
-        </button>
-        <button
-          onClick={() => persist(defaultStages)}
-          style={{ ...FONT, fontSize: "0.72rem", color: "#888", background: "transparent", border: "1px solid #e8e3da", padding: "8px 16px", borderRadius: "3px", cursor: "pointer" }}
-        >
-          Reset to defaults
-        </button>
+        <button onClick={addStage} style={{ ...FONT, fontSize: "0.78rem", fontWeight: 600, color: "#c8401a", background: "transparent", border: "1px solid #e8cfc8", padding: "8px 16px", borderRadius: "3px", cursor: "pointer" }}>+ Add custom stage</button>
         <span style={{ ...FONT, fontSize: "0.7rem", color: "#aaa" }}>Changes save automatically to GitHub.</span>
       </div>
 
-      <div style={{ marginTop: 32, padding: "16px 20px", background: "#faf9f7", border: "1px solid #e8e3da", borderRadius: "4px" }}>
-        <div className="ns-eyebrow ns-eyebrow-dark" style={{ marginBottom: 8 }}>How actors work</div>
+      <div style={{ marginTop: 28, padding: "16px 20px", background: "#faf9f7", border: "1px solid #e8e3da", borderRadius: "4px" }}>
+        <div className="ns-eyebrow ns-eyebrow-dark" style={{ marginBottom: 8 }}>How the review flow works</div>
         <ul style={{ ...FONT, fontSize: "0.78rem", color: "#555", lineHeight: 1.7, paddingLeft: "16px" }}>
-          <li><strong>NS (writers)</strong> — NS team members see an Upload button when a piece reaches this stage.</li>
-          <li><strong>Jaggaer (any)</strong> — Any Jaggaer team member sees a Review button.</li>
-          <li><strong>Named person</strong> — Only that specific person sees the Review button. Others on their team can still view and comment.</li>
-          <li><strong>Multiple actors</strong> — Select more than one to make a stage parallel (e.g. Abhishek + Jaggaer). All selected actors see their action button simultaneously.</li>
-          <li><strong>No actor</strong> — Terminal stage. No action button shown (use for "Approved").</li>
-          <li><strong>NS can always reupload</strong> — Regardless of whose turn it is, NS writers can replace the deliverable at any non-terminal stage.</li>
+          <li><strong>Writing → Visnja/Prashanth review → Approved.</strong> The reviewer is chosen per piece (<em>Assigned reviewer</em> in the Briefs tab); only that person gets the turn.</li>
+          <li><strong>Comments and Send Back move a piece to Revisions (with NS).</strong> NS re-uploads and it returns to the same reviewer automatically.</li>
+          <li><strong>Rishabh Review</strong> is optional for standard pieces (a reviewer can route a send-back through it) and is the single review step for ad-hoc articles.</li>
+          <li><strong>Actors</strong>: NS = upload button; named person = only they get Review; "Any Jaggaer user" = all of Jaggaer. NS can always re-upload at any non-final stage.</li>
         </ul>
       </div>
     </div>

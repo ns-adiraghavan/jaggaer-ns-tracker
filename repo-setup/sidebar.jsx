@@ -538,7 +538,7 @@ function computeStats(project, activeMonthId, activePhase) {
   let total = 0, approved = 0, awaiting = 0;
   // "Awaiting Jaggaer" = pieces sitting at a Jaggaer-side stage. Derived from the
   // live workflow so it can't drift when stages are renamed/reordered.
-  const wf = (project.workflow_stages && project.workflow_stages.length) ? project.workflow_stages : [];
+  const wf = window.NS_getWorkflowStages ? window.NS_getWorkflowStages(project) : ((project.workflow_stages && project.workflow_stages.length) ? project.workflow_stages : []);
   const stageById = {}; wf.forEach(s => { stageById[s.id] = s; });
   const jids = new Set((project.team && project.team.jaggaer || []).map(m => "person:" + m.id));
   function jaggaerSide(actor) {
@@ -563,15 +563,24 @@ function computeStats(project, activeMonthId, activePhase) {
         // a cluster whose pieces have all gone live shows 0 approved / not ready.
         const done = piece.status === "approved" || piece.status === "live";
         if (done) { approved++; pA++; cA++; }
-        const st = stageById[piece.status];
-        // Awaiting Jaggaer = pieces sitting at a Jaggaer-side stage that still needs
-        // action. Terminal stages (approved, live, not-started) are never "awaiting".
-        if (st && !done && piece.status !== "not-started" && jaggaerSide(st.actor)) awaiting++;
       }
       byCluster[c.id] = { total: cT, approved: cA, ready: cA === cT && cT > 0 };
       pT += cT;
     }
     byPillar[p.id] = { total: pT, approved: pA };
+  }
+  // Awaiting Jaggaer = pieces sitting at a Jaggaer-side stage that still needs action. Counted in a
+  // separate pass so Ad-Hoc pieces (own pillar/cluster, not on the phase month) are included, matching
+  // the Actions bar. Terminal stages (approved, live, not-started) and NS-side stages never count.
+  for (const p of project.pillars) {
+    for (const c of p.clusters) {
+      if (p.id !== "ad-hoc-articles" && (c.month_id || project.active_month) !== effectiveMonthId) continue;
+      for (const piece of c.pieces) {
+        if (!inPhase(piece) || ["approved", "live", "not-started"].includes(piece.status)) continue;
+        const st = stageById[piece.status];
+        if (st && jaggaerSide(st.actor)) awaiting++;
+      }
+    }
   }
   return { total, approved, awaiting, byPillar, byCluster };
 }

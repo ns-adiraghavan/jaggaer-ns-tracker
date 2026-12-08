@@ -109,7 +109,7 @@ function BPNewTopicModal({ weeks, existingTitles, onClose, onCreate, project, de
         </select>
 
         {clusterId && (<>
-          <div style={lab}>Review by <span style={{ fontWeight: 400, textTransform: "none", letterSpacing: 0 }}>(optional — Visnja or Prashanth)</span></div>
+          <div style={lab}>Assigned reviewer <span style={{ fontWeight: 400, textTransform: "none", letterSpacing: 0 }}>(optional — Visnja or Prashanth)</span></div>
           <select value={reviewer} onChange={e => setReviewer(e.target.value)} style={field}>
             <option value="">Not tagged yet</option>
             {window.NS_REVIEW_OWNER_IDS.map(id => <option key={id} value={id}>{window.NS_reviewOwnerName(id, project) || id}</option>)}
@@ -154,6 +154,7 @@ function BriefsPriorityPanel({ project, setProject, currentUser, adminMode, acti
   const [scope, setScope] = useBPState(isReviewer ? "all" : "phase");   // 'phase' | 'all' — reviewers start across phases
   const [mine, setMine] = useBPState(isReviewer);     // Visnja/Prashanth open on their own briefs
   const [needsMe, setNeedsMe] = useBPState(false);    // only pieces waiting on my review
+  const [withNs, setWithNs] = useBPState(false);       // only pieces I sent back that are with NS
   const [wfilter, setWfilter] = useBPState(null);     // null = default week; 'all' | <cluster id>
   const [busy, setBusy] = useBPState({});             // pieceId -> true while uploading
   const [errors, setErrors] = useBPState({});         // pieceId -> message
@@ -251,7 +252,9 @@ function BriefsPriorityPanel({ project, setProject, currentUser, adminMode, acti
 
   const weekRowsAll = useBPMemo(() => activeWeek === "all" ? rows : rows.filter(r => r.cluster.id === activeWeek), [rows, activeWeek]);
   const needsMeCount = weekRowsAll.filter(r => waitingOnMe(r.piece)).length;
-  const weekRows = useBPMemo(() => needsMe ? weekRowsAll.filter(r => waitingOnMe(r.piece)) : weekRowsAll, [weekRowsAll, needsMe, meId, project]);
+  const isWithNs = (piece) => !!(window.NS_isReviewerOf && window.NS_isReviewerOf(piece, currentUser, project));
+  const withNsCount = weekRowsAll.filter(r => isWithNs(r.piece)).length;
+  const weekRows = useBPMemo(() => needsMe ? weekRowsAll.filter(r => waitingOnMe(r.piece)) : withNs ? weekRowsAll.filter(r => isWithNs(r.piece)) : weekRowsAll, [weekRowsAll, needsMe, withNs, meId, project]);
 
   const counts = useBPMemo(() => {
     const n = { all: weekRows.length, unassigned: 0, P1: 0, P2: 0, P3: 0 };
@@ -480,8 +483,11 @@ function BriefsPriorityPanel({ project, setProject, currentUser, adminMode, acti
           style={{ padding: "6px 10px", fontSize: "0.8rem", border: "1px solid #ddd6c8", borderRadius: "3px", minWidth: "240px", ...BPFONT }}
         />
         <span style={{ marginLeft: "auto", fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.06em", textTransform: "uppercase", color: "#aaa" }}>Priority filter</span>
+        {withNsCount > 0 || withNs ? (
+          <button onClick={() => { setWithNs(v => !v); setNeedsMe(false); }} style={{ padding: "5px 12px", fontSize: "0.72rem", fontWeight: 700, border: "1px solid #b45309", borderRadius: "999px", cursor: "pointer", background: withNs ? "#b45309" : "#fff", color: withNs ? "#fff" : "#b45309" }}>With NS <span style={{ opacity: 0.8 }}>{withNsCount}</span></button>
+        ) : null}
         {needsMeCount > 0 || needsMe ? (
-          <button onClick={() => setNeedsMe(v => !v)} style={{ padding: "5px 12px", fontSize: "0.72rem", fontWeight: 700, border: "1px solid #c8401a", borderRadius: "999px", cursor: "pointer", background: needsMe ? "#c8401a" : "#fff", color: needsMe ? "#fff" : "#c8401a" }}>Needs my review <span style={{ opacity: 0.8 }}>{needsMeCount}</span></button>
+          <button onClick={() => { setNeedsMe(v => !v); setWithNs(false); }} style={{ padding: "5px 12px", fontSize: "0.72rem", fontWeight: 700, border: "1px solid #c8401a", borderRadius: "999px", cursor: "pointer", background: needsMe ? "#c8401a" : "#fff", color: needsMe ? "#fff" : "#c8401a" }}>Needs my review <span style={{ opacity: 0.8 }}>{needsMeCount}</span></button>
         ) : null}
         {chip("all", "All", counts.all)}
         {chip("unassigned", "Unassigned", counts.unassigned)}
@@ -526,18 +532,18 @@ function BriefsPriorityPanel({ project, setProject, currentUser, adminMode, acti
                 <div style={{ fontSize: "0.72rem", color: "#888", marginTop: "2px", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
                   {pillar.label || pillar.id} · {cluster.label || cluster.id}
                 </div>
-                {pillar.id !== "ad-hoc-articles" && (() => {
+                {(pillar.id !== "ad-hoc-articles" || piece.status === "marketing-review") && (() => {
                   const oid = ownerOf(piece);
                   const explicit = piece.review_owner || "";
                   const nNotes = ((project.feedback || {})[piece.id] || []).length;
                   return (
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap", marginTop: "6px" }}>
                       <label style={{ display: "inline-flex", alignItems: "center", gap: "5px", fontSize: "0.7rem", fontWeight: 600, color: oid ? "#6c3483" : "#b05e00" }}>
-                        Review by
+                        Assigned reviewer
                         <select value={explicit || oid || ""} disabled={!canUpload}
                           onChange={e => patchPiece(piece.id, pc => { if (e.target.value) pc.review_owner = e.target.value; else delete pc.review_owner; pc.last_updated = new Date().toISOString(); pc.last_updated_by = meId; })}
                           style={{ ...BPFONT, fontSize: "0.7rem", padding: "2px 6px", border: "1px solid " + (oid ? "#dccce8" : "#f0cfa6"), borderRadius: "3px", background: oid ? "#f5eef8" : "#fef3e8", color: "inherit", fontWeight: 600 }}>
-                          <option value="">— tag reviewer —</option>
+                          <option value="">— unassigned —</option>
                           {window.NS_REVIEW_OWNER_IDS.map(id => <option key={id} value={id}>{window.NS_reviewOwnerName(id, project) || id}</option>)}
                         </select>
                       </label>
@@ -550,6 +556,16 @@ function BriefsPriorityPanel({ project, setProject, currentUser, adminMode, acti
                     </div>
                   );
                 })()}
+                {isWithNs(piece) && (
+                  <label style={{ ...BPFONT, display: "inline-flex", alignItems: "center", gap: "6px", marginTop: "6px", fontSize: "0.7rem", fontWeight: 600, color: "#b45309" }}>
+                    When NS has fixed it
+                    <select value={piece.return_to_stage || window.NS_revisionsOrigin(piece)}
+                      onChange={e => patchPiece(piece.id, pc => { pc.return_to_stage = e.target.value; pc.last_updated = new Date().toISOString(); pc.last_updated_by = meId; })}
+                      style={{ ...BPFONT, fontSize: "0.7rem", padding: "2px 6px", border: "1px solid #f0cfa6", borderRadius: "3px", background: "#fff4e5", color: "inherit", fontWeight: 600 }}>
+                      {window.NS_afterFixOptions(piece, project).map(o => <option key={o.id} value={o.id}>{o.label}</option>)}
+                    </select>
+                  </label>
+                )}
                 {files.length > 0 && (
                   <div style={{ display: "flex", flexWrap: "wrap", gap: "6px", marginTop: "6px" }}>
                     {files.map((bf, i) => (
@@ -569,6 +585,10 @@ function BriefsPriorityPanel({ project, setProject, currentUser, adminMode, acti
               </span>
 
               <div style={{ display: "flex", gap: "8px", alignItems: "center" }}>
+                {onOpenPiece && isWithNs(piece) && (
+                  <button onClick={() => onOpenPiece(cluster.id, piece.id, pillar.id, piece.phase || 1, "review")} title="See where this goes after NS fixes it, or take it back"
+                    style={{ ...BPFONT, padding: "7px 14px", fontSize: "0.76rem", fontWeight: 700, borderRadius: "3px", cursor: "pointer", whiteSpace: "nowrap", border: "1px solid #b45309", background: "#fff", color: "#b45309" }}>Manage</button>
+                )}
                 {onOpenPiece && waitingOnMe(piece) && (
                   <button onClick={() => onOpenPiece(cluster.id, piece.id, pillar.id, piece.phase || 1, "review")} title="Give your verdict and feedback"
                     style={{ ...BPFONT, padding: "7px 14px", fontSize: "0.76rem", fontWeight: 700, borderRadius: "3px", cursor: "pointer", whiteSpace: "nowrap", border: "1px solid #c8401a", background: "#c8401a", color: "#fff" }}>Review</button>

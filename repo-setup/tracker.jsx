@@ -88,11 +88,16 @@ const STAGE_NAME_DEFAULTS = {
     addActors: ["person:m-72umx"],
   },
 };
+// "Revisions (with NS)": where a piece sits after a reviewer comments / sends it back, until NS
+// re-uploads. NS-actor, never part of the forward path (see NS_forwardStage); the piece returns to the
+// reviewer recorded in `return_to_stage`. Injected on read when the live config lacks it so older
+// project.json files keep working.
+const REVISIONS_STAGE = { id: "revisions", label: "Revisions (with NS)", color: "#b45309", bg: "#fff4e5", actor: "ns", optional: true };
 const _stageNormCache = new WeakMap();
 function normalizeWorkflowStages(stages) {
   if (!stages) return stages;
   if (_stageNormCache.has(stages)) return _stageNormCache.get(stages);
-  const out = stages.map(st => {
+  const out0 = stages.map(st => {
     const d = STAGE_NAME_DEFAULTS[st.id];
     if (!d) return st;
     const label = d.legacy.includes(String(st.label || "").trim().toLowerCase()) ? d.label : st.label;
@@ -100,6 +105,13 @@ function normalizeWorkflowStages(stages) {
     const actor = [...cur, ...d.addActors.filter(a => !cur.includes(a))];
     return { ...st, label, actor };
   });
+  let out = out0;
+  if (!out0.some(st => st.id === "revisions")) {
+    const wi = out0.findIndex(st => st.id === "writing");
+    const mi = out0.findIndex(st => st.id === "marketing-review");
+    const at = wi >= 0 ? wi + 1 : (mi >= 0 ? mi : out0.length);
+    out = [...out0.slice(0, at), REVISIONS_STAGE, ...out0.slice(at)];
+  }
   _stageNormCache.set(stages, out);
   return out;
 }
@@ -127,6 +139,17 @@ function NS_reviewOwnerId(piece, project) {
 }
 window.NS_REVIEW_OWNER_IDS = NS_REVIEW_OWNER_IDS;
 window.NS_reviewOwnerId = NS_reviewOwnerId;
+// At the shared Visnja/Prashanth stage only the piece's assigned reviewer has the turn
+// (other Jaggaer users can still open/observe). Every "whose turn" check goes through this.
+function NS_ownerAllows(piece, user, project) {
+  if (!piece || !user) return false;
+  if (piece.status === "marketing-review" && user.org === "jaggaer") {
+    const oid = NS_reviewOwnerId(piece, project);
+    if (oid) return user.id === oid;
+  }
+  return true;
+}
+window.NS_ownerAllows = NS_ownerAllows;
 window.NS_reviewOwnerName = (id, project) => _firstName(_jaggaerMember(project, id)) || (id === "m-pifrn" ? "Visnja" : id === "m-14bwv" ? "Prashanth" : null);
 function NS_stageLabelFor(piece, stage, project) {
   if (!stage) return "";
@@ -159,6 +182,67 @@ function getWorkflowStages(project) {
     : DEFAULT_WORKFLOW_STAGES);
 }
 window.NS_getWorkflowStages = getWorkflowStages;
+// Where an NS upload / submit sends a piece next.
+//  1. a stored return_to_stage (reviewer asked for revisions → straight back to them)
+//  2. Ad-Hoc pieces: always Rishabh Review (ed-review); the old ad-hoc-review stage is retired
+//  3. otherwise the next stage in the workflow, skipping the Revisions holding stage
+function NS_forwardStage(piece, stages, project) {
+  const byId = id => {
+    if (id === "ad-hoc-review") id = "ed-review"; // legacy alias
+    return stages.find(x => x.id === id) || null;
+  };
+  if (piece.return_to_stage) { const r = byId(piece.return_to_stage); if (r) return r; }
+  if (isAdHoc(piece) && ["not-started", "writing", "revisions", "ed-review", "ad-hoc-review"].includes(piece.status)) {
+    const r = byId("ed-review"); if (r) return r;
+  }
+  if (piece.status === "marketing-review" || piece.status === "ed-review") {
+    const same = byId(piece.status); if (same) return same; // resubmission: stays with the same reviewer
+  }
+  const idx = stages.findIndex(x => x.id === piece.status);
+  for (let i = idx + 1; i < stages.length; i++) if (stages[i].id !== "revisions") return stages[i];
+  return null;
+}
+window.NS_forwardStage = NS_forwardStage;
+
+// ─── Review state helpers — ONE source of truth for pane, Briefs tab and Actions bar ─────────────────
+// While a piece is in Revisions: revisions_from = the review stage that sent it back,
+// return_to_stage = where it goes after NS re-uploads ("back to me", Rishabh Review, or Approved).
+function NS_revisionsOrigin(piece) {
+  if (!piece) return null;
+  if (piece.status !== "revisions") return piece.status === "ad-hoc-review" ? "ed-review" : piece.status;
+  if (piece.revisions_from) return piece.revisions_from;
+  if (piece.return_to_stage === "marketing-review" || piece.return_to_stage === "ed-review") return piece.return_to_stage;
+  return isAdHoc(piece) ? "ed-review" : "marketing-review";
+}
+// The reviewer who sent a piece back (and who may still change where it goes / take it back).
+function NS_isReviewerOf(piece, user, project) {
+  if (!piece || !user || user.org !== "jaggaer" || piece.status !== "revisions") return false;
+  const origin = NS_revisionsOrigin(piece);
+  const st = getWorkflowStages(project).find(x => x.id === origin);
+  return !!st && actorMatchesUser(st.actor, user) && NS_ownerAllows({ ...piece, status: origin }, user, project);
+}
+// Valid "after NS fixes it" destinations for a piece sitting at / sent back from a review stage.
+function NS_afterFixOptions(piece, project) {
+  const stages = getWorkflowStages(project);
+  const origin = NS_revisionsOrigin(piece);
+  const oi = stages.findIndex(x => x.id === origin);
+  const opts = [{ id: origin, label: "Send it back to me", hint: "I'll check the fixes myself" }];
+  stages.forEach((x, i) => {
+    if (i <= oi) return;
+    if (x.id === "ed-review") opts.push({ id: "ed-review", label: "Skip me — go to " + x.label, hint: "Quick fix, but worth a content check" });
+    if (x.id === "approved") opts.push({ id: "approved", label: "Skip me — mark Approved", hint: "Quick fix, no further review" });
+  });
+  return opts;
+}
+function NS_revisionsPatch(piece, from, dest, by) {
+  return { status: "revisions", revisions_from: from, return_to_stage: dest || from,
+    last_updated: new Date().toISOString(), last_updated_by: by,
+    status_history: appendStatusHistory(piece, "revisions", by) };
+}
+window.NS_revisionsOrigin = NS_revisionsOrigin;
+window.NS_isReviewerOf = NS_isReviewerOf;
+window.NS_afterFixOptions = NS_afterFixOptions;
+
 window.NS_pieceTurnFor = (piece, user, project) => pieceTurnFor(piece, user, project);
 
 // ─── Optional (skippable) stages ──────────────────────────────────────────────
@@ -168,7 +252,7 @@ window.NS_pieceTurnFor = (piece, user, project) => pieceTurnFor(piece, user, pro
 // advances a piece by walking to the next stage, optional stages are skipped.
 // Detected by an explicit `optional` flag OR by id, so it works whether or not
 // the live config carries the flag.
-const OPTIONAL_STAGE_IDS = new Set(["ed-review"]);
+const OPTIONAL_STAGE_IDS = new Set(["ed-review", "revisions"]);
 function isOptionalStage(stage) {
   return !!stage && (stage.optional === true || OPTIONAL_STAGE_IDS.has(stage.id));
 }
@@ -202,6 +286,7 @@ function syncWorkflowGlobals(project) {
   STATUS_META = buildStatusMeta(stagesWithAdHoc);
   STATUS_ORDER = stagesWithAdHoc.map(s => s.id);
   IN_MOTION_STATUSES = stagesWithAdHoc.filter(s => s.id !== "not-started" && s.id !== "approved" && s.id !== "live").map(s => s.id);
+  window.STATUS_META = STATUS_META; // admin + Claude rail read this; it must follow the live workflow
 }
 window.NS_syncWorkflow = syncWorkflowGlobals;
 
@@ -231,7 +316,7 @@ function pieceTurnFor(piece, user, project) {
   if (!st || piece.status === "approved" || piece.status === "live" || piece.status === "not-started") {
     return { isTurn: false, mode: "history", awaitsJaggaer: false };
   }
-  const isTurn = actorMatchesUser(st.actor, user);
+  const isTurn = actorMatchesUser(st.actor, user) && NS_ownerAllows(piece, user, project);
   const isNS = user.org === "ns";
   return {
     isTurn,
@@ -744,21 +829,23 @@ function FilterBar({ project, currentWeek, onOpenPiece, activeFilter, setActiveF
   // never surface in "Your Turn" / "Awaiting Your Review" or the Recent list.
   const terminalIds = new Set(["not-started", "approved", "live"]);
 
-  const myActions = [], recent = [];
+  const myActions = [], recent = [], withNsMine = [];
   const byStage = {};
 
   const phase = activePhase || 1;
   for (const pillar of project.pillars) {
-    if ((pillar.phase || 1) !== phase) continue; // phase-scoped
+    // Phase scoping is by PIECE phase only: the Ad-Hoc pillar has no phase of its own but its pieces do.
     for (const cluster of pillar.clusters) {
       for (const piece of cluster.pieces) {
         if ((piece.phase || 1) !== phase) continue;
-        if (!terminalIds.has(piece.status) && myTurnStageIds.has(piece.status)) {
+        if (!terminalIds.has(piece.status) && currentUser && pieceTurnFor(piece, currentUser, project).isTurn) {
           myActions.push({ piece, cluster, pillar });
         }
+        if (currentUser && NS_isReviewerOf(piece, currentUser, project)) withNsMine.push({ piece, cluster, pillar });
         const ts = piece.last_updated || piece.last_upload;
         if (ts && !terminalIds.has(piece.status)) recent.push({ piece, cluster, pillar, ts });
-        (byStage[piece.status] = byStage[piece.status] || []).push({ piece, cluster, pillar });
+        const _sk = piece.status === "marketing-review" ? "marketing-review:" + (NS_reviewOwnerId(piece, project) || "none") : piece.status;
+        (byStage[_sk] = byStage[_sk] || []).push({ piece, cluster, pillar });
       }
     }
   }
@@ -771,18 +858,28 @@ function FilterBar({ project, currentWeek, onOpenPiece, activeFilter, setActiveF
   // One quick chip per workflow stage that currently holds pieces — lets anyone
   // see at a glance which topics sit at which stage. Reads the live workflow.
   function hexA(c, a) { return (typeof c === "string" && c.startsWith("#")) ? c + a : c; }
-  const stageChips = stages
-    .filter(s => (byStage[s.id] || []).length > 0)
-    .map(s => ({
-      id: `stage:${s.id}`,
-      label: `${byStage[s.id].length} · ${s.label}`,
-      color: s.color || "#555",
-      bg: s.bg || "#f5f2ec",
-      activeBg: s.bg || "#ede8e0",
-      border: hexA(s.color, "33") || "#d4cfc8",
-      items: byStage[s.id],
-      tag: null,
-    }));
+  const stageChips = [];
+  stages.forEach(s => {
+    // The shared review stage is split per assigned reviewer so each chip reads "Visnja Review" / "Prashanth Review".
+    const keys = s.id === "marketing-review" ? [...NS_REVIEW_OWNER_IDS, "none"].map(k => "marketing-review:" + k) : [s.id];
+    keys.forEach(k => {
+      const items = byStage[k] || [];
+      if (!items.length) return;
+      const lbl = s.id === "marketing-review"
+        ? (k.endsWith(":none") ? "Unassigned Review" : (window.NS_reviewOwnerName(k.split(":")[1], project) || "Reviewer") + " Review")
+        : s.label;
+      stageChips.push({
+        id: `stage:${k}`,
+        label: `${items.length} · ${lbl}`,
+        color: s.color || "#555",
+        bg: s.bg || "#f5f2ec",
+        activeBg: s.bg || "#ede8e0",
+        border: hexA(s.color, "33") || "#d4cfc8",
+        items,
+        tag: null,
+      });
+    });
+  });
 
   const chips = [
     myActions.length > 0 && {
@@ -790,6 +887,11 @@ function FilterBar({ project, currentWeek, onOpenPiece, activeFilter, setActiveF
       color: "#1e6fa8", bg: "#e8f2fa", activeBg: "#d4e8f7", border: "#c5ddef",
       items: myActions,
       tag: currentUser?.org === "jaggaer" ? "Awaiting review" : "Your turn",
+    },
+    withNsMine.length > 0 && {
+      id: "withns", label: `${withNsMine.length} With NS (mine)`,
+      color: "#b45309", bg: "#fff4e5", activeBg: "#fde9cc", border: "#f0cfa6",
+      items: withNsMine, tag: "With NS",
     },
     recentTop.length > 0 && {
       id: "recent", label: `${recentTop.length} Recent`,
@@ -910,7 +1012,7 @@ function FilterBar({ project, currentWeek, onOpenPiece, activeFilter, setActiveF
                       <span style={{ ...PANEL, fontSize: "0.65rem", color: "#aaa" }}>{who} · {relTime(ts)}</span>
                     )}
                     <span style={{ ...PANEL, fontSize: "0.67rem", fontWeight: 600, color: sm.color, background: sm.bg, padding: "1px 6px", borderRadius: "2px" }}>
-                      {sm.label}
+                      {NS_stageLabelFor(piece, { id: piece.status, label: sm.label }, project)}
                     </span>
                     <span style={{ color: chip.color, fontSize: "0.75rem" }}>→</span>
                   </div>
@@ -1921,7 +2023,7 @@ function PieceRow({ piece, cluster, pillar, isAnchor, isLast, project, openPiece
   const currentStageIdx = stageOrder.indexOf(piece.status);
   const isAdHocReviewStage = piece.status === "ad-hoc-review";
   const currentStage = isAdHocReviewStage ? getAdHocReviewStage(project) : stages.find(s => s.id === piece.status);
-  const nextStage = isAdHocReviewStage ? null : (stages[currentStageIdx + 1] || null);
+  const nextStage = NS_forwardStage(piece, stages, project);
 
   function actorMatches(actor) {
     if (!actor) return false;
@@ -1944,15 +2046,16 @@ function PieceRow({ piece, cluster, pillar, isAnchor, isLast, project, openPiece
     if (!currentStage || piece.status === "approved" || piece.status === "live") return null;
     // Ad-hoc, Not Started: no brief step — NS submits the draft straight to Ad-Hoc Review.
     if (isAdHoc(piece) && piece.status === "not-started") {
-      return isNS ? { label: `Submit → ${getAdHocReviewStage(project).label}`, mode: "upload" } : null;
+      return isNS ? { label: `Submit → ${nextStage ? nextStage.label : "Rishabh Review"}`, mode: "upload" } : null;
     }
     const actor = currentStage.actor;
-    if (!actorMatches(actor)) return null;
+    if (!actorMatches(actor) || !NS_ownerAllows(piece, currentUser, project)) return null;
     // Label logic
     if (piece.status === "not-started") return { label: "Upload Brief", mode: "brief" };
     if (hasActorType(actor, "ns") || isNS) {
-      const displayNext = isAdHocPreReview(piece) ? getAdHocReviewStage(project) : nextStage;
-      return { label: displayNext ? `Submit → ${NS_stageLabelFor(piece, displayNext, project)}` : "Submit", mode: "upload" };
+      const displayNext = nextStage;
+      const verb = piece.status === "revisions" ? "Submit fixes" : "Submit";
+      return { label: displayNext ? `${verb} → ${NS_stageLabelFor(piece, displayNext, project)}` : verb, mode: "upload" };
     }
     // Named person or Jaggaer reviewer
     return { label: "Review", mode: "review" };
@@ -2435,9 +2538,9 @@ function PieceDrawer({ piece, cluster, pillar, project, mode, setMode, updatePie
   const currentStageIdx = stageOrder.indexOf(piece.status);
   const isAdHocReviewStage = piece.status === "ad-hoc-review";
   const currentStage = isAdHocReviewStage ? getAdHocReviewStage(project) : stages.find(s => s.id === piece.status);
-  const nextStage = isAdHocReviewStage ? null : (stages[currentStageIdx + 1] || null);
+  const nextStage = NS_forwardStage(piece, stages, project);
   // For ad-hoc pieces still writing, the real next stage is Ad-Hoc Review, not the standard chain's marketing-review.
-  const displayNextStage = isAdHocPreReview(piece) ? getAdHocReviewStage(project) : nextStage;
+  const displayNextStage = nextStage;
 
   function actorMatches(actor) {
     if (!actor) return false;
@@ -2456,12 +2559,12 @@ function PieceDrawer({ piece, cluster, pillar, project, mode, setMode, updatePie
     return actors.includes(type);
   }
 
-  const isCurrentActor = currentStage && actorMatches(currentStage.actor);
+  const isCurrentActor = currentStage && actorMatches(currentStage.actor) && NS_ownerAllows(piece, currentUser, project);
   const canBrief = !!currentUser && piece.status === "not-started" && !isAdHoc(piece); // anyone can upload a brief (not for ad-hoc)
   // NS (or admin) can upload/reupload at any non-terminal stage, regardless of whose actor turn it is
   // NS can upload in approved state too — that's how they move a piece to "live".
   const canUpload = (isNS || adminMode) && (piece.status !== "not-started" || isAdHoc(piece)) && piece.status !== "live";
-  const canReview = isCurrentActor && !isNS && piece.status !== "not-started" && piece.status !== "approved";
+  const canReview = (isCurrentActor && !isNS && piece.status !== "not-started" && piece.status !== "approved") || NS_isReviewerOf(piece, currentUser, project);
   // canReplace is now redundant (canUpload covers it), kept as false to avoid stale tab
   const canReplace = false;
   // Ad-Hoc pieces in ad-hoc-review have an uploaded deliverable by definition (writing → ad-hoc-review only
@@ -2472,7 +2575,7 @@ function PieceDrawer({ piece, cluster, pillar, project, mode, setMode, updatePie
     <div className={`ns-piece-drawer${mode === "preview" || mode === "annotate" ? " is-preview" : ""}`}>
       <div className="ns-drawer-tabs">
         {canBrief && <button className={`ns-drawer-tab is-primary-tab ${mode==="brief"?"is-active":""}`} onClick={() => setMode("brief")}>Upload Brief</button>}
-        {canUpload && <button className={`ns-drawer-tab is-primary-tab ${mode==="upload"?"is-active":""}`} onClick={() => setMode("upload")}>{displayNextStage ? `Submit → ${displayNextStage.label}` : "Submit"}</button>}
+        {canUpload && <button className={`ns-drawer-tab is-primary-tab ${mode==="upload"?"is-active":""}`} onClick={() => setMode("upload")}>{displayNextStage ? `${piece.status === "revisions" ? "Submit fixes" : "Submit"} → ${NS_stageLabelFor(piece, displayNextStage, project)}` : "Submit"}</button>}
         {canReplace && <button className={`ns-drawer-tab ${mode==="replace"?"is-active":""}`} onClick={() => setMode("replace")} title="Replace your draft before it enters review">↩ Replace Draft</button>}
         {canReview && <button className={`ns-drawer-tab is-primary-tab ${mode==="review"?"is-active":""}`} onClick={() => setMode("review")}>Review</button>}
         {hasDeliverable && <button className={`ns-drawer-tab ${mode==="annotate"?"is-active":""}`} onClick={() => setMode("annotate")}>Preview & Comment</button>}
@@ -2492,7 +2595,7 @@ function PieceDrawer({ piece, cluster, pillar, project, mode, setMode, updatePie
           ? <WhitepaperUploadPanel piece={piece} cluster={cluster} pillar={pillar} project={project} currentUser={currentUser} updatePiece={updatePiece} stages={stages} />
           : <UploadPanel piece={piece} cluster={cluster} pillar={pillar} project={project} currentUser={currentUser} updatePiece={updatePiece} stages={stages} />)}
         {mode === "replace" && canReplace && <ReplaceDraftPanel piece={piece} cluster={cluster} pillar={pillar} project={project} currentUser={currentUser} updatePiece={updatePiece} stages={stages} onDone={() => setMode("details")} />}
-        {mode === "review" && canReview && <ReviewPanel piece={piece} cluster={cluster} project={project} currentUser={currentUser} updatePiece={updatePiece} addFeedback={addFeedback} stages={stages} stageMeta={stageMeta} onDone={() => setMode("history")} />}
+        {mode === "review" && canReview && <ReviewPanel key={piece.id + ":" + piece.status} piece={piece} cluster={cluster} pillar={pillar} project={project} currentUser={currentUser} updatePiece={updatePiece} addFeedback={addFeedback} stages={stages} stageMeta={stageMeta} onDone={() => setMode("history")} />}
         {mode === "preview" && hasDeliverable && <PreviewPanel piece={piece} cluster={cluster} pillar={pillar} project={project} />}
         {mode === "annotate" && hasDeliverable && <AnnotatePanel piece={piece} cluster={cluster} pillar={pillar} project={project} currentUser={currentUser} addFeedback={addFeedback} updatePiece={updatePiece} canReview={canReview} onGoToReview={() => setMode("review")} onDone={() => setMode("history")} />}
         {mode === "history" && <NotesHistory piece={piece} project={project} />}
@@ -2524,7 +2627,15 @@ function EditPiecePanel({ piece, cluster, project, updatePiece, onDone }) {
   }
 
   function save() {
-    updatePiece(cluster.id, piece.id, form);
+    const patch = { ...form };
+    if (form.status !== piece.status) {
+      // A manual status change must not leave a stale return target behind, and should show in the timeline.
+      patch.return_to_stage = form.status === "revisions" ? (piece.return_to_stage || null) : null;
+      patch.revisions_from = form.status === "revisions" ? (piece.revisions_from || null) : null;
+      patch.last_updated = new Date().toISOString();
+      patch.status_history = appendStatusHistory(piece, form.status, "admin");
+    }
+    updatePiece(cluster.id, piece.id, patch);
     setSaved(true);
     setTimeout(() => { setSaved(false); onDone(); }, 900);
   }
@@ -2548,7 +2659,6 @@ function EditPiecePanel({ piece, cluster, project, updatePiece, onDone }) {
         <label className="ns-edit-label">Status
           <select className="ns-edit-input ns-edit-select" value={form.status} onChange={field("status")}>
             {getWorkflowStages(project).map(s => <option key={s.id} value={s.id}>{s.label}</option>)}
-            {isAdHoc(piece) && !getWorkflowStages(project).some(s => s.id === "ad-hoc-review") && <option value="ad-hoc-review">{getAdHocReviewStage(project).label}</option>}
           </select>
         </label>
         <label className="ns-edit-label">Assignee
@@ -2709,13 +2819,13 @@ function UploadPanel({ piece, cluster, pillar, project, currentUser, updatePiece
   const workflowStages = stages || getWorkflowStages(project);
   const stageOrder = workflowStages.map(s => s.id);
   const currentIdx = stageOrder.indexOf(piece.status);
-  const nextStage = workflowStages[currentIdx + 1] || null;
+  const nextStage = NS_forwardStage(piece, workflowStages, project);
   const nextRev = (piece.revision_count || 0) + 1;
   // Ad-Hoc Articles skip the standard chain: writing → ad-hoc-review directly.
   // A re-upload while the piece is already IN ad-hoc-review is a resubmission: it stays in
   // Ad-Hoc Review (new revision, reviewer re-cued). Without this, `stages` (which has no
   // ad-hoc-review entry) gives currentIdx = -1 and nextStage = stages[0] ("Not Started").
-  const adHocNext = (isAdHocPreReview(piece) || piece.status === "ad-hoc-review") ? getAdHocReviewStage(project) : null;
+  const adHocNext = null; // ad-hoc routing now lives in NS_forwardStage (→ Rishabh Review)
 
   async function handleFile(file) {
     setStage("uploading"); setFilename(file.name); setBytes(file.size);
@@ -2739,6 +2849,7 @@ function UploadPanel({ piece, cluster, pillar, project, currentUser, updatePiece
       revision_count: nextRev,
       deliverable_ext: payload.ext,
       return_to_stage: null, // consumed — clear it
+      revisions_from: null,
       last_upload: new Date().toISOString(),
       last_upload_by: currentUser.id,
       last_updated: new Date().toISOString(),
@@ -2823,7 +2934,7 @@ function WhitepaperUploadPanel({ piece, cluster, pillar, project, currentUser, u
   const workflowStages = stages || getWorkflowStages(project);
   const stageOrder = workflowStages.map(s => s.id);
   const currentIdx = stageOrder.indexOf(piece.status);
-  const nextStage = workflowStages[currentIdx + 1] || null;
+  const nextStage = NS_forwardStage(piece, workflowStages, project);
   const nextRev = (piece.revision_count || 0) + 1;
 
   // Per-file state: idle | uploading | done | error
@@ -2889,6 +3000,7 @@ function WhitepaperUploadPanel({ piece, cluster, pillar, project, currentUser, u
       deliverable_ext: "pdf",            // primary = pdf
       wp_has_html: htmlReady,            // flag: companion HTML also present
       return_to_stage: null,
+      revisions_from: null,
       last_upload: new Date().toISOString(),
       last_upload_by: currentUser.id,
       last_updated: new Date().toISOString(),
@@ -3008,222 +3120,223 @@ function WhitepaperUploadPanel({ piece, cluster, pillar, project, currentUser, u
   );
 }
 
-// ─── Review Panel — unified for all non-NS review stages ─────────────────────
-// Handles any stage where actor is "jaggaer" or "person:<id>".
-// On "approved" → advances to next workflow stage.
-// On "needs-revision" → sends back to the most recent NS stage (writing).
-// On "question" → leaves status unchanged, logs the note.
-function ReviewPanel({ piece, cluster, project, currentUser, updatePiece, addFeedback, stages, stageMeta, onDone }) {
-  const [verdict, setVerdict] = useStateTR("approved");
-  const [body, setBody] = useStateTR("");
-  const [submitting, setSubmitting] = useStateTR(false);
-  // Visnja-only: on a send-back, tick this to route the NS re-upload through the
-  // Content reviewer instead of straight to Approved. Default off (cosmetic fix).
-  const [routeContentReview, setRouteContentReview] = useStateTR(false);
+// ─── Review decision UI ──────────────────────────────────────────────────────
+// One flow for every reviewer (Visnja, Prashanth, Rishabh): Approve, or send back to NS and choose where the
+// piece goes AFTER NS fixes it (back to me / skip me). The same fields (return_to_stage, revisions_from) drive
+// this panel, the side-rail strip, the Briefs tab and the Actions bar, so they cannot disagree.
+const RV_FONT = { fontFamily: "Noto Sans, sans-serif" };
 
-  const inputRef = useRefTR(null);
-
-  const workflowStages = stages || getWorkflowStages(project);
-  const stageOrder = workflowStages.map(s => s.id);
-  const isAdHocReviewStage = piece.status === "ad-hoc-review";
-  const currentIdx = stageOrder.indexOf(piece.status);
-  const currentStage = isAdHocReviewStage ? getAdHocReviewStage(project) : workflowStages[currentIdx];
-  const nextStage = isAdHocReviewStage ? null : (workflowStages[currentIdx + 1] || null);
-  // Where an approval actually lands — the next NON-optional stage. Content
-  // reviewer (ed-review) is optional, so approving at Visnja skips it → Approved.
-  const advanceId = isAdHocReviewStage ? "approved" : firstNonOptionalStageId(workflowStages, currentIdx + 1);
-  const advanceStage = workflowStages.find(s => s.id === advanceId) || (stageMeta && stageMeta[advanceId]) || { id: advanceId, label: advanceId };
-  // If the immediately-next stage is the optional content-review gate, THIS
-  // reviewer (Visnja) is the one who decides whether the revision needs it.
-  const contentGateStage = (!isAdHocReviewStage && isOptionalStage(nextStage)) ? nextStage : null;
-  // "Send back" goes to the nearest NS-actor stage before current.
-  // Return-to-sender: after NS fixes and re-uploads, the piece jumps back to
-  // THIS reviewer's stage (not restarting from Abhishek/Orlagh).
-  // Ad-Hoc Articles only ever send back to "writing" — there's no chain to walk.
-  const sendBackStage = isAdHocReviewStage
-    ? { id: "writing" }
-    : ([...workflowStages].slice(0, currentIdx).reverse().find(s => s.actor === "ns")
-       || workflowStages.find(s => s.id === "writing")
-       || workflowStages[0]);
-  const isLastStage = isAdHocReviewStage ? true : (advanceId === "approved" || advanceId === "live");
-  const FONT = { fontFamily: "Noto Sans, sans-serif" };
-
-  async function submit() {
-    if (!body.trim() && verdict !== "approved") return;
-    setSubmitting(true);
-    let newStatus = piece.status;
-    let extraFields = {};
-    if (verdict === "approved") {
-      // Advance to the next non-optional stage — Content reviewer is skipped by default.
-      newStatus = isAdHocReviewStage ? "approved" : advanceId;
-      extraFields = { return_to_stage: null }; // clear any pending return
-    } else if (verdict === "needs-revision") {
-      newStatus = sendBackStage.id;
-      // Where the piece lands when NS re-uploads:
-      //  · At the Visnja gate: cosmetic fix (toggle off) → straight to Approved;
-      //    significant (toggle on) → through the Content reviewer.
-      //  · Any other reviewer: return-to-sender (back to this reviewer's stage).
-      const returnTo = contentGateStage
-        ? (routeContentReview ? contentGateStage.id : advanceId)
-        : piece.status;
-      extraFields = { return_to_stage: returnTo };
-    }
-    // "question" keeps current status
-    const entry = {
-      id: "fb-"+Math.random().toString(36).slice(2,8),
-      author: currentUser.id, verdict,
-      body: body.trim() || "(no note)",
-      ts: new Date().toISOString(),
-      stage: piece.status,
-    };
-    addFeedback(piece.id, entry);
-    updatePiece(cluster.id, piece.id, {
-      status: newStatus,
-      last_updated: new Date().toISOString(),
-      last_updated_by: currentUser.id,
-      status_history: appendStatusHistory(piece, newStatus, currentUser.id),
-      ...extraFields,
-    });
-    // Fire approval notification when piece reaches final "approved" status
-    if (newStatus === "approved") {
-      // Build the GitHub path to the deliverable so the server can fetch + embed the HTML
-      const _monthId = project.active_month || "month-1";
-      const _rev = piece.revision_count || 1;
-      const _deliverablePath = `content/${_monthId}/${pillar.id}/${cluster.id}/${piece.id}/deliverable-v${_rev}.html`;
-      fetch("/api/notify", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          type: "piece-approved",
-          piece: {
-            id: piece.id,
-            title: piece.title,
-            format: piece.format || "",
-            url: piece.url || "",          // target CMS URL (may be empty)
-            deliverablePath: _deliverablePath, // GitHub repo path to the .html file
-          },
-          cluster: cluster.label,
-          pillar: pillar.label || "",
-          approvedBy: currentUser.name || currentUser.id,
-          note: body.trim(),
-        }),
-      }).catch(() => {}); // fire-and-forget; don't block UI on email failure
-    }
-    await new Promise(r => setTimeout(r, 300));
-    setSubmitting(false); setBody(""); onDone();
-  }
-
+function ReviewDestinationPicker({ piece, project, value, onChange }) {
+  const opts = NS_afterFixOptions(piece, project);
   return (
-    <div className="ns-feedback">
-      <div className="ns-feedback-l">
-        <div className="ns-eyebrow ns-eyebrow-dark" style={{marginBottom:10}}>
-          {currentStage?.label || "Review"} — Your Verdict
-        </div>
-        <div className="ns-verdict-row">
-          {["approved","needs-revision","question"].map(v => (
-            <button key={v} className={`ns-verdict ${verdict===v?`is-on ${v}`:""}`} onClick={() => setVerdict(v)}>
-              <span className="ns-verdict-glyph">{VERDICT_META[v].glyph}</span>
-              <span>{VERDICT_META[v].label}</span>
-            </button>
-          ))}
-        </div>
-        <div className="ns-eyebrow ns-eyebrow-dark" style={{marginBottom:8,marginTop:16}}>
-          Note {verdict==="approved"?"(optional)":"(required)"}
-        </div>
-        <textarea className="ns-feedback-textarea" value={body} onChange={e => setBody(e.target.value)}
-          placeholder={verdict==="approved" ? "Anything for the team on the way out — optional." : verdict==="needs-revision" ? "What needs to change and where. Be specific — section, paragraph, claim." : "Ask a question. Status stays; NS and Jaggaer both see it."}>
-        </textarea>
-        {/* Visnja send-back toggle: route the fix through the Content reviewer, or straight to Approved. */}
-        {verdict==="needs-revision" && contentGateStage && (
-          <label style={{ ...FONT, display: "flex", alignItems: "flex-start", gap: "8px", marginTop: "12px",
-            fontSize: "0.76rem", color: "#3a2f52", background: "#f7f2fb", border: "1px solid #e2d5f0",
-            borderRadius: "4px", padding: "9px 11px", cursor: "pointer" }}>
-            <input type="checkbox" checked={routeContentReview} onChange={e => setRouteContentReview(e.target.checked)}
-              style={{ marginTop: "2px", accentColor: "#6c3483", cursor: "pointer" }} />
+    <div role="radiogroup" style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+      {opts.map(o => {
+        const on = value === o.id;
+        return (
+          <label key={o.id} style={{ ...RV_FONT, display: "flex", gap: "10px", alignItems: "flex-start", padding: "9px 12px", cursor: "pointer",
+            border: on ? "1.5px solid #0f1923" : "1px solid #e0dbd4", background: on ? "#faf8f4" : "#fff", borderRadius: "4px" }}>
+            <input type="radio" name={"dest-" + piece.id} checked={on} onChange={() => onChange(o.id)} style={{ marginTop: "3px", accentColor: "#0f1923" }} />
             <span>
-              <strong>Needs content review after revision</strong>
-              <span style={{ display: "block", color: "#7a6a8c", fontSize: "0.7rem", marginTop: "2px" }}>
-                Leave off for cosmetic edits — the re-upload goes straight to <em>Approved</em>. Tick it for
-                significant changes — the re-upload routes through <em>{contentGateStage.label}</em> first.
-              </span>
+              <span style={{ display: "block", fontSize: "0.82rem", fontWeight: 600, color: "#0f1923" }}>{o.label}</span>
+              <span style={{ display: "block", fontSize: "0.72rem", color: "#888", marginTop: "1px" }}>{o.hint}</span>
             </span>
           </label>
-        )}
-        <div className="ns-feedback-actions">
-          <button className="ns-feedback-submit" disabled={submitting||(verdict!=="approved"&&!body.trim())} onClick={submit}>
-            {submitting ? "Submitting…" : verdict==="approved" ? `Approve → ${advanceStage ? NS_stageLabelFor(piece, advanceStage, project) : "Done"}` : verdict==="needs-revision" ? `Send Back → ${sendBackStage.label}` : "Log Question"}
-          </button>
-        </div>
-      </div>
-      <div className="ns-feedback-r">
-        {/* ── Brief files — always shown if briefs have been uploaded ── */}
-        {(piece.brief_files || []).length > 0 && (() => {
-          const REPO = (window.__CONFIG__ && window.__CONFIG__.GITHUB_REPO) || "ns-adiraghavan/jaggaer-ns-tracker";
-          const briefFiles = piece.brief_files || [];
-          const allTeam = [...(project.team?.ns || []), ...(project.team?.jaggaer || [])];
-          return (
-            <div style={{ marginBottom: "18px" }}>
-              <div style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase",
-                color: "#1a2535", marginBottom: "8px", fontFamily: "Noto Sans, sans-serif" }}>
-                Brief & Keywords
-              </div>
-              <div style={{ display: "flex", flexDirection: "column", gap: "5px" }}>
-                {briefFiles.map((bf, idx) => {
-                  const ext = bf.filename.split(".").pop().toUpperCase();
-                  const url = `https://raw.githubusercontent.com/${REPO}/main/${bf.path}`;
-                  const uploader = allTeam.find(m => m.id === bf.uploaded_by);
-                  const uploaderName = uploader ? uploader.name.split(" ")[0] : bf.uploaded_by;
-                  return (
-                    <div key={idx} style={{
-                      display: "flex", alignItems: "center", gap: "8px",
-                      padding: "8px 12px",
-                      background: "#faf8f4", border: "1px solid #e8e3da", borderRadius: "3px",
-                      fontFamily: "Noto Sans, sans-serif",
-                    }}>
-                      <span style={{ fontSize: "0.62rem", fontWeight: 700, letterSpacing: "0.06em",
-                        color: "#c8401a", background: "#fdf0e8", border: "1px solid #f0cfc0",
-                        padding: "1px 5px", borderRadius: "2px", flexShrink: 0 }}>{ext}</span>
-                      <span style={{ flex: 1, minWidth: 0, fontSize: "0.75rem", color: "#333",
-                        overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}
-                        title={bf.filename}>{bf.filename}</span>
-                      <a href={url} target="_blank" rel="noopener noreferrer"
-                        style={{ fontSize: "0.72rem", fontWeight: 600, color: "#1e6fa8",
-                          textDecoration: "none", flexShrink: 0, padding: "3px 8px",
-                          border: "1px solid #c5ddef", borderRadius: "2px", background: "#fff",
-                          whiteSpace: "nowrap" }}>↓ Open</a>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          );
-        })()}
-        <div className="ns-eyebrow ns-eyebrow-dark" style={{marginBottom:10}}>Stage</div>
-        <ol className="ns-feedback-process">
-          <li><strong>Approved</strong> — advances to <em>{advanceStage ? NS_stageLabelFor(piece, advanceStage, project) : "complete"}</em>.</li>
-          {contentGateStage ? (
-            <li><strong>Needs revision</strong> — sends to NS (<em>{sendBackStage.label}</em>). On re-upload it goes
-              straight to <em>Approved</em>, unless you tick <em>“needs content review”</em> above — then it routes
-              through <em>{contentGateStage.label}</em> first.</li>
-          ) : (
-            <li><strong>Needs revision</strong> — sends to NS (<em>{sendBackStage.label}</em>). When NS re-uploads, it returns directly to <em>{currentStage?.label || "this stage"}</em> — not the full chain.</li>
-          )}
-          <li><strong>Question</strong> — open thread, status unchanged.</li>
-        </ol>
-        {isLastStage && (
-          <div style={{marginTop:16}}>
-            <div className="ns-eyebrow ns-eyebrow-dark" style={{marginBottom:8}}>Cluster State</div>
-            <div className="ns-feedback-cluster-state">
-              {cluster.pieces.filter(p => p.status==="approved" || p.status==="live").length} of {cluster.pieces.length} approved.
-              {cluster.pieces.every(p => p.status==="approved" || p.status==="live" || p.id===piece.id) && verdict==="approved" && (
-                <div className="ns-feedback-readymsg">Approving this piece marks the cluster <strong>publish-ready</strong>.</div>
-              )}
-            </div>
-          </div>
-        )}
-      </div>
+        );
+      })}
     </div>
   );
+}
+
+// Compact variant (select) for narrow places: side rail. Same options, same fields.
+function ReviewDestinationSelect({ piece, project, value, onChange }) {
+  const opts = NS_afterFixOptions(piece, project);
+  return (
+    <select value={value} onChange={e => onChange(e.target.value)}
+      style={{ ...RV_FONT, width: "100%", fontSize: "0.78rem", padding: "6px 8px", border: "1px solid #d4cfc8", borderRadius: "3px", background: "#fff", color: "#0f1923", fontWeight: 600 }}>
+      {opts.map(o => <option key={o.id} value={o.id}>{o.label}</option>)}
+    </select>
+  );
+}
+
+function ReviewPanel({ piece, cluster, pillar, project, currentUser, updatePiece, addFeedback, stages, stageMeta, onDone }) {
+  const workflowStages = stages || getWorkflowStages(project);
+  const inRevisions = piece.status === "revisions";
+  const origin = NS_revisionsOrigin(piece);
+  const originIdx = workflowStages.findIndex(s => s.id === origin);
+  const originStage = workflowStages[originIdx] || null;
+  const advanceId = firstNonOptionalStageId(workflowStages, originIdx + 1);   // Content reviewer is optional → skipped
+  const advanceStage = workflowStages.find(s => s.id === advanceId) || { id: advanceId, label: advanceId };
+  const isLastStage = advanceId === "approved" || advanceId === "live";
+  const [mode, setMode] = useStateTR(null);          // null | "changes"
+  const [body, setBody] = useStateTR("");
+  const [dest, setDest] = useStateTR(origin);
+  const [showErr, setShowErr] = useStateTR(false);
+  const [submitting, setSubmitting] = useStateTR(false);
+  const roundComments = ((project.feedback || {})[piece.id] || []).filter(f => f.annotation && (f.revision || 1) === (piece.revision_count || 1)).length;
+  const stageLabel = originStage ? NS_stageLabelFor(piece.status === "revisions" ? { ...piece, status: origin } : piece, originStage, project) : "Review";
+  const labelOf = id => id === origin ? "you" : (NS_stageLabelFor(piece, workflowStages.find(x => x.id === id) || { id, label: id }, project));
+
+  function note(verdict, text) {
+    addFeedback(piece.id, { id: "fb-" + Math.random().toString(36).slice(2, 8), author: currentUser.id, verdict,
+      body: text || "(no note)", ts: new Date().toISOString(), stage: origin });
+  }
+  function finish() { setTimeout(() => { setSubmitting(false); setBody(""); setMode(null); onDone && onDone(); }, 300); }
+
+  function approve() {
+    setSubmitting(true);
+    note("approved", body.trim());
+    updatePiece(cluster.id, piece.id, {
+      status: advanceId, return_to_stage: null, revisions_from: null,
+      last_updated: new Date().toISOString(), last_updated_by: currentUser.id,
+      status_history: appendStatusHistory(piece, advanceId, currentUser.id),
+    });
+    if (advanceId === "approved") {
+      const _monthId = project.active_month || "month-1";
+      const _rev = piece.revision_count || 1;
+      fetch("/api/notify", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          type: "piece-approved",
+          piece: { id: piece.id, title: piece.title, format: piece.format || "", url: piece.url || "",
+            deliverablePath: `content/${_monthId}/${pillar.id}/${cluster.id}/${piece.id}/deliverable-v${_rev}.${deliverableExt(piece)}` },
+          cluster: cluster.label, pillar: pillar.label || "",
+          approvedBy: currentUser.name || currentUser.id, note: body.trim(),
+        }),
+      }).catch(() => {});
+    }
+    finish();
+  }
+  function sendBack() {
+    if (!body.trim()) { setShowErr(true); return; }
+    setSubmitting(true);
+    note("needs-revision", body.trim());
+    updatePiece(cluster.id, piece.id, NS_revisionsPatch(piece, origin, dest, currentUser.id));
+    finish();
+  }
+  function ask() {
+    if (!body.trim()) { setShowErr(true); return; }
+    note("question", body.trim()); setBody(""); setShowErr(false);
+  }
+  function takeBack() {
+    updatePiece(cluster.id, piece.id, { status: origin, return_to_stage: null, revisions_from: null,
+      last_updated: new Date().toISOString(), last_updated_by: currentUser.id,
+      status_history: appendStatusHistory(piece, origin, currentUser.id) });
+    onDone && onDone();
+  }
+  function setDestination(v) {
+    updatePiece(cluster.id, piece.id, { return_to_stage: v, last_updated: new Date().toISOString(), last_updated_by: currentUser.id });
+  }
+
+  const btn = (bg, fg, bd) => ({ ...RV_FONT, fontSize: "0.82rem", fontWeight: 600, padding: "10px 18px", borderRadius: "4px", cursor: "pointer", background: bg, color: fg, border: `1px solid ${bd || bg}` });
+  const briefFiles = piece.brief_files || [];
+  const REPO = (window.__CONFIG__ && window.__CONFIG__.GITHUB_REPO) || "ns-adiraghavan/jaggaer-ns-tracker";
+
+  return (
+    <div style={{ maxWidth: "640px", margin: "0 auto", padding: "8px 4px 24px" }}>
+      <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", marginBottom: "14px" }}>
+        <div>
+          <div style={{ ...RV_FONT, fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: "#888" }}>{stageLabel}</div>
+          <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "1.15rem", fontWeight: 700, color: "#0f1923", marginTop: "2px" }}>{inRevisions ? "With NS for revisions" : "Your decision"}</div>
+        </div>
+        <span style={{ ...RV_FONT, fontSize: "0.72rem", color: "#888" }}>rev {piece.revision_count || 1}</span>
+      </div>
+
+      {inRevisions ? (
+        <div style={{ background: "#fff", border: "1px solid #e8e3da", borderRadius: "6px", padding: "16px 18px" }}>
+          <div style={{ ...RV_FONT, fontSize: "0.82rem", color: "#555", lineHeight: 1.5, marginBottom: "14px" }}>
+            Sent to NS{roundComments > 0 ? ` with ${roundComments} comment${roundComments === 1 ? "" : "s"}` : ""}. You can keep commenting until they re-upload.
+          </div>
+          <div style={{ ...RV_FONT, fontSize: "0.7rem", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "#888", marginBottom: "8px" }}>When NS has fixed it</div>
+          <ReviewDestinationPicker piece={piece} project={project} value={piece.return_to_stage || origin} onChange={setDestination} />
+          <div style={{ display: "flex", gap: "10px", marginTop: "16px", paddingTop: "14px", borderTop: "1px solid #f0ece4" }}>
+            <button onClick={takeBack} style={btn("#fff", "#0f1923", "#d4cfc8")}>Take it back</button>
+            <button onClick={approve} style={btn("#fff", "#1e7a45", "#bfe3cc")}>Approve now instead</button>
+          </div>
+        </div>
+      ) : (
+        <div style={{ background: "#fff", border: "1px solid #e8e3da", borderRadius: "6px", padding: "16px 18px" }}>
+          <textarea value={body} onChange={e => { setBody(e.target.value); setShowErr(false); }} rows={mode === "changes" ? 5 : 3}
+            placeholder={mode === "changes" ? "What needs to change, and where? Be specific — section, paragraph, claim." : "Add a note (optional for approval)"}
+            style={{ ...RV_FONT, width: "100%", boxSizing: "border-box", fontSize: "0.84rem", lineHeight: 1.5, padding: "10px 12px", border: `1px solid ${showErr ? "#c8401a" : "#d4cfc8"}`, borderRadius: "4px", resize: "vertical", color: "#0d0d0d", background: "#fff" }} />
+          {showErr && <div style={{ ...RV_FONT, fontSize: "0.72rem", color: "#c8401a", marginTop: "4px" }}>Add a note so NS knows what to change.</div>}
+
+          {mode === "changes" && (
+            <div style={{ marginTop: "16px" }}>
+              <div style={{ ...RV_FONT, fontSize: "0.7rem", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "#888", marginBottom: "8px" }}>After NS fixes it</div>
+              <ReviewDestinationPicker piece={piece} project={project} value={dest} onChange={setDest} />
+            </div>
+          )}
+
+          <div style={{ display: "flex", alignItems: "center", gap: "10px", marginTop: "16px", flexWrap: "wrap" }}>
+            {mode !== "changes" ? (
+              <>
+                <button disabled={submitting} onClick={approve} style={btn("#1e7a45", "#fff")}>Approve → {NS_stageLabelFor(piece, advanceStage, project)}</button>
+                <button disabled={submitting} onClick={() => setMode("changes")} style={btn("#0f1923", "#fff")}>Request changes…</button>
+                <button onClick={ask} style={{ ...RV_FONT, marginLeft: "auto", fontSize: "0.76rem", color: "#1e6fa8", background: "none", border: "none", cursor: "pointer", textDecoration: "underline" }} title="Logs your note; the piece stays with you">Just ask a question</button>
+              </>
+            ) : (
+              <>
+                <button disabled={submitting} onClick={sendBack} style={btn("#c8401a", "#fff")}>{submitting ? "Sending…" : dest === origin ? "Send to NS" : `Send to NS · then ${dest === "approved" ? "Approved" : labelOf(dest)}`}</button>
+                <button onClick={() => { setMode(null); setShowErr(false); }} style={btn("#fff", "#555", "#d4cfc8")}>Cancel</button>
+              </>
+            )}
+          </div>
+          {isLastStage && mode !== "changes" && cluster.pieces.every(x => x.status === "approved" || x.status === "live" || x.id === piece.id) && (
+            <div style={{ ...RV_FONT, fontSize: "0.74rem", color: "#1e7a45", marginTop: "12px" }}>Approving this piece makes the cluster <strong>publish-ready</strong>.</div>
+          )}
+        </div>
+      )}
+
+      {briefFiles.length > 0 && (
+        <details style={{ marginTop: "14px" }}>
+          <summary style={{ ...RV_FONT, fontSize: "0.74rem", fontWeight: 600, color: "#555", cursor: "pointer" }}>Brief and keywords ({briefFiles.length})</summary>
+          <div style={{ display: "flex", flexDirection: "column", gap: "5px", marginTop: "8px" }}>
+            {briefFiles.map((bf, i) => (
+              <a key={i} href={`https://raw.githubusercontent.com/${REPO}/main/${bf.path}`} target="_blank" rel="noopener noreferrer"
+                style={{ ...RV_FONT, fontSize: "0.75rem", color: "#1e6fa8", textDecoration: "none", padding: "7px 10px", border: "1px solid #e8e3da", borderRadius: "3px", background: "#faf8f4", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>↓ {bf.filename}</a>
+            ))}
+          </div>
+        </details>
+      )}
+    </div>
+  );
+}
+
+// Slim strip at the top of the preview side-rail — mirrors the decision panel, same underlying fields.
+function ReviewRailStrip({ piece, cluster, project, currentUser, updatePiece, canReview, onGoToReview }) {
+  const stages = getWorkflowStages(project);
+  const lbl = id => NS_stageLabelFor(piece, stages.find(x => x.id === id) || { id, label: id }, project);
+  const box = (bg, bd) => ({ ...RV_FONT, padding: "12px 16px", background: bg, borderBottom: "1px solid #e8e3da", borderLeft: `3px solid ${bd}` });
+  if (piece.status === "revisions") {
+    const mine = NS_isReviewerOf(piece, currentUser, project);
+    const origin = NS_revisionsOrigin(piece);
+    const dest = piece.return_to_stage || origin;
+    if (!mine) return (
+      <div style={box("#fff4e5", "#b45309")}>
+        <div style={{ fontSize: "0.74rem", color: "#7a4a10", lineHeight: 1.45 }}><strong>With NS for revisions.</strong> After the fixes it goes to <strong>{dest === origin ? lbl(origin) : lbl(dest)}</strong>.</div>
+      </div>
+    );
+    return (
+      <div style={box("#fff4e5", "#b45309")}>
+        <div style={{ fontSize: "0.74rem", color: "#7a4a10", fontWeight: 700, marginBottom: "8px" }}>With NS for revisions</div>
+        <div style={{ fontSize: "0.68rem", color: "#7a4a10", marginBottom: "4px" }}>When NS has fixed it</div>
+        <ReviewDestinationSelect piece={piece} project={project} value={dest}
+          onChange={v => updatePiece(cluster.id, piece.id, { return_to_stage: v, last_updated: new Date().toISOString(), last_updated_by: currentUser.id })} />
+        <div style={{ display: "flex", justifyContent: "space-between", marginTop: "8px" }}>
+          <button onClick={() => updatePiece(cluster.id, piece.id, { status: origin, return_to_stage: null, revisions_from: null, last_updated: new Date().toISOString(), last_updated_by: currentUser.id, status_history: appendStatusHistory(piece, origin, currentUser.id) })}
+            style={{ ...RV_FONT, fontSize: "0.7rem", color: "#7a4a10", background: "none", border: "none", cursor: "pointer", textDecoration: "underline", padding: 0 }}>Take it back</button>
+          <button onClick={onGoToReview} style={{ ...RV_FONT, fontSize: "0.7rem", color: "#7a4a10", background: "none", border: "none", cursor: "pointer", textDecoration: "underline", padding: 0 }}>Open decision</button>
+        </div>
+      </div>
+    );
+  }
+  if (canReview) return (
+    <div style={box("#f7f2fb", "#6c3483")}>
+      <div style={{ fontSize: "0.74rem", color: "#3a2f52", lineHeight: 1.45, marginBottom: "8px" }}>Your review. <strong>Your first comment sends the piece to NS</strong> — you choose below where it goes after the fixes.</div>
+      <button onClick={onGoToReview} style={{ ...RV_FONT, fontSize: "0.74rem", fontWeight: 700, color: "#fff", background: "#6c3483", border: "none", borderRadius: "3px", padding: "7px 14px", cursor: "pointer" }}>Approve or request changes →</button>
+    </div>
+  );
+  return null;
 }
 
 // ─── Notes history ────────────────────────────────────────────────────────────
@@ -4633,6 +4746,7 @@ function AnnotatePanel({ piece, cluster, pillar, project, currentUser, addFeedba
   const [loading, setLoading] = useStateTR(true);
   const [error, setError] = useStateTR(null);
   const [commentText, setCommentText] = useStateTR("");
+  const [questionOnly, setQuestionOnly] = useStateTR(false);
   const [section, setSection] = useStateTR("");
   const [submitting, setSubmitting] = useStateTR(false);
   const [submitted, setSubmitted] = useStateTR(false);
@@ -4711,6 +4825,7 @@ function AnnotatePanel({ piece, cluster, pillar, project, currentUser, addFeedba
       annotation: true,
       section: section.trim() || "General",
       revision: currentRev,
+      ...(questionOnly ? { question_only: true } : {}),
     };
     // Confirmed save: wait for the real GitHub result instead of showing an
     // optimistic checkmark. Falls back to the legacy path if the saver is absent.
@@ -4723,7 +4838,13 @@ function AnnotatePanel({ piece, cluster, pillar, project, currentUser, addFeedba
     }
     setSubmitting(false);
     if (r && r.ok) {
-      setCommentText(""); setSection(""); setSubmitted(true);
+      // A reviewer's comment hands the piece to NS (Revisions) unless it is marked "just a question".
+      // It returns to this reviewer by default; they can change that any time before NS re-uploads.
+      if (!questionOnly && canReview && currentUser.org !== "ns" && ["marketing-review", "ed-review", "ad-hoc-review"].includes(piece.status)) {
+        const from = NS_revisionsOrigin(piece);
+        updatePiece(cluster.id, piece.id, NS_revisionsPatch(piece, from, from, currentUser.id));
+      }
+      setCommentText(""); setSection(""); setQuestionOnly(false); setSubmitted(true);
       setTimeout(() => setSubmitted(false), 2500);
     } else {
       // Keep the text so nothing is lost — the reviewer can retry.
@@ -4808,6 +4929,7 @@ function AnnotatePanel({ piece, cluster, pillar, project, currentUser, addFeedba
 
       {/* comment sidebar right — the whole rail scrolls so every comment is reachable */}
       <div style={{ width:"300px", flexShrink:0, display:"flex", flexDirection:"column", background:"#faf9f7", minHeight:0, overflowY:"auto" }}>
+        <ReviewRailStrip piece={piece} cluster={cluster} project={project} currentUser={currentUser} updatePiece={updatePiece} canReview={canReview} onGoToReview={onGoToReview} />
         {/* SEO metadata — visible to the reviewer while reading the article (collapsible) */}
         {piece.status !== "not-started" && (
           <SeoReviewCard piece={piece} cluster={cluster} project={project} currentUser={currentUser} updatePiece={updatePiece} />
@@ -4835,6 +4957,12 @@ function AnnotatePanel({ piece, cluster, pillar, project, currentUser, addFeedba
                 rows={4}
                 style={{ ...FONT, width:"100%", fontSize:"0.78rem", padding:"7px 10px", border:"1px solid #d4cfc8", borderRadius:"3px", resize:"vertical", background:"#fff", color:"#0d0d0d", boxSizing:"border-box", lineHeight:1.5 }}
               />
+              {canReview && ["marketing-review", "ed-review", "ad-hoc-review"].includes(piece.status) && (
+                <label style={{ ...FONT, display:"flex", alignItems:"center", gap:"6px", marginTop:"8px", fontSize:"0.72rem", color:"#555", cursor:"pointer" }}>
+                  <input type="checkbox" checked={questionOnly} onChange={e => setQuestionOnly(e.target.checked)} style={{ margin:0 }} />
+                  Just a question — keep the piece with me
+                </label>
+              )}
               <button
                 onClick={submitAnnotation}
                 disabled={submitting || !commentText.trim()}
@@ -4849,27 +4977,6 @@ function AnnotatePanel({ piece, cluster, pillar, project, currentUser, addFeedba
             </div>
           )}
         </div>
-
-        {/* Send-back nudge — comments alone don't hand the piece back; the reviewer
-            must Send Back. Shown once this reviewer has commented this round. */}
-        {canReview && (() => {
-          const myComments = existingAnnotations.filter(a => a.author === currentUser?.id).length;
-          if (myComments === 0) return null;
-          return (
-            <div style={{ ...FONT, margin: "0", padding: "12px 16px", background: "#fffaf0",
-              borderBottom: "1px solid #e8e3da", borderLeft: "3px solid #d18f2e" }}>
-              <div style={{ fontSize: "0.72rem", color: "#7a5a20", lineHeight: 1.45, marginBottom: "8px" }}>
-                You've added <strong>{myComments}</strong> comment{myComments === 1 ? "" : "s"} this round.
-                Comments don't return the piece on their own — <strong>Send Back</strong> to hand it to NS with your notes attached.
-              </div>
-              <button onClick={() => onGoToReview && onGoToReview()}
-                style={{ ...FONT, fontSize: "0.74rem", fontWeight: 700, color: "#fff", background: "#c8401a",
-                  border: "none", borderRadius: "3px", padding: "7px 14px", cursor: "pointer" }}>
-                Send Back to NS →
-              </button>
-            </div>
-          );
-        })()}
 
         {/* existing inline annotations — flows in the rail's scroll so all are reachable */}
         <div style={{ padding:"16px", paddingBottom:"28px" }}>

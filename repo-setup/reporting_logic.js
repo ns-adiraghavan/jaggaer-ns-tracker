@@ -65,7 +65,7 @@
   function nsDate(piece) {
     const man = piece.reporting && piece.reporting.ns_content;
     if (man) return { date: ymd(man), src: "manual" };
-    const ts = ["marketing-review", "ad-hoc-review"].map(st => historyTs(piece, st, "first")).filter(Boolean).sort();
+    const ts = ["marketing-review", "ed-review", "ad-hoc-review"].map(st => historyTs(piece, st, "first")).filter(Boolean).sort();
     return ts.length ? { date: ymd(ts[0]), src: "auto" } : { date: "", src: "" };
   }
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
