@@ -3431,11 +3431,11 @@
               "title": "10 Supplier Risk Signals to Watch in 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "revisions",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 1,
+              "revision_count": 2,
               "primary_keyword": "supplier risk management",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3459,10 +3459,15 @@
                   "stage": "revisions",
                   "ts": "2026-12-08T12:15:20.000Z",
                   "by": "system"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-09T13:17:00.680Z",
+                  "by": "jason"
                 }
               ],
-              "last_updated": "2026-12-08T12:15:20.000Z",
-              "last_updated_by": "system",
+              "last_updated": "2026-12-09T13:17:00.680Z",
+              "last_updated_by": "jason",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Risk_Signals_2027_Rebuild.pdf",
@@ -3473,10 +3478,10 @@
               ],
               "brief_last_updated": "2026-11-26T10:26:52.237Z",
               "deliverable_ext": "html",
-              "return_to_stage": "ed-review",
-              "last_upload": "2026-12-04T12:38:29.773Z",
+              "return_to_stage": null,
+              "last_upload": "2026-12-09T13:17:00.680Z",
               "last_upload_by": "jason",
-              "revisions_from": "ed-review"
+              "revisions_from": null
             },
             {
               "id": "piece-j0lfrn",
