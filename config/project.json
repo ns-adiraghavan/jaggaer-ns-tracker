@@ -3367,11 +3367,11 @@
               "title": "Public Procurement in 2027: 6 Changes for UK, US and EU Buyers",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "revisions",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 1,
+              "revision_count": 2,
               "primary_keyword": "public procurement trends",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3395,10 +3395,15 @@
                   "stage": "revisions",
                   "ts": "2026-12-08T12:15:20.000Z",
                   "by": "system"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-09T13:08:24.417Z",
+                  "by": "m-e10nz"
                 }
               ],
-              "last_updated": "2026-12-08T12:15:20.000Z",
-              "last_updated_by": "system",
+              "last_updated": "2026-12-09T13:08:24.416Z",
+              "last_updated_by": "m-e10nz",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Public_Procurement_Trends_2027.pdf",
@@ -3409,8 +3414,8 @@
               ],
               "brief_last_updated": "2026-11-26T10:26:06.146Z",
               "deliverable_ext": "html",
-              "return_to_stage": "ed-review",
-              "last_upload": "2026-12-03T12:55:29.239Z",
+              "return_to_stage": null,
+              "last_upload": "2026-12-09T13:08:24.416Z",
               "last_upload_by": "m-e10nz",
               "seo": {
                 "meta_title": "Public Procurement Trends: 6 Changes for 2027 (UK, US, EU)",
