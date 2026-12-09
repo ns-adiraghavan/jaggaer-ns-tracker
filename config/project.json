@@ -6582,7 +6582,7 @@
               "title": "Procurement vs. Purchasing: What's the Difference and Why It Matters",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -6599,8 +6599,8 @@
               "return_to_stage": null,
               "last_upload": "2026-12-08T14:08:09.259Z",
               "last_upload_by": "orlagh",
-              "last_updated": "2026-12-08T14:08:09.259Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-09T16:12:06.752Z",
+              "last_updated_by": "m-pifrn",
               "status_history": [
                 {
                   "stage": "marketing-review",
@@ -6621,6 +6621,11 @@
                   "stage": "marketing-review",
                   "ts": "2026-12-08T14:08:09.259Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-09T16:12:06.752Z",
+                  "by": "m-pifrn"
                 }
               ],
               "seo": {
@@ -14851,6 +14856,14 @@
         "annotation": true,
         "section": "¶57 — \"FAQ…\"",
         "revision": 2
+      },
+      {
+        "id": "fb-dv57sr",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-09T16:12:06.747Z",
+        "stage": "marketing-review"
       }
     ],
     "p3-seo-vendor-selection-process-a-step-by-step-guide-for-procuremen": [
