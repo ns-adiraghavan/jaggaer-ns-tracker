@@ -6714,7 +6714,7 @@
               "title": "Procurement vs. Purchasing: What's the Difference and Why It Matters",
               "format": "Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -6758,6 +6758,11 @@
                   "stage": "approved",
                   "ts": "2026-12-09T16:12:06.752Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-10T13:34:51.036Z",
+                  "by": "m-pifrn"
                 }
               ],
               "seo": {
@@ -6777,7 +6782,14 @@
                 }
               ],
               "brief_last_updated": "2026-12-03T17:06:33.338Z",
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-10",
+                "live_url": "https://www.jaggaer.com/blog/procurement-vs-purchasing",
+                "performance_data": "",
+                "updated_at": "2026-12-10T13:34:51.036Z"
+              }
             },
             {
               "id": "p3-seo-top-procurement-software-alternatives-to-ariba-and-coupa",
