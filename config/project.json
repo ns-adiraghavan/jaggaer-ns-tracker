@@ -597,7 +597,7 @@
               "title": "Comparing Supply Chain Agents",
               "format": "Ad-Hoc Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -613,12 +613,24 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-10-27T07:15:41.170Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-10T13:14:35.100Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_upload": "2026-10-27T07:15:41.170Z",
               "last_upload_by": "jason",
               "last_updated": "2026-10-27T07:15:41.170Z",
-              "last_updated_by": "jason"
+              "last_updated_by": "jason",
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-10",
+                "live_url": "https://www.jaggaer.com/blog/supply-chain-ai-agents",
+                "performance_data": "",
+                "updated_at": "2026-12-10T13:14:35.100Z"
+              }
             },
             {
               "id": "piece-p3ah03",
