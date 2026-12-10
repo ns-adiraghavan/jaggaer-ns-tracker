@@ -2985,7 +2985,7 @@
               "title": "Agentic AI in Procurement: The Complete Guide",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3009,6 +3009,11 @@
                   "stage": "approved",
                   "ts": "2026-12-01T11:23:41.177Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-10T12:28:54.090Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-12-01T11:23:41.177Z",
@@ -3048,9 +3053,9 @@
               "publishing": {
                 "published_by": "Visnja",
                 "launch_date": "2026-12-10",
-                "live_url": "",
+                "live_url": "https://www.jaggaer.com/blog/agentic-ai-in-procurement-complete-guide",
                 "performance_data": "",
-                "updated_at": "2026-12-10T12:19:05.352Z"
+                "updated_at": "2026-12-10T12:28:54.090Z"
               }
             },
             {
