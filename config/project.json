@@ -4158,6 +4158,29 @@
                 "updated_at": "2026-12-08T10:11:45.890Z",
                 "updated_by": "orlagh"
               }
+            },
+            {
+              "id": "piece-23m4bc",
+              "title": "Direct Spend Management: 2027 Guide to Strategy, KPIs and Trends",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "direct spend management",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-10T12:30:43.169Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-10T12:30:43.169Z",
+              "last_updated_by": "m-14bwv"
             }
           ]
         }
