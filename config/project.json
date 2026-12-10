@@ -4179,8 +4179,17 @@
                   "by": "m-14bwv"
                 }
               ],
-              "last_updated": "2026-12-10T12:30:43.169Z",
-              "last_updated_by": "m-14bwv"
+              "last_updated": "2026-12-10T12:30:46.700Z",
+              "last_updated_by": "m-14bwv",
+              "brief_files": [
+                {
+                  "filename": "JAGGAER_SEO_Brief_Direct_Spend_Management_New_Blog.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-23m4bc/brief/JAGGAER_SEO_Brief_Direct_Spend_Management_New_Blog.pdf",
+                  "uploaded_by": "m-14bwv",
+                  "uploaded_at": "2026-12-10T12:30:46.700Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-10T12:30:46.700Z"
             }
           ]
         }
