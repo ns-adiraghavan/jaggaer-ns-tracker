@@ -530,7 +530,7 @@
               "title": "AI Direction in Source-to-Pay: Where the Industry Is Actually Heading in 2026",
               "format": "Ad-Hoc Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -566,6 +566,11 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-10-07T10:17:10.867Z",
                   "by": "m-5jitd"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-10T12:14:54.923Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_upload": "2026-10-07T10:17:10.867Z",
@@ -578,6 +583,13 @@
                 "slug": "",
                 "updated_at": "2026-10-05T11:12:59.466Z",
                 "updated_by": "m-5jitd"
+              },
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-10",
+                "live_url": "https://www.jaggaer.com/blog/ai-in-source-to-pay",
+                "performance_data": "",
+                "updated_at": "2026-12-10T12:14:54.922Z"
               }
             },
             {
