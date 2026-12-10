@@ -4211,8 +4211,49 @@
                   "by": "m-14bwv"
                 }
               ],
-              "last_updated": "2026-12-10T12:31:50.041Z",
-              "last_updated_by": "m-14bwv"
+              "last_updated": "2026-12-10T12:31:53.079Z",
+              "last_updated_by": "m-14bwv",
+              "brief_files": [
+                {
+                  "filename": "JAGGAER_SEO_Brief_Direct_Spend_New_Blog.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-x8mf3o/brief/JAGGAER_SEO_Brief_Direct_Spend_New_Blog.pdf",
+                  "uploaded_by": "m-14bwv",
+                  "uploaded_at": "2026-12-10T12:31:53.079Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-10T12:31:53.079Z"
+            },
+            {
+              "id": "piece-avbgn2",
+              "title": "Direct vs Indirect Procurement: 8 Differences, Examples and KPIs",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "direct vs indirect procurement",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-10T12:32:56.618Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-10T12:32:59.993Z",
+              "last_updated_by": "m-14bwv",
+              "brief_files": [
+                {
+                  "filename": "JAGGAER_SEO_Brief_Direct_vs_Indirect_Procurement_Refresh.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-avbgn2/brief/JAGGAER_SEO_Brief_Direct_vs_Indirect_Procurement_Refresh.pdf",
+                  "uploaded_by": "m-14bwv",
+                  "uploaded_at": "2026-12-10T12:32:59.993Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-10T12:32:59.993Z"
             }
           ]
         }
