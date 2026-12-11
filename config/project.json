@@ -4079,11 +4079,11 @@
               "title": "EU Forced Labour Regulation: A 9-Step Procurement Checklist",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "not-started",
+              "status": "ad-hoc-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "eu forced labour regulation",
               "geography": "all",
               "notes": "The GN team requested - publish Before 14 December 2027 - so please keep that in mind and this a priority",
@@ -4093,10 +4093,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-03T16:33:10.551Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "ad-hoc-review",
+                  "ts": "2026-12-11T08:50:45.716Z",
+                  "by": "m-e10nz"
                 }
               ],
-              "last_updated": "2026-12-08T12:22:10.431Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-11T08:50:45.716Z",
+              "last_updated_by": "m-e10nz",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_EU_Forced_Labour_Regulation.pdf",
@@ -4105,7 +4110,11 @@
                   "uploaded_at": "2026-12-08T12:22:10.431Z"
                 }
               ],
-              "brief_last_updated": "2026-12-08T12:22:10.431Z"
+              "brief_last_updated": "2026-12-08T12:22:10.431Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "last_upload": "2026-12-11T08:50:45.716Z",
+              "last_upload_by": "m-e10nz"
             },
             {
               "id": "piece-z5zhep",
