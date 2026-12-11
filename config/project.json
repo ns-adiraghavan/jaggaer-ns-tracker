@@ -3228,7 +3228,7 @@
               "title": "Autonomous Procurement Agents: Hype or Real Value?",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3252,10 +3252,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-08T12:15:20.000Z",
                   "by": "system"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-11T10:16:01.216Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-08T12:15:20.000Z",
-              "last_updated_by": "system",
+              "last_updated": "2026-12-11T10:16:01.216Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Autonomous_Procurement_Update.pdf",
@@ -3281,7 +3286,8 @@
                 "slug": "blog-autonomous-procurement-agents-hype-or-value",
                 "updated_at": "2026-12-04T13:13:07.970Z",
                 "updated_by": "m-e10nz"
-              }
+              },
+              "revisions_from": null
             },
             {
               "id": "piece-0454gt",
@@ -15308,6 +15314,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-11T10:13:53.820Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-5eet87": [
+      {
+        "id": "fb-s3buhs",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-11T10:16:01.214Z",
         "stage": "ed-review"
       }
     ]
