@@ -4191,7 +4191,7 @@
               "title": "CBAM Compliance for Procurement Teams (2027): Dates, Costs and  Supplier Data",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4214,10 +4214,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-08T12:15:20.000Z",
                   "by": "system"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-11T10:33:02.544Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-08T12:15:20.000Z",
-              "last_updated_by": "system",
+              "last_updated": "2026-12-11T10:33:02.544Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_CBAM_Compliance_Procurement_2027_Refresh.pdf",
@@ -4237,7 +4242,8 @@
                 "slug": "blog-cbam-procurement-compliance-manufacturing",
                 "updated_at": "2026-12-08T10:11:45.890Z",
                 "updated_by": "orlagh"
-              }
+              },
+              "revisions_from": null
             },
             {
               "id": "piece-23m4bc",
@@ -15396,6 +15402,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-11T10:31:14.569Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-4bym4y": [
+      {
+        "id": "fb-z9v68a",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-11T10:33:02.540Z",
         "stage": "ed-review"
       }
     ]
