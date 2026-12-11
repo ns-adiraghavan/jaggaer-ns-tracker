@@ -4147,7 +4147,7 @@
               "title": "EU Forced Labour Regulation: A 9-Step Procurement Checklist",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ad-hoc-review",
+              "status": "revisions",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4166,10 +4166,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-12-11T08:50:45.716Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-11T10:40:36.274Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-11T08:50:45.716Z",
-              "last_updated_by": "m-e10nz",
+              "last_updated": "2026-12-11T10:40:36.274Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_EU_Forced_Labour_Regulation.pdf",
@@ -4180,7 +4185,7 @@
               ],
               "brief_last_updated": "2026-12-08T12:22:10.431Z",
               "deliverable_ext": "html",
-              "return_to_stage": null,
+              "return_to_stage": "ed-review",
               "last_upload": "2026-12-11T08:50:45.716Z",
               "last_upload_by": "m-e10nz",
               "seo": {
@@ -4189,7 +4194,8 @@
                 "slug": "blog-eu-forced-labour-regulation",
                 "updated_at": "2026-12-11T08:51:59.087Z",
                 "updated_by": "m-e10nz"
-              }
+              },
+              "revisions_from": "ed-review"
             },
             {
               "id": "piece-z5zhep",
@@ -15488,6 +15494,16 @@
         "verdict": "needs-revision",
         "body": "check comments",
         "ts": "2026-12-11T10:38:31.170Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-xgi7uw": [
+      {
+        "id": "fb-tq4b6i",
+        "author": "m-72umx",
+        "verdict": "needs-revision",
+        "body": "comments",
+        "ts": "2026-12-11T10:40:36.270Z",
         "stage": "ed-review"
       }
     ]
