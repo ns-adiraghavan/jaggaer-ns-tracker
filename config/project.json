@@ -3496,7 +3496,7 @@
               "title": "10 Supplier Risk Signals to Watch in 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3529,10 +3529,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-09T13:17:00.680Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-11T10:21:49.908Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-09T13:17:00.680Z",
-              "last_updated_by": "jason",
+              "last_updated": "2026-12-11T10:21:49.908Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Risk_Signals_2027_Rebuild.pdf",
@@ -15278,6 +15283,14 @@
         "body": "Check comment",
         "ts": "2026-12-07T10:04:15.661Z",
         "stage": "ad-hoc-review"
+      },
+      {
+        "id": "fb-mp5rx3",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-11T10:21:49.904Z",
+        "stage": "ed-review"
       }
     ],
     "piece-lz8974": [
