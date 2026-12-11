@@ -3694,11 +3694,11 @@
               "title": "12 Procurement Trends for 2027, Backed by the Latest CPO Surveys",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "procurement trends",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3707,10 +3707,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-02T11:43:47.993Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-11T10:58:54.812Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-03T12:11:44.419Z",
-              "last_updated_by": "m-pifrn",
+              "last_updated": "2026-12-11T10:58:54.812Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Procurement_Trends_2027.pdf",
@@ -3720,7 +3725,12 @@
                 }
               ],
               "brief_last_updated": "2026-12-03T12:11:44.419Z",
-              "review_owner": "m-pifrn"
+              "review_owner": "m-pifrn",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-11T10:58:54.812Z",
+              "last_upload_by": "orlagh"
             },
             {
               "id": "piece-1mrfs7",
