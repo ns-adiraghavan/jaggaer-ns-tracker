@@ -3558,7 +3558,7 @@
               "title": "15 Procurement KPIs to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3601,10 +3601,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-08T12:15:20.000Z",
                   "by": "system"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-11T10:25:19.852Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-08T12:15:20.000Z",
-              "last_updated_by": "system",
+              "last_updated": "2026-12-11T10:25:19.852Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Procurement_KPIs_2027_Refresh.pdf",
@@ -3624,7 +3629,8 @@
                 "slug": "blog-important-areas-to-track-procurement-metrics",
                 "updated_at": "2026-12-03T13:47:17.786Z",
                 "updated_by": "m-5jitd"
-              }
+              },
+              "revisions_from": null
             },
             {
               "id": "piece-7tvab1",
@@ -15183,6 +15189,14 @@
         "body": "Check comments",
         "ts": "2026-12-07T10:13:23.764Z",
         "stage": "ad-hoc-review"
+      },
+      {
+        "id": "fb-67qfbk",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "Approved but during making it Live remove the Benchmark column",
+        "ts": "2026-12-11T10:25:19.848Z",
+        "stage": "ed-review"
       }
     ],
     "piece-madrph": [
