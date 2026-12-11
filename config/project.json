@@ -3246,7 +3246,7 @@
               "title": "Autonomous Procurement Agents: Hype or Real Value?",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "marketing-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3275,9 +3275,14 @@
                   "stage": "approved",
                   "ts": "2026-12-11T10:16:01.216Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "marketing-review",
+                  "ts": "2026-12-11T11:07:58.237Z",
+                  "by": "admin"
                 }
               ],
-              "last_updated": "2026-12-11T10:16:01.216Z",
+              "last_updated": "2026-12-11T11:07:58.237Z",
               "last_updated_by": "m-72umx",
               "brief_files": [
                 {
@@ -3305,7 +3310,8 @@
                 "updated_at": "2026-12-04T13:13:07.970Z",
                 "updated_by": "m-e10nz"
               },
-              "revisions_from": null
+              "revisions_from": null,
+              "secondary_keyword": ""
             },
             {
               "id": "piece-0454gt",
