@@ -15444,6 +15444,18 @@
         "ts": "2026-12-11T10:36:36.222Z",
         "stage": "ed-review"
       }
+    ],
+    "piece-0454gt": [
+      {
+        "id": "ann-rr2fxz",
+        "author": "m-72umx",
+        "verdict": "question",
+        "body": "Title 2027",
+        "ts": "2026-12-11T10:37:01.372Z",
+        "annotation": true,
+        "section": "¶34 — \"Supplier Risk Monitoring: From Reactive …\"",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
