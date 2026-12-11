@@ -3693,7 +3693,7 @@
               "title": "2027 Procurement Compliance Calendar: 8 Deadlines EU, UK and US Buyers Need on File",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3716,10 +3716,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-08T12:15:20.000Z",
                   "by": "system"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-11T10:29:53.054Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-08T12:15:20.000Z",
-              "last_updated_by": "system",
+              "last_updated": "2026-12-11T10:29:53.054Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Procurement_Compliance_Calendar (1).pdf",
@@ -3739,7 +3744,8 @@
                 "slug": "blog-procurement-compliance-calendar",
                 "updated_at": "2026-12-04T11:57:26.285Z",
                 "updated_by": "orlagh"
-              }
+              },
+              "revisions_from": null
             },
             {
               "id": "piece-u13jgk",
@@ -15364,6 +15370,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-11T10:16:01.214Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-1mrfs7": [
+      {
+        "id": "fb-kgi0vl",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-11T10:29:53.052Z",
         "stage": "ed-review"
       }
     ]
