@@ -4114,7 +4114,14 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "last_upload": "2026-12-11T08:50:45.716Z",
-              "last_upload_by": "m-e10nz"
+              "last_upload_by": "m-e10nz",
+              "seo": {
+                "meta_title": "EU Forced Labour Regulation: What Procurement Must Do",
+                "meta_description": "What does the EU forced labour regulation mean for buyers? Get who is in scope, a 9-step procurement checklist and contract clause examples.",
+                "slug": "blog-eu-forced-labour-regulation",
+                "updated_at": "2026-12-11T08:51:59.087Z",
+                "updated_by": "m-e10nz"
+              }
             },
             {
               "id": "piece-z5zhep",
