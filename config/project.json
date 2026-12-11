@@ -3730,7 +3730,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-11T10:58:54.812Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Procurement Trends 2027: 12 Shifts Backed by CPO Surveys",
+                "meta_description": "These 12 procurement trends for 2027 draw on the latest CPO surveys, covering AI, risk, spend and talent. Find out what to act on first",
+                "slug": "blog-procurement-trends",
+                "updated_at": "2026-12-11T10:59:41.311Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-1mrfs7",
