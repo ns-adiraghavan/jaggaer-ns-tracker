@@ -3992,7 +3992,7 @@
               "title": "CLM Software: 8 Key Features and How to Choose One",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4025,10 +4025,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-08T12:15:20.000Z",
                   "by": "system"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-11T10:35:27.789Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-08T12:15:20.000Z",
-              "last_updated_by": "system",
+              "last_updated": "2026-12-11T10:35:27.789Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_CLM_Software_New_Blog.pdf",
@@ -4048,7 +4053,8 @@
                 "slug": "blog-clm-software",
                 "updated_at": "2026-12-04T12:46:40.269Z",
                 "updated_by": "orlagh"
-              }
+              },
+              "revisions_from": null
             },
             {
               "id": "piece-742lag",
@@ -15363,6 +15369,14 @@
         "body": "Check comments",
         "ts": "2026-12-07T10:57:18.687Z",
         "stage": "ad-hoc-review"
+      },
+      {
+        "id": "fb-e0svd3",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-11T10:35:27.786Z",
+        "stage": "ed-review"
       }
     ],
     "piece-5hf8c6": [
