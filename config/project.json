@@ -3162,7 +3162,7 @@
               "title": "Supplier Collaboration Benefits",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3186,10 +3186,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-08T12:15:20.000Z",
                   "by": "system"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-11T10:13:53.823Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-08T12:15:20.000Z",
-              "last_updated_by": "system",
+              "last_updated": "2026-12-11T10:13:53.823Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Collaboration_Update.pdf",
@@ -3215,7 +3220,8 @@
                 "slug": "blog-supplier-collaboration-driving-innovation",
                 "updated_at": "2026-12-08T11:52:28.219Z",
                 "updated_by": "orlagh"
-              }
+              },
+              "revisions_from": null
             },
             {
               "id": "piece-5eet87",
@@ -15293,6 +15299,16 @@
         "body": "Check comments",
         "ts": "2026-12-07T10:57:18.687Z",
         "stage": "ad-hoc-review"
+      }
+    ],
+    "piece-5hf8c6": [
+      {
+        "id": "fb-1o1d89",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-11T10:13:53.820Z",
+        "stage": "ed-review"
       }
     ]
   },
