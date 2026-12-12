@@ -3706,7 +3706,7 @@
               "title": "12 Procurement Trends for 2027, Backed by the Latest CPO Surveys",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "marketing-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3724,9 +3724,14 @@
                   "stage": "ed-review",
                   "ts": "2026-12-11T10:58:54.812Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "marketing-review",
+                  "ts": "2026-12-12T13:43:28.818Z",
+                  "by": "admin"
                 }
               ],
-              "last_updated": "2026-12-11T10:58:54.812Z",
+              "last_updated": "2026-12-12T13:43:28.818Z",
               "last_updated_by": "orlagh",
               "brief_files": [
                 {
@@ -3749,7 +3754,8 @@
                 "slug": "blog-procurement-trends",
                 "updated_at": "2026-12-11T10:59:41.311Z",
                 "updated_by": "orlagh"
-              }
+              },
+              "secondary_keyword": ""
             },
             {
               "id": "piece-1mrfs7",
