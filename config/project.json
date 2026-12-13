@@ -15509,6 +15509,14 @@
         "body": "(no note)",
         "ts": "2026-12-11T10:16:01.214Z",
         "stage": "ed-review"
+      },
+      {
+        "id": "fb-b3g9yl",
+        "author": "m-pifrn",
+        "verdict": "question",
+        "body": "I would suggest to use less bold throughout the text and only bold sentences/parts of sentences that are really important/need emphasis. Also, when you're linking to external sources - e.g. Gartner, and there's a stat e.g. - A January to February 2026 Gartner survey found individual GenAI productivity gains were not yet reaching team or enterprise outcomes. (here I would use is individual GenAI productivity gains were not yet reaching team or enterprise outcomes) that's actually descriptive instead of always using the source name as is.",
+        "ts": "2026-12-13T14:40:42.483Z",
+        "stage": "marketing-review"
       }
     ],
     "piece-1mrfs7": [
