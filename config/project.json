@@ -3728,7 +3728,7 @@
               "title": "12 Procurement Trends for 2027, Backed by the Latest CPO Surveys",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3751,10 +3751,15 @@
                   "stage": "marketing-review",
                   "ts": "2026-12-12T13:43:28.818Z",
                   "by": "admin"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-13T15:17:13.956Z",
+                  "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-12T13:43:28.818Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-13T15:17:13.956Z",
+              "last_updated_by": "m-pifrn",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Procurement_Trends_2027.pdf",
@@ -15619,6 +15624,14 @@
         "verdict": "question",
         "body": "All good and approved - just another comment; here for example, it seems as if the keyword procurement trends is there too many times, sometimes in weird places - while it's important to have the keyword there, in these cases, also try to use variations - e.g. - trends in procurement\nprocurement industry trends\nkey trends in procurement",
         "ts": "2026-12-13T15:17:09.040Z",
+        "stage": "marketing-review"
+      },
+      {
+        "id": "fb-5dmt1d",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-13T15:17:13.956Z",
         "stage": "marketing-review"
       }
     ]
