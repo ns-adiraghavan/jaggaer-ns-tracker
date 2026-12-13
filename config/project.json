@@ -3263,7 +3263,7 @@
               "title": "Autonomous Procurement Agents: Hype or Real Value?",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3297,10 +3297,15 @@
                   "stage": "marketing-review",
                   "ts": "2026-12-11T11:07:58.237Z",
                   "by": "admin"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-13T15:04:53.289Z",
+                  "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-11T11:07:58.237Z",
-              "last_updated_by": "m-72umx",
+              "last_updated": "2026-12-13T15:04:53.289Z",
+              "last_updated_by": "m-pifrn",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Autonomous_Procurement_Update.pdf",
@@ -15516,6 +15521,14 @@
         "verdict": "question",
         "body": "I would suggest to use less bold throughout the text and only bold sentences/parts of sentences that are really important/need emphasis. Also, when you're linking to external sources - e.g. Gartner, and there's a stat e.g. - A January to February 2026 Gartner survey found individual GenAI productivity gains were not yet reaching team or enterprise outcomes. (here I would use is individual GenAI productivity gains were not yet reaching team or enterprise outcomes) that's actually descriptive instead of always using the source name as is.",
         "ts": "2026-12-13T14:40:42.483Z",
+        "stage": "marketing-review"
+      },
+      {
+        "id": "fb-63rsks",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-13T15:04:53.286Z",
         "stage": "marketing-review"
       }
     ],
