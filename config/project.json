@@ -3923,7 +3923,7 @@
               "title": "Germany's 2027 E-Invoicing Mandate: What Buyers and Suppliers",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3961,10 +3961,15 @@
                   "stage": "marketing-review",
                   "ts": "2026-12-11T11:08:41.919Z",
                   "by": "admin"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-13T17:15:07.584Z",
+                  "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-11T11:08:41.919Z",
-              "last_updated_by": "m-72umx",
+              "last_updated": "2026-12-13T17:15:07.583Z",
+              "last_updated_by": "m-pifrn",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Germany_E-Invoicing_Mandate.pdf",
@@ -15568,6 +15573,14 @@
         "body": "(no note)",
         "ts": "2026-12-11T10:31:14.569Z",
         "stage": "ed-review"
+      },
+      {
+        "id": "fb-jcmv82",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-13T17:15:07.577Z",
+        "stage": "marketing-review"
       }
     ],
     "piece-4bym4y": [
