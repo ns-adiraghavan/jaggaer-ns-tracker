@@ -3500,7 +3500,7 @@
               "title": "Public Procurement in 2027: 6 Changes for UK, US and EU Buyers",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3538,6 +3538,11 @@
                   "stage": "approved",
                   "ts": "2026-12-11T10:19:01.232Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-14T08:59:32.052Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-11T10:19:01.232Z",
@@ -3562,7 +3567,14 @@
                 "updated_at": "2026-12-03T12:57:04.734Z",
                 "updated_by": "m-e10nz"
               },
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-11",
+                "live_url": "https://www.jaggaer.com/blog/public-procurement-trends",
+                "performance_data": "",
+                "updated_at": "2026-12-14T08:59:32.052Z"
+              }
             },
             {
               "id": "piece-421j8g",
