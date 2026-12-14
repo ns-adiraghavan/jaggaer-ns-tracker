@@ -4151,7 +4151,7 @@
               "title": "CLM Software: 8 Key Features and How to Choose One",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4189,6 +4189,11 @@
                   "stage": "approved",
                   "ts": "2026-12-11T10:35:27.789Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-14T09:01:04.838Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-11T10:35:27.789Z",
@@ -4213,7 +4218,14 @@
                 "updated_at": "2026-12-04T12:46:40.269Z",
                 "updated_by": "orlagh"
               },
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-11",
+                "live_url": "https://www.jaggaer.com/blog/clm-software",
+                "performance_data": "",
+                "updated_at": "2026-12-14T09:01:04.838Z"
+              }
             },
             {
               "id": "piece-742lag",
