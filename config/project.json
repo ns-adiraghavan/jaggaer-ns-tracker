@@ -7406,7 +7406,7 @@
               "title": "Indirect Procurement Software: Features, Benefits and How to Choose",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7423,16 +7423,22 @@
               "return_to_stage": null,
               "last_upload": "2026-10-14T13:08:53.214Z",
               "last_upload_by": "jason",
-              "last_updated": "2026-11-13T13:27:37.533Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-14T16:50:28.842Z",
+              "last_updated_by": "m-pifrn",
               "status_history": [
                 {
                   "stage": "marketing-review",
                   "ts": "2026-10-14T13:08:53.214Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-14T16:50:28.842Z",
+                  "by": "m-pifrn"
                 }
               ],
-              "review_owner": "m-pifrn"
+              "review_owner": "m-pifrn",
+              "revisions_from": null
             },
             {
               "id": "p3-seo-invoice-matching-software-3-way-match-automation-explained",
@@ -15830,6 +15836,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-13T15:17:13.956Z",
+        "stage": "marketing-review"
+      }
+    ],
+    "p3-seo-indirect-procurement-software-features-benefits-and-how-to-c": [
+      {
+        "id": "fb-8bmc4s",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-14T16:50:28.840Z",
         "stage": "marketing-review"
       }
     ]
