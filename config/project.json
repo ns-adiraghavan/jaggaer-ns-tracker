@@ -3769,7 +3769,7 @@
               "title": "12 Procurement Trends for 2027, Backed by the Latest CPO Surveys",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3797,6 +3797,11 @@
                   "stage": "approved",
                   "ts": "2026-12-13T15:17:13.956Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-14T12:28:15.779Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-13T15:17:13.956Z",
@@ -3823,7 +3828,14 @@
                 "updated_at": "2026-12-11T10:59:41.311Z",
                 "updated_by": "orlagh"
               },
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-14",
+                "live_url": "https://www.jaggaer.com/blog/procurement-trends",
+                "performance_data": "",
+                "updated_at": "2026-12-14T12:28:15.779Z"
+              }
             },
             {
               "id": "piece-1mrfs7",
