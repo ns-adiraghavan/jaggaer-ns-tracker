@@ -3263,7 +3263,7 @@
               "title": "Autonomous Procurement Agents: Hype or Real Value?",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3302,6 +3302,11 @@
                   "stage": "approved",
                   "ts": "2026-12-13T15:04:53.289Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-14T13:45:42.602Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-12-13T15:04:53.289Z",
@@ -3333,7 +3338,14 @@
                 "updated_by": "m-e10nz"
               },
               "revisions_from": null,
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-14",
+                "live_url": "https://www.jaggaer.com/blog/autonomous-procurement-agents-hype-or-value",
+                "performance_data": "",
+                "updated_at": "2026-12-14T13:45:42.601Z"
+              }
             },
             {
               "id": "piece-0454gt",
