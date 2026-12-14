@@ -3352,7 +3352,7 @@
               "title": "How Procurement Is Moving from Reactive to Predictive Risk Management in 2026",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3396,10 +3396,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-14T06:37:11.483Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-14T17:32:00.077Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-14T06:37:11.483Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-14T17:32:00.077Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Predictive_Supplier_Risk_Update.pdf",
@@ -15808,6 +15813,14 @@
         "verdict": "needs-revision",
         "body": "check comments",
         "ts": "2026-12-11T10:38:31.170Z",
+        "stage": "ed-review"
+      },
+      {
+        "id": "fb-ouj3ib",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-14T17:32:00.073Z",
         "stage": "ed-review"
       }
     ],
