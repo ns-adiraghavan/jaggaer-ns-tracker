@@ -4374,7 +4374,7 @@
               "title": "CBAM Compliance for Procurement Teams (2027): Dates, Costs and  Supplier Data",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4402,6 +4402,11 @@
                   "stage": "approved",
                   "ts": "2026-12-11T10:33:02.544Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-14T12:27:29.875Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-11T10:33:02.544Z",
@@ -4426,7 +4431,14 @@
                 "updated_at": "2026-12-08T10:11:45.890Z",
                 "updated_by": "orlagh"
               },
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-14",
+                "live_url": "https://www.jaggaer.com/blog/cbam",
+                "performance_data": "",
+                "updated_at": "2026-12-14T12:27:29.875Z"
+              }
             },
             {
               "id": "piece-23m4bc",
