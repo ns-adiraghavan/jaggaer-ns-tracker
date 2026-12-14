@@ -3581,7 +3581,7 @@
               "title": "10 Supplier Risk Signals to Watch in 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3619,6 +3619,11 @@
                   "stage": "approved",
                   "ts": "2026-12-11T10:21:49.908Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-14T09:00:03.571Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-11T10:21:49.908Z",
@@ -3636,7 +3641,14 @@
               "return_to_stage": null,
               "last_upload": "2026-12-09T13:17:00.680Z",
               "last_upload_by": "jason",
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-11",
+                "live_url": "https://www.jaggaer.com/blog/supplier-risk-management-signals",
+                "performance_data": "",
+                "updated_at": "2026-12-14T09:00:03.571Z"
+              }
             },
             {
               "id": "piece-j0lfrn",
