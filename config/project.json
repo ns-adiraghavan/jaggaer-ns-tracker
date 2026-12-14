@@ -4523,6 +4523,38 @@
                 }
               ],
               "brief_last_updated": "2026-12-10T12:32:59.993Z"
+            },
+            {
+              "id": "piece-mtnf8o",
+              "title": "AI in Procurement for 2027: Use Cases, Value and Readiness",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "ai in procurement",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-14T09:56:56.494Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-14T09:57:00.627Z",
+              "last_updated_by": "m-14bwv",
+              "brief_files": [
+                {
+                  "filename": "JAGGAER_SEO_Brief_AI_in_Procurement_2027_New_Blog.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-mtnf8o/brief/JAGGAER_SEO_Brief_AI_in_Procurement_2027_New_Blog.pdf",
+                  "uploaded_by": "m-14bwv",
+                  "uploaded_at": "2026-12-14T09:57:00.627Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-14T09:57:00.627Z"
             }
           ]
         }
