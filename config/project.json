@@ -3340,11 +3340,11 @@
               "title": "How Procurement Is Moving from Reactive to Predictive Risk Management in 2026",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "revisions",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 1,
+              "revision_count": 2,
               "primary_keyword": "supplier risk monitoring",
               "geography": "all",
               "notes": "https://www.jaggaer.com/blog/how-procurement-is-moving-from-reactive-to-predictive-risk-management-in-2026 - rewrite the piece",
@@ -3379,10 +3379,15 @@
                   "stage": "revisions",
                   "ts": "2026-12-11T10:38:31.174Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-14T06:37:11.483Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-11T10:38:31.174Z",
-              "last_updated_by": "m-72umx",
+              "last_updated": "2026-12-14T06:37:11.483Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Predictive_Supplier_Risk_Update.pdf",
@@ -3393,8 +3398,8 @@
               ],
               "brief_last_updated": "2026-11-25T12:40:08.522Z",
               "deliverable_ext": "html",
-              "return_to_stage": "ed-review",
-              "last_upload": "2026-12-04T13:11:56.884Z",
+              "return_to_stage": null,
+              "last_upload": "2026-12-14T06:37:11.483Z",
               "last_upload_by": "orlagh",
               "seo": {
                 "meta_title": "Supplier Risk Monitoring That Predicts, Not Reacts",
@@ -3403,7 +3408,7 @@
                 "updated_at": "2026-12-04T13:12:44.108Z",
                 "updated_by": "orlagh"
               },
-              "revisions_from": "ed-review"
+              "revisions_from": null
             },
             {
               "id": "piece-l6oc1n",
