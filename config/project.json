@@ -7169,7 +7169,7 @@
               "title": "Top Procurement Software Alternatives to Ariba and Coupa",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7186,13 +7186,18 @@
               "return_to_stage": null,
               "last_upload": "2026-10-05T15:37:59.919Z",
               "last_upload_by": "m-e10nz",
-              "last_updated": "2026-11-24T11:39:53.072Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-15T22:20:14.750Z",
+              "last_updated_by": "m-pifrn",
               "status_history": [
                 {
                   "stage": "marketing-review",
                   "ts": "2026-10-05T15:37:59.919Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-15T22:20:14.750Z",
+                  "by": "m-pifrn"
                 }
               ],
               "seo": {
@@ -7202,7 +7207,8 @@
                 "updated_at": "2026-10-05T15:38:54.244Z",
                 "updated_by": "m-e10nz"
               },
-              "review_owner": "m-pifrn"
+              "review_owner": "m-pifrn",
+              "revisions_from": null
             },
             {
               "id": "p3-seo-tail-spend-management-solutions-a-general-overview",
@@ -15914,6 +15920,14 @@
         "verdict": "question",
         "body": "Won't send anything for edits since we're already in need of new content and this won't take much time, so I'll make the changes myself - stay away from year headings/urls, etc. reduce bold, don't link to the \"source brand name\" try to link to actual statistics - in pieces like this, don't link the competitors anywhere although it seems natural - we don't want to give our competitors free backlinks, why would we? Thanks!",
         "ts": "2026-12-15T22:20:12.431Z",
+        "stage": "marketing-review"
+      },
+      {
+        "id": "fb-j3o4z8",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-15T22:20:14.750Z",
         "stage": "marketing-review"
       }
     ]
