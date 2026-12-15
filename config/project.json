@@ -7455,7 +7455,7 @@
               "title": "Invoice Matching Software: 3-Way Match Automation Explained",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7472,16 +7472,22 @@
               "return_to_stage": null,
               "last_upload": "2026-10-14T13:16:09.338Z",
               "last_upload_by": "orlagh",
-              "last_updated": "2026-11-13T13:27:33.605Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-15T22:16:57.159Z",
+              "last_updated_by": "m-pifrn",
               "status_history": [
                 {
                   "stage": "marketing-review",
                   "ts": "2026-10-14T13:16:09.338Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-15T22:16:57.159Z",
+                  "by": "m-pifrn"
                 }
               ],
-              "review_owner": "m-pifrn"
+              "review_owner": "m-pifrn",
+              "revisions_from": null
             },
             {
               "id": "p3-seo-procure-to-pay-management-software-buyer-s-guide-and-evaluat",
@@ -15888,6 +15894,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-15T14:13:45.531Z",
+        "stage": "marketing-review"
+      }
+    ],
+    "p3-seo-invoice-matching-software-3-way-match-automation-explained": [
+      {
+        "id": "fb-dg2uj9",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-15T22:16:57.156Z",
         "stage": "marketing-review"
       }
     ]
