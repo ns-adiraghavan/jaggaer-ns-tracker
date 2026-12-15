@@ -7601,7 +7601,7 @@
               "title": "Requisition Management Software: What It Does and How to Choose",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7618,13 +7618,18 @@
               "return_to_stage": null,
               "last_upload": "2026-10-14T13:44:08.991Z",
               "last_upload_by": "m-e10nz",
-              "last_updated": "2026-11-13T13:27:28.989Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-15T14:13:45.536Z",
+              "last_updated_by": "m-pifrn",
               "status_history": [
                 {
                   "stage": "marketing-review",
                   "ts": "2026-10-14T13:44:08.991Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-15T14:13:45.536Z",
+                  "by": "m-pifrn"
                 }
               ],
               "seo": {
@@ -7634,7 +7639,8 @@
                 "updated_at": "2026-10-14T13:45:47.342Z",
                 "updated_by": "m-e10nz"
               },
-              "review_owner": "m-pifrn"
+              "review_owner": "m-pifrn",
+              "revisions_from": null
             },
             {
               "id": "p3-seo-rfp-process-vs-rfq-vs-rfi-the-complete-comparison",
@@ -15872,6 +15878,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-14T16:50:28.840Z",
+        "stage": "marketing-review"
+      }
+    ],
+    "p3-seo-requisition-management-software-what-it-does-and-how-to-choo": [
+      {
+        "id": "fb-bgujli",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-15T14:13:45.531Z",
         "stage": "marketing-review"
       }
     ]
