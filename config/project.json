@@ -3485,7 +3485,7 @@
               "title": "8 Procurement Challenges for 2027 and How Leading Teams Respond",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "revisions",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3503,10 +3503,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-16T09:46:58.562Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-16T11:34:40.584Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-16T09:46:58.562Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-16T11:34:40.584Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Procurement_Challenges_2027_New_Blog.pdf",
@@ -3517,8 +3522,8 @@
               ],
               "brief_last_updated": "2026-11-26T10:24:21.426Z",
               "deliverable_ext": "html",
-              "return_to_stage": null,
-              "revisions_from": null,
+              "return_to_stage": "ed-review",
+              "revisions_from": "ed-review",
               "last_upload": "2026-12-16T09:46:58.562Z",
               "last_upload_by": "orlagh",
               "seo": {
@@ -15967,6 +15972,16 @@
         "ts": "2026-12-16T11:34:32.110Z",
         "annotation": true,
         "section": "¶28 — \"Jaggaer Demo…\"",
+        "revision": 1
+      },
+      {
+        "id": "ann-m4uzv9",
+        "author": "m-72umx",
+        "verdict": "question",
+        "body": "Need to change the banner heading and description",
+        "ts": "2026-12-16T11:35:21.166Z",
+        "annotation": true,
+        "section": "¶43 — \"All the Right Tools…\"",
         "revision": 1
       }
     ]
