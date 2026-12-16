@@ -4194,7 +4194,7 @@
               "title": "Supplier Diversity Statistics for 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "revisions",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4212,10 +4212,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-16T09:34:23.997Z",
                   "by": "manager"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-16T11:38:03.027Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-16T09:34:23.996Z",
-              "last_updated_by": "manager",
+              "last_updated": "2026-12-16T11:38:03.027Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Diversity_Statistics_2027_Rebuild.pdf",
@@ -4226,8 +4231,8 @@
               ],
               "brief_last_updated": "2026-12-03T10:17:03.454Z",
               "deliverable_ext": "html",
-              "return_to_stage": null,
-              "revisions_from": null,
+              "return_to_stage": "ed-review",
+              "revisions_from": "ed-review",
               "last_upload": "2026-12-16T09:34:23.996Z",
               "last_upload_by": "manager"
             },
