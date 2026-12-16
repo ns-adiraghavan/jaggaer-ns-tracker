@@ -3520,7 +3520,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-16T09:46:58.562Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "8 Procurement Challenges for 2027 and How Teams Respond",
+                "meta_description": "Eight procurement challenges for 2027, each with a sourced number and what leading teams \ndo: geopolitics, supplier risk, data, AI and skills.",
+                "slug": "blog-procurement-challenges",
+                "updated_at": "2026-12-16T09:47:46.906Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-madrph",
