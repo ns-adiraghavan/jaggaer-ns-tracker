@@ -15984,6 +15984,18 @@
         "section": "¶43 — \"All the Right Tools…\"",
         "revision": 1
       }
+    ],
+    "piece-wcqzne": [
+      {
+        "id": "ann-aelf4f",
+        "author": "m-72umx",
+        "verdict": "question",
+        "body": "please use some other stat as supplier.io may fall as a competitor",
+        "ts": "2026-12-16T11:37:59.109Z",
+        "annotation": true,
+        "section": "¶2 — \"Supplier diversity statistics for 2027 s…\"",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
