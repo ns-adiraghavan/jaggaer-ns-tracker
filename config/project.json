@@ -15957,6 +15957,18 @@
         "ts": "2026-12-15T22:20:14.750Z",
         "stage": "marketing-review"
       }
+    ],
+    "piece-d47t8g": [
+      {
+        "id": "ann-0oom8v",
+        "author": "m-72umx",
+        "verdict": "question",
+        "body": "The banner Heading and description should focus on the outcomes like % of cycle time reduced check how",
+        "ts": "2026-12-16T11:34:32.110Z",
+        "annotation": true,
+        "section": "¶28 — \"Jaggaer Demo…\"",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
