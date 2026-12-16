@@ -7406,7 +7406,7 @@
               "title": "How to Improve RFP Process: A Step-by-Step Guide",
               "format": "Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7450,6 +7450,11 @@
                   "stage": "approved",
                   "ts": "2026-12-14T13:55:43.832Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-16T23:41:57.709Z",
+                  "by": "m-pifrn"
                 }
               ],
               "seo": {
@@ -7469,7 +7474,14 @@
                 }
               ],
               "brief_last_updated": "2026-12-04T11:35:55.028Z",
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-16",
+                "live_url": "https://www.jaggaer.com/blog/how-to-improve-rfp-process",
+                "performance_data": "",
+                "updated_at": "2026-12-16T23:41:57.708Z"
+              }
             },
             {
               "id": "p3-seo-indirect-procurement-software-features-benefits-and-how-to-c",
