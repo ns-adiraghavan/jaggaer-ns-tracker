@@ -5038,8 +5038,17 @@
                   "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-17T15:58:33.509Z",
-              "last_updated_by": "m-pifrn"
+              "last_updated": "2026-12-17T15:58:38.775Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer_SEO_Brief_Essential_Guide_Supplier_Collaboration (1).pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-8ov3xe/brief/Jaggaer_SEO_Brief_Essential_Guide_Supplier_Collaboration__1_.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-17T15:58:38.775Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-17T15:58:38.775Z"
             }
           ]
         }
