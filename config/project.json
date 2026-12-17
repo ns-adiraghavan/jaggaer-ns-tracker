@@ -3485,11 +3485,11 @@
               "title": "8 Procurement Challenges for 2027 and How Leading Teams Respond",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "revisions",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 1,
+              "revision_count": 2,
               "primary_keyword": "procurement challenges",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -3508,10 +3508,15 @@
                   "stage": "revisions",
                   "ts": "2026-12-16T11:34:40.584Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-17T06:22:55.881Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-16T11:34:40.584Z",
-              "last_updated_by": "m-72umx",
+              "last_updated": "2026-12-17T06:22:55.881Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Procurement_Challenges_2027_New_Blog.pdf",
@@ -3522,9 +3527,9 @@
               ],
               "brief_last_updated": "2026-11-26T10:24:21.426Z",
               "deliverable_ext": "html",
-              "return_to_stage": "ed-review",
-              "revisions_from": "ed-review",
-              "last_upload": "2026-12-16T09:46:58.562Z",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-17T06:22:55.881Z",
               "last_upload_by": "orlagh",
               "seo": {
                 "meta_title": "8 Procurement Challenges for 2027 and How Teams Respond",
