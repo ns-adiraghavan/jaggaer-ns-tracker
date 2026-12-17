@@ -4686,7 +4686,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-17T12:41:21.642Z",
-              "last_upload_by": "m-e10nz"
+              "last_upload_by": "m-e10nz",
+              "seo": {
+                "meta_title": "Direct Spend Management: 2027 Guide to Strategy and KPIs",
+                "meta_description": "Direct spend management plans, sources and controls the materials that go into your products. See the strategy, KPIs and 2027 trends.",
+                "slug": "blog-direct-spend-management",
+                "updated_at": "2026-12-17T12:42:51.137Z",
+                "updated_by": "m-e10nz"
+              }
             },
             {
               "id": "piece-x8mf3o",
