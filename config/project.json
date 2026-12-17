@@ -4413,7 +4413,7 @@
               "title": "EU Forced Labour Regulation: A 9-Step Procurement Checklist",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4442,6 +4442,11 @@
                   "stage": "approved",
                   "ts": "2026-12-14T17:32:39.382Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-17T09:19:20.121Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-12-14T17:32:39.382Z",
@@ -4466,7 +4471,14 @@
                 "updated_at": "2026-12-11T08:51:59.087Z",
                 "updated_by": "m-e10nz"
               },
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-17",
+                "live_url": "https://www.jaggaer.com/blog/eu-forced-labour-regulation",
+                "performance_data": "",
+                "updated_at": "2026-12-17T09:19:20.120Z"
+              }
             },
             {
               "id": "piece-z5zhep",
