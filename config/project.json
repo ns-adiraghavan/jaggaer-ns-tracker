@@ -4807,6 +4807,38 @@
                 }
               ],
               "brief_last_updated": "2026-12-17T12:00:13.215Z"
+            },
+            {
+              "id": "piece-tdvp6k",
+              "title": "Spend Analytics IT Solution for CPG: Categories, Data and KPIs",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "spend analytics it solution for cpg",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-17T12:03:11.090Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-17T12:03:14.395Z",
+              "last_updated_by": "m-14bwv",
+              "brief_files": [
+                {
+                  "filename": "JAGGAER_SEO_Brief_Spend_Analytics_for_CPG_New_Blog.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-tdvp6k/brief/JAGGAER_SEO_Brief_Spend_Analytics_for_CPG_New_Blog.pdf",
+                  "uploaded_by": "m-14bwv",
+                  "uploaded_at": "2026-12-17T12:03:14.395Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-17T12:03:14.395Z"
             }
           ]
         }
