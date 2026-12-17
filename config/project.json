@@ -4973,6 +4973,30 @@
               ],
               "last_updated": "2026-12-17T12:08:16.646Z",
               "last_updated_by": "m-14bwv"
+            },
+            {
+              "id": "piece-g8nrjy",
+              "title": "9 Steps to Improving Supplier Collaboration for Competitive Advantage (old title)",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "how to improve supply chain collaboration",
+              "geography": "all",
+              "notes": "Updating this old piece - https://www.jaggaer.com/blog/9-steps-to-improving-supplier-collaboration - Please follow the brief and pay attention to several things mentioned as notes in past pieces. Thanks!",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-17T14:36:54.543Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-17T14:36:54.543Z",
+              "last_updated_by": "m-pifrn"
             }
           ]
         }
