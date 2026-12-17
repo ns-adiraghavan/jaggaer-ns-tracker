@@ -3525,7 +3525,7 @@
               "title": "8 Procurement Challenges for 2027 and How Leading Teams Respond",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3558,6 +3558,11 @@
                   "stage": "approved",
                   "ts": "2026-12-17T11:58:02.165Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-17T12:39:12.549Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-17T11:58:02.165Z",
@@ -3582,6 +3587,13 @@
                 "slug": "blog-procurement-challenges",
                 "updated_at": "2026-12-16T09:47:46.906Z",
                 "updated_by": "orlagh"
+              },
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-17",
+                "live_url": "https://www.jaggaer.com/blog/procurement-challenges",
+                "performance_data": "",
+                "updated_at": "2026-12-17T12:39:12.549Z"
               }
             },
             {
