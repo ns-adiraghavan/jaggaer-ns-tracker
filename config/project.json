@@ -3462,7 +3462,7 @@
               "title": "Supplier Financial Risk Signals Procurement Should Monitor in 2026",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3496,10 +3496,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-17T09:09:29.681Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-17T11:57:27.571Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-17T09:09:29.681Z",
-              "last_updated_by": "jason",
+              "last_updated": "2026-12-17T11:57:27.571Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Financial_Risk_Signals_Update.pdf",
@@ -15992,6 +15997,14 @@
         "verdict": "needs-revision",
         "body": "change the Title - 2026 to 2027",
         "ts": "2026-12-11T10:36:36.222Z",
+        "stage": "ed-review"
+      },
+      {
+        "id": "fb-y179x2",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-17T11:57:27.567Z",
         "stage": "ed-review"
       }
     ],
