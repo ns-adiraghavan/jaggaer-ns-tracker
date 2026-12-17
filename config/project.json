@@ -2052,7 +2052,7 @@
               "title": "Procurement Orchestration Software & Solutions",
               "format": "Ad-Hoc Article",
               "assignee": "m-5jitd",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -2070,10 +2070,15 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-11-09T07:18:00.852Z",
                   "by": "manager"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-17T10:09:49.934Z",
+                  "by": "m-14bwv"
                 }
               ],
-              "last_updated": "2026-11-09T07:18:00.852Z",
-              "last_updated_by": "manager",
+              "last_updated": "2026-12-17T10:09:49.934Z",
+              "last_updated_by": "m-14bwv",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_AI_in_Procurement_Orchestration_Blog_Refresh (1).pdf",
@@ -2091,7 +2096,8 @@
               "return_to_stage": null,
               "last_upload": "2026-11-09T07:18:00.852Z",
               "last_upload_by": "manager",
-              "review_owner": "m-14bwv"
+              "review_owner": "m-14bwv",
+              "revisions_from": null
             },
             {
               "id": "piece-60sdoa",
@@ -16148,6 +16154,16 @@
         "annotation": true,
         "section": "¶2 — \"Supplier diversity statistics for 2027 s…\"",
         "revision": 1
+      }
+    ],
+    "piece-yi5qu9": [
+      {
+        "id": "fb-xkx1gg",
+        "author": "m-14bwv",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-17T10:09:49.930Z",
+        "stage": "marketing-review"
       }
     ]
   },
