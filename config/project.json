@@ -3525,7 +3525,7 @@
               "title": "8 Procurement Challenges for 2027 and How Leading Teams Respond",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3553,10 +3553,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-17T06:22:55.881Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-17T11:58:02.165Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-17T06:22:55.881Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-17T11:58:02.165Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Procurement_Challenges_2027_New_Blog.pdf",
@@ -16160,6 +16165,14 @@
         "annotation": true,
         "section": "¶43 — \"All the Right Tools…\"",
         "revision": 1
+      },
+      {
+        "id": "fb-apwf7a",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-17T11:58:02.161Z",
+        "stage": "ed-review"
       }
     ],
     "piece-wcqzne": [
