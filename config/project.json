@@ -7679,7 +7679,7 @@
               "title": "Requisition Management Software: What It Does and How to Choose",
               "format": "Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7708,6 +7708,11 @@
                   "stage": "approved",
                   "ts": "2026-12-15T14:13:45.536Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-17T00:27:30.399Z",
+                  "by": "m-pifrn"
                 }
               ],
               "seo": {
@@ -7718,7 +7723,14 @@
                 "updated_by": "m-e10nz"
               },
               "review_owner": "m-pifrn",
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-16",
+                "live_url": "https://www.jaggaer.com/blog/requisition-management-software",
+                "performance_data": "",
+                "updated_at": "2026-12-17T00:27:30.399Z"
+              }
             },
             {
               "id": "p3-seo-rfp-process-vs-rfq-vs-rfi-the-complete-comparison",
