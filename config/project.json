@@ -637,7 +637,7 @@
               "title": "Ocean peak season endures, defying forecast of early end | Supply Chain Dive",
               "format": "Ad-Hoc Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -668,6 +668,11 @@
                   "stage": "ad-hoc-review",
                   "ts": "2026-10-07T10:28:23.517Z",
                   "by": "m-5jitd"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-17T10:06:06.541Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_upload": "2026-10-07T10:28:23.517Z",
@@ -680,6 +685,13 @@
                 "slug": "",
                 "updated_at": "2026-10-01T11:58:00.145Z",
                 "updated_by": "m-5jitd"
+              },
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-17",
+                "live_url": "https://www.jaggaer.com/blog/ocean-peak-season",
+                "performance_data": "",
+                "updated_at": "2026-12-17T10:06:06.541Z"
               }
             },
             {
