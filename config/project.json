@@ -7488,7 +7488,7 @@
               "title": "Indirect Procurement Software: Features, Benefits and How to Choose",
               "format": "Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7517,10 +7517,22 @@
                   "stage": "approved",
                   "ts": "2026-12-14T16:50:28.842Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-17T02:51:40.689Z",
+                  "by": "m-pifrn"
                 }
               ],
               "review_owner": "m-pifrn",
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-16",
+                "live_url": "https://www.jaggaer.com/blog/indirect-procurement-software",
+                "performance_data": "",
+                "updated_at": "2026-12-17T02:51:40.689Z"
+              }
             },
             {
               "id": "p3-seo-invoice-matching-software-3-way-match-automation-explained",
