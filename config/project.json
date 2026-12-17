@@ -4189,11 +4189,11 @@
               "title": "12 Strategic Sourcing Best Practices for 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "strategic sourcing",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -4202,10 +4202,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-03T10:14:01.489Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-17T09:36:20.759Z",
+                  "by": "jason"
                 }
               ],
-              "last_updated": "2026-12-03T10:14:19.638Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-17T09:36:20.759Z",
+              "last_updated_by": "jason",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Strategic_Sourcing_Best_Practices_2027_Refresh.pdf",
@@ -4214,7 +4219,12 @@
                   "uploaded_at": "2026-12-03T10:14:19.638Z"
                 }
               ],
-              "brief_last_updated": "2026-12-03T10:14:19.638Z"
+              "brief_last_updated": "2026-12-03T10:14:19.638Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-17T09:36:20.759Z",
+              "last_upload_by": "jason"
             },
             {
               "id": "piece-wcqzne",
