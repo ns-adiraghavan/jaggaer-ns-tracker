@@ -4456,7 +4456,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-17T12:59:08.136Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Supplier Performance Management: 10 KPIs to Track in 2027",
+                "meta_description": "Supplier performance management measures delivery, quality, cost and risk. See 10 KPIs for \n2027 with formulas and a scorecard template.",
+                "slug": "blog-6-benefits-of-supplier-performance-management",
+                "updated_at": "2026-12-17T12:59:49.867Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-lj9jk2",
