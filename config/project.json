@@ -7223,7 +7223,7 @@
               "title": "Top Procurement Software Alternatives to Ariba and Coupa",
               "format": "Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7252,6 +7252,11 @@
                   "stage": "approved",
                   "ts": "2026-12-15T22:20:14.750Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-17T05:05:10.506Z",
+                  "by": "m-pifrn"
                 }
               ],
               "seo": {
@@ -7262,7 +7267,14 @@
                 "updated_by": "m-e10nz"
               },
               "review_owner": "m-pifrn",
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-16",
+                "live_url": "https://www.jaggaer.com/blog/top-procurement-software-alternatives-to-ariba-and-coupa",
+                "performance_data": "",
+                "updated_at": "2026-12-17T05:05:10.506Z"
+              }
             },
             {
               "id": "p3-seo-tail-spend-management-solutions-a-general-overview",
