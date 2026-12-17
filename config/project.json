@@ -15996,6 +15996,16 @@
         "body": "(no note)",
         "ts": "2026-12-14T17:32:00.073Z",
         "stage": "ed-review"
+      },
+      {
+        "id": "ann-ry2d2p",
+        "author": "m-14bwv",
+        "verdict": "question",
+        "body": "Images are missing from this article",
+        "ts": "2026-12-17T09:58:24.586Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 2
       }
     ],
     "piece-xgi7uw": [
