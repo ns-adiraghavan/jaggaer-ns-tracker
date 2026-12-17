@@ -7527,7 +7527,7 @@
               "title": "Invoice Matching Software: 3-Way Match Automation Explained",
               "format": "Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7556,10 +7556,22 @@
                   "stage": "approved",
                   "ts": "2026-12-15T22:16:57.159Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-17T01:49:29.389Z",
+                  "by": "m-pifrn"
                 }
               ],
               "review_owner": "m-pifrn",
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-16",
+                "live_url": "https://www.jaggaer.com/blog/invoice-matching-software",
+                "performance_data": "",
+                "updated_at": "2026-12-17T01:49:29.389Z"
+              }
             },
             {
               "id": "p3-seo-procure-to-pay-management-software-buyer-s-guide-and-evaluat",
