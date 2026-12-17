@@ -4775,6 +4775,29 @@
               ],
               "last_updated": "2026-12-14T10:17:19.965Z",
               "last_updated_by": "m-14bwv"
+            },
+            {
+              "id": "piece-qnccmo",
+              "title": "Tail Spend Analysis: 6 Metrics to Report in 2027 (With Formulas)",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "tail spend analysis",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-17T12:00:09.761Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-17T12:00:09.761Z",
+              "last_updated_by": "m-14bwv"
             }
           ]
         }
