@@ -4485,7 +4485,7 @@
               "title": "7 Agentic AI Use Cases in Procurement That Can Survive 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4503,10 +4503,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-17T13:13:15.235Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-18T13:13:10.930Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-17T13:13:15.234Z",
-              "last_updated_by": "jason",
+              "last_updated": "2026-12-18T13:13:10.930Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Agentic_AI_Procurement_Use_Cases.pdf",
@@ -16566,6 +16571,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-18T13:12:44.260Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-lj9jk2": [
+      {
+        "id": "fb-vvwa4x",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-18T13:13:10.926Z",
         "stage": "ed-review"
       }
     ]
