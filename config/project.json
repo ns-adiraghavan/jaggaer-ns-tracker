@@ -6033,7 +6033,7 @@
               "title": "From Reactive to Predictive Supplier Risk Management",
               "format": "Strategic Solution Article",
               "assignee": "manager",
-              "status": "live",
+              "status": "writing",
               "revision_count": 5,
               "primary_keyword": "predictive supplier risk management",
               "secondary_keyword": "proactive procurement risk management",
@@ -6046,7 +6046,7 @@
               "content_type": "industry-specific",
               "last_upload": "2026-06-11T06:05:31.259Z",
               "last_upload_by": "m-5jitd",
-              "last_updated": "2026-06-11T06:05:31.259Z",
+              "last_updated": "2026-12-18T06:58:53.289Z",
               "last_updated_by": "m-5jitd",
               "phase": 1,
               "deliverable_ext": "html",
@@ -6062,8 +6062,15 @@
                   "stage": "live",
                   "ts": "2026-07-10T13:47:08.644Z",
                   "by": "Jovana"
+                },
+                {
+                  "stage": "writing",
+                  "ts": "2026-12-18T06:58:53.296Z",
+                  "by": "admin"
                 }
-              ]
+              ],
+              "return_to_stage": null,
+              "revisions_from": null
             },
             {
               "id": "p-dm2-4",
