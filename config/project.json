@@ -4431,7 +4431,7 @@
               "title": "Supplier Performance Management: 10 KPIs to Track in 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4449,10 +4449,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-17T12:59:08.136Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-18T13:12:44.263Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-17T12:59:08.136Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-18T13:12:44.263Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Performance_Management_KPIs_2027_Refresh.pdf",
@@ -16551,6 +16556,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-17T12:00:52.362Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-742lag": [
+      {
+        "id": "fb-9vs5zu",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-18T13:12:44.260Z",
         "stage": "ed-review"
       }
     ]
