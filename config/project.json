@@ -4246,7 +4246,7 @@
               "title": "12 Strategic Sourcing Best Practices for 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4269,6 +4269,11 @@
                   "stage": "approved",
                   "ts": "2026-12-17T12:00:52.366Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-18T16:25:20.999Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-17T12:00:52.366Z",
@@ -4286,7 +4291,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-17T09:36:20.759Z",
-              "last_upload_by": "jason"
+              "last_upload_by": "jason",
+              "publishing": {
+                "published_by": "Prashanth S",
+                "launch_date": "2026-12-18",
+                "live_url": "https://www.jaggaer.com/blog/12-strategic-sourcing-best-practices",
+                "performance_data": "",
+                "updated_at": "2026-12-18T16:25:20.999Z"
+              }
             },
             {
               "id": "piece-wcqzne",
@@ -6048,7 +6060,7 @@
               "title": "From Reactive to Predictive Supplier Risk Management",
               "format": "Strategic Solution Article",
               "assignee": "manager",
-              "status": "approved",
+              "status": "live",
               "revision_count": 6,
               "primary_keyword": "predictive supplier risk management",
               "secondary_keyword": "proactive procurement risk management",
@@ -6092,6 +6104,11 @@
                   "stage": "approved",
                   "ts": "2026-12-18T06:59:20.546Z",
                   "by": "admin"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-07-10T13:47:08.644Z",
+                  "by": "Jovana"
                 }
               ],
               "return_to_stage": null,
