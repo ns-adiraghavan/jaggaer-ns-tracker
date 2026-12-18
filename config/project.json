@@ -4698,7 +4698,7 @@
               "title": "Direct Spend Management: 2027 Guide to Strategy, KPIs and Trends",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4716,10 +4716,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-17T12:41:21.642Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-18T13:13:44.531Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-17T12:41:21.642Z",
-              "last_updated_by": "m-e10nz",
+              "last_updated": "2026-12-18T13:13:44.531Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Direct_Spend_Management_New_Blog.pdf",
@@ -16581,6 +16586,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-18T13:13:10.926Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-23m4bc": [
+      {
+        "id": "fb-d5kqlt",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-18T13:13:44.529Z",
         "stage": "ed-review"
       }
     ]
