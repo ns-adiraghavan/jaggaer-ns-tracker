@@ -5109,6 +5109,30 @@
                 }
               ],
               "brief_last_updated": "2026-12-17T16:08:26.765Z"
+            },
+            {
+              "id": "piece-es1o6f",
+              "title": "Purchase Order vs Invoice: What's the Difference?",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "Purchase Order vs Invoice",
+              "geography": "all",
+              "notes": "Feel free to reach me with any questions",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-19T17:57:02.288Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-19T17:57:02.288Z",
+              "last_updated_by": "m-pifrn"
             }
           ]
         }
