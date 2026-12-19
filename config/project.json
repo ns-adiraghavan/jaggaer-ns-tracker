@@ -5131,8 +5131,17 @@
                   "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-19T17:57:02.288Z",
-              "last_updated_by": "m-pifrn"
+              "last_updated": "2026-12-19T17:57:04.734Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer_SEO_Brief_Purchase_Order_vs_Invoice (1).pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-es1o6f/brief/Jaggaer_SEO_Brief_Purchase_Order_vs_Invoice__1_.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-19T17:57:04.734Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-19T17:57:04.734Z"
             }
           ]
         }
