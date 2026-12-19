@@ -4169,7 +4169,7 @@
               "title": "10 Procurement Tasks to Automate in 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "marketing-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4192,9 +4192,14 @@
                   "stage": "approved",
                   "ts": "2026-12-17T11:59:30.508Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "marketing-review",
+                  "ts": "2026-12-19T18:15:22.322Z",
+                  "by": "admin"
                 }
               ],
-              "last_updated": "2026-12-17T11:59:30.508Z",
+              "last_updated": "2026-12-19T18:15:22.322Z",
               "last_updated_by": "m-72umx",
               "brief_files": [
                 {
@@ -4216,7 +4221,8 @@
                 "slug": "blog-automated-procurement",
                 "updated_at": "2026-12-16T12:20:16.013Z",
                 "updated_by": "m-e10nz"
-              }
+              },
+              "secondary_keyword": ""
             },
             {
               "id": "piece-n3qa4v",
