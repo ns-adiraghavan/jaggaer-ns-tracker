@@ -4103,7 +4103,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-21T10:19:49.884Z",
-              "last_upload_by": "m-e10nz"
+              "last_upload_by": "m-e10nz",
+              "seo": {
+                "meta_title": "Tariffs and Direct Procurement 2027: Numbers to Recalculate",
+                "meta_description": "Understand how US tariffs affect direct procurement in 2027. Recalculate landed costs, tariff exposure by category, and safety stock using current rates.",
+                "slug": "blog-us-tariffs-direct-procurement",
+                "updated_at": "2026-12-21T10:45:31.540Z",
+                "updated_by": "m-e10nz"
+              }
             },
             {
               "id": "piece-ud68i8",
