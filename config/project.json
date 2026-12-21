@@ -4197,7 +4197,7 @@
               "title": "10 Procurement Tasks to Automate in 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4225,10 +4225,15 @@
                   "stage": "marketing-review",
                   "ts": "2026-12-19T18:15:22.322Z",
                   "by": "admin"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-21T11:44:03.049Z",
+                  "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-19T18:15:22.322Z",
-              "last_updated_by": "m-72umx",
+              "last_updated": "2026-12-21T11:44:03.049Z",
+              "last_updated_by": "m-pifrn",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Procurement_Tasks_to_Automate_2027 (1).pdf",
@@ -16760,6 +16765,14 @@
         "body": "(no note)",
         "ts": "2026-12-17T11:59:30.505Z",
         "stage": "ed-review"
+      },
+      {
+        "id": "fb-pcg17y",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-21T11:44:03.042Z",
+        "stage": "marketing-review"
       }
     ],
     "piece-7ir950": [
