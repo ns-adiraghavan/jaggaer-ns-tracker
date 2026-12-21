@@ -4063,11 +4063,11 @@
               "title": "US Tariffs and Direct Procurement in 2027: What to Recalculate",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "tariffs direct procurement",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -4076,10 +4076,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-02T23:11:59.390Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-21T10:19:16.515Z",
+                  "by": "m-e10nz"
                 }
               ],
-              "last_updated": "2026-12-02T23:12:01.576Z",
-              "last_updated_by": "m-pifrn",
+              "last_updated": "2026-12-21T10:19:16.515Z",
+              "last_updated_by": "m-e10nz",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_US_Tariffs_Direct_Procurement_2027.pdf",
@@ -4088,7 +4093,12 @@
                   "uploaded_at": "2026-12-02T23:12:01.576Z"
                 }
               ],
-              "brief_last_updated": "2026-12-02T23:12:01.576Z"
+              "brief_last_updated": "2026-12-02T23:12:01.576Z",
+              "deliverable_ext": "pdf",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-21T10:19:16.509Z",
+              "last_upload_by": "m-e10nz"
             },
             {
               "id": "piece-ud68i8",
