@@ -7948,7 +7948,7 @@
               "title": "Vendor Selection Process: A Step-by-Step Guide for Procurement Teams",
               "format": "Article",
               "assignee": "",
-              "status": "marketing-review",
+              "status": "approved",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -7965,8 +7965,8 @@
               "return_to_stage": null,
               "last_upload": "2026-12-17T09:47:04.757Z",
               "last_upload_by": "jason",
-              "last_updated": "2026-12-17T09:47:04.757Z",
-              "last_updated_by": "jason",
+              "last_updated": "2026-12-21T11:32:26.342Z",
+              "last_updated_by": "m-pifrn",
               "status_history": [
                 {
                   "stage": "marketing-review",
@@ -7982,6 +7982,11 @@
                   "stage": "marketing-review",
                   "ts": "2026-12-17T09:47:04.757Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-21T11:32:26.342Z",
+                  "by": "m-pifrn"
                 }
               ],
               "seo": {
@@ -16192,6 +16197,14 @@
         "annotation": true,
         "section": "¶56 — \"Frequently Asked Questions…\"",
         "revision": 1
+      },
+      {
+        "id": "fb-1771yq",
+        "author": "m-pifrn",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-21T11:32:26.335Z",
+        "stage": "marketing-review"
       }
     ],
     "piece-j0lfrn": [
