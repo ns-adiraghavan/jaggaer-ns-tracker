@@ -4068,7 +4068,7 @@
               "title": "US Tariffs and Direct Procurement in 2027: What to Recalculate",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4091,10 +4091,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-21T10:19:49.884Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-21T15:06:27.590Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-21T10:19:49.884Z",
-              "last_updated_by": "m-e10nz",
+              "last_updated": "2026-12-21T15:06:27.590Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_US_Tariffs_Direct_Procurement_2027.pdf",
@@ -16833,6 +16838,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-18T13:13:44.529Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-dciy8y": [
+      {
+        "id": "fb-z27iwy",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-21T15:06:27.585Z",
         "stage": "ed-review"
       }
     ]
