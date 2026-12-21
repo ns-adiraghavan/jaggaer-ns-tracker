@@ -4067,7 +4067,7 @@
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 1,
+              "revision_count": 2,
               "primary_keyword": "tariffs direct procurement",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -4081,9 +4081,14 @@
                   "stage": "ed-review",
                   "ts": "2026-12-21T10:19:16.515Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-21T10:19:49.884Z",
+                  "by": "m-e10nz"
                 }
               ],
-              "last_updated": "2026-12-21T10:19:16.515Z",
+              "last_updated": "2026-12-21T10:19:49.884Z",
               "last_updated_by": "m-e10nz",
               "brief_files": [
                 {
@@ -4094,10 +4099,10 @@
                 }
               ],
               "brief_last_updated": "2026-12-02T23:12:01.576Z",
-              "deliverable_ext": "pdf",
+              "deliverable_ext": "html",
               "return_to_stage": null,
               "revisions_from": null,
-              "last_upload": "2026-12-21T10:19:16.509Z",
+              "last_upload": "2026-12-21T10:19:49.884Z",
               "last_upload_by": "m-e10nz"
             },
             {
