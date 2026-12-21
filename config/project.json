@@ -4480,7 +4480,7 @@
               "title": "Supplier Performance Management: 10 KPIs to Track in 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4503,6 +4503,11 @@
                   "stage": "approved",
                   "ts": "2026-12-18T13:12:44.263Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-21T10:23:33.493Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-18T13:12:44.263Z",
@@ -4527,6 +4532,13 @@
                 "slug": "blog-6-benefits-of-supplier-performance-management",
                 "updated_at": "2026-12-17T12:59:49.867Z",
                 "updated_by": "orlagh"
+              },
+              "publishing": {
+                "published_by": "Prashanth S",
+                "launch_date": "2026-12-21",
+                "live_url": "https://www.jaggaer.com/blog/supplier-performance-management-kpis",
+                "performance_data": "",
+                "updated_at": "2026-12-21T10:23:33.493Z"
               }
             },
             {
