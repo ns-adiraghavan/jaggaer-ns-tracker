@@ -4792,7 +4792,7 @@
               "title": "Direct Spend Management: 2027 Guide to Strategy, KPIs and Trends",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4815,6 +4815,11 @@
                   "stage": "approved",
                   "ts": "2026-12-18T13:13:44.531Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-22T09:10:18.471Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-18T13:13:44.531Z",
@@ -4839,6 +4844,13 @@
                 "slug": "blog-direct-spend-management",
                 "updated_at": "2026-12-17T12:42:51.137Z",
                 "updated_by": "m-e10nz"
+              },
+              "publishing": {
+                "published_by": "Prashanth",
+                "launch_date": "2026-12-22",
+                "live_url": "https://www.jaggaer.com/blog/direct-spend-management-kpis",
+                "performance_data": "",
+                "updated_at": "2026-12-22T09:10:18.470Z"
               }
             },
             {
