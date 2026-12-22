@@ -4893,7 +4893,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-22T11:15:43.135Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Direct Spend: What It Is, Categories and How to Manage It",
+                "meta_description": "Direct spend is money spent on the materials and goods that go into your products. See \ncategories, direct vs indirect and how to manage it.",
+                "slug": "blog-direct-spend",
+                "updated_at": "2026-12-22T11:16:24.300Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-avbgn2",
