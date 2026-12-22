@@ -1,0 +1,441 @@
+<!-- uploaded by orlagh at 2026-12-22T11:15:40.930Z -->
+<!-- piece: Direct Spend: What It Is, Categories and How to Manage It -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Plus+Jakarta+Sans:wght@500..800&display=swap');
+.jag-article{--color-ink:         #0B0D12;
+  --color-ink-2:       #3a3f4a;
+  --color-ink-3:       #6a7180;
+  --color-red:         #D22428;
+  --color-grey:        #3F434F;
+  --color-border:      #dce0e8;
+  --color-cream:       #eef0f3;
+  --color-light-grey:  #dce0e8;
+  --color-light-blue:  #E9EFF4;
+  --color-white:       #ffffff;
+  --color-teal:        #4D8194;
+  --color-navy:        #1B3A5C;
+  --jai-a:             #5300CE;
+  --purple-tint:       #EAE2F8;
+  --purple-tint-2:     #E0D4F4;
+  --purple-soft:       #D4C4F0;
+  --purple-tint-3:     #F6F2FC;
+  --jai-b:             #E22B83;
+  --jai-gradient:      linear-gradient(90deg, #5300CE 0%, #E22B83 100%);
+  --font-base:         Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display:      'Plus Jakarta Sans', var(--font-base);
+  --font-size-xs:      0.8125rem;
+  --font-size-sm:      0.8125rem;
+  --font-size-base:    1rem;
+  --font-size-lg:      1rem;
+  --font-size-h5:      clamp(1rem, 0.95rem + 0.23vw, 1.13rem);
+  --font-size-h4:      clamp(1.2rem, 1.13rem + 0.38vw, 1.41rem);
+  --font-size-h3:      clamp(1.44rem, 1.32rem + 0.58vw, 1.76rem);
+  --font-size-h2:      clamp(1.73rem, 1.56rem + 0.85vw, 2.2rem);
+  --font-size-h1:      clamp(2rem, calc(1.72rem + 1.05vw), 2.25rem);
+  --font-weight-heading: 600;
+  --line-height-base:  1.7;
+  --line-height-heading: 1.15;
+  --space-2xs: 0.44rem;
+  --space-xs:  0.67rem;
+  --space-s:   clamp(0.75rem, 0.68rem + 0.37vw, 1rem);
+  --space-m:   clamp(1rem, 0.85rem + 0.74vw, 1.5rem);
+  --space-l:   clamp(1.5rem, 1.28rem + 1.11vw, 2.25rem);
+  --space-xl:  clamp(2rem, 1.59rem + 2.04vw, 3.38rem);
+  --space-2xl: clamp(3rem, 2.39rem + 3.05vw, 5.06rem);
+  --border-radius: 1rem;
+  --border-radius-sm: 0.5rem;
+  --border-color: #dce0e8;
+  --border: 1px solid var(--border-color);
+  interpolate-size: allow-keywords;}
+.jag-article, .jag-article *, .jag-article *::before, .jag-article *::after{box-sizing:border-box;margin:0;padding:0;}
+.jag-article{scroll-behavior:smooth;}
+.jag-article{font-family:var(--font-base);font-size:var(--font-size-base);line-height:var(--line-height-base);color:var(--color-ink-2);background:var(--color-white);-webkit-font-smoothing:antialiased;}
+.jag-article h1, .jag-article h2, .jag-article h3, .jag-article h4, .jag-article h5, .jag-article h6{font-family:var(--font-display);font-weight:var(--font-weight-heading);line-height:var(--line-height-heading);color:var(--color-ink);letter-spacing:-0.01em;}
+.jag-article h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;}
+.jag-article h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;}
+.jag-article p{color:var(--color-ink-2);line-height:var(--line-height-base);margin-bottom:var(--space-m);font-size:var(--font-size-base);}
+.jag-article p:last-child{margin-bottom:0;}
+.jag-article a{color:var(--color-teal);text-decoration:none;border-bottom:1px solid #4D819440;transition:color .2s,border-color .2s;font-weight:400;}
+.jag-article a:hover{color:var(--color-navy);border-bottom-color:var(--color-navy);}
+.jag-article ul, .jag-article ol{padding-left:1.25rem;margin-bottom:var(--space-m);}
+.jag-article ul li, .jag-article ol li{color:var(--color-ink-2);font-size:var(--font-size-base);line-height:1.65;margin-bottom:.3rem;}
+.jag-article strong{color:var(--color-ink);font-weight:700;}
+.jag-article .jag-section-divider{border:none;border-top:var(--border);margin:var(--space-l) 0 0;}
+.jag-article .jag-article-header{padding-top:var(--space-l);margin-bottom:var(--space-m);}
+.jag-article .jag-article-header-inner{max-width:980px;}
+.jag-article .jag-article-tags{display:flex;gap:.5rem;margin-bottom:var(--space-m);flex-wrap:wrap;}
+.jag-article .jag-tag-pill{display:inline-flex;align-items:center;font-family:var(--font-display);font-size:0.8125rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--color-navy);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:999px;padding:.4rem .9rem;}
+.jag-article .jag-article-header h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;line-height:var(--line-height-heading);color:var(--color-ink);max-width:980px;}
+.jag-article .jag-article-meta{display:flex;align-items:center;gap:var(--space-m);margin-top:var(--space-s);padding:.3rem var(--space-m);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:var(--border-radius-sm);flex-wrap:wrap;}
+.jag-article .jag-meta-item{display:flex;align-items:center;gap:var(--space-2xs);font-size:0.8125rem;color:var(--color-ink-2);font-weight:400;}
+.jag-article .jag-meta-sep{color:var(--color-light-grey);font-size:1rem;line-height:1;}
+.jag-article .jag-page-wrapper{display:flex;align-items:flex-start;max-width:1480px;margin:0 auto;padding:0 var(--space-m) 0 0;gap:0;}
+.jag-article .jag-toc-sidebar{width:230px;flex-shrink:0;position:sticky;top:30px;max-height:calc(100vh - 60px);overflow-y:auto;padding:0 var(--space-s) var(--space-l) var(--space-m);scrollbar-width:thin;}
+.jag-article .jag-toc-sidebar::-webkit-scrollbar{width:3px;}
+.jag-article .jag-toc-sidebar::-webkit-scrollbar-thumb{background:var(--border-color);}
+.jag-article .jag-toc-head{background:var(--purple-tint-2);padding:var(--space-xs) var(--space-m);margin-bottom:4px;border-radius:var(--border-radius-sm) var(--border-radius-sm) 0 0;}
+.jag-article .jag-toc-head-lbl{font-family:var(--font-display);font-size:0.8125rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--jai-a);display:block;}
+.jag-article .jag-toc-nav{display:flex;flex-direction:column;background:var(--purple-tint-3);border:1px solid var(--purple-soft);border-top:none;border-radius:0 0 var(--border-radius-sm) var(--border-radius-sm);}
+.jag-article .jag-toc-link{display:block;padding:var(--space-xs) var(--space-m);font-size:0.8125rem;font-weight:400;color:var(--color-ink-3);text-decoration:none;line-height:1.4;border:none;border-bottom:1px solid var(--purple-soft);transition:color .2s,background .2s;}
+.jag-article .jag-toc-link:last-child{border-bottom:none;}
+.jag-article .jag-toc-link:hover{color:var(--jai-a);background:var(--purple-tint);}
+.jag-article .jag-toc-link.jag-active{color:var(--jai-a);font-weight:600;background:var(--purple-tint);border-left:2px solid var(--jai-a);}
+.jag-article article{flex:1;min-width:0;max-width:980px;padding:0 0 var(--space-2xl) var(--space-l);}
+.jag-article article h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;color:var(--color-ink);margin:var(--space-l) 0 var(--space-m);line-height:var(--line-height-heading);padding-bottom:var(--space-s);border-bottom:var(--border);}
+.jag-article article h3{font-family:var(--font-display);font-size:var(--font-size-sm);font-weight:600;color:var(--color-ink);margin:var(--space-l) 0 var(--space-s);line-height:var(--line-height-heading);text-transform:uppercase;letter-spacing:.08em;}
+.jag-article article h3.jag-sub-question{font-size:var(--font-size-h4);text-transform:none;letter-spacing:-0.01em;font-weight:700;border-bottom:none;padding-bottom:0;}
+.jag-article .jag-table-wrap{overflow-x:auto;margin:var(--space-m) 0 var(--space-l);border:var(--border);border-radius:var(--border-radius-sm);}
+.jag-article .jag-data-table{width:100%;border-collapse:collapse;font-size:var(--font-size-base);min-width:520px;}
+.jag-article .jag-data-table th{background:var(--purple-tint-2);color:var(--color-navy);font-family:var(--font-display);font-weight:700;font-size:0.8125rem;text-transform:uppercase;letter-spacing:.04em;text-align:left;padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--purple-soft);}
+.jag-article .jag-data-table td{padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--border-color);vertical-align:top;color:var(--color-ink-2);}
+.jag-article .jag-data-table tr:last-child td{border-bottom:none;}
+.jag-article .jag-data-table tr:nth-child(even) td{background:var(--color-cream);}
+.jag-article .jag-data-table td strong, .jag-article .jag-data-table th strong{color:var(--color-ink);}
+.jag-article .jag-phase-cards{display:flex;flex-direction:column;gap:2px;margin:var(--space-m) 0 var(--space-l);border-radius:var(--border-radius-sm);overflow:hidden;border:var(--border);}
+.jag-article .jag-phase-item{display:flex;gap:var(--space-m);padding:var(--space-s) var(--space-m);background:var(--color-white);align-items:flex-start;}
+.jag-article .jag-phase-num{flex-shrink:0;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--jai-gradient);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:var(--font-size-base);}
+.jag-article .jag-phase-body{flex:1;min-width:0;}
+.jag-article .jag-phase-title{font-family:var(--font-display);font-weight:700;font-size:var(--font-size-base);color:var(--color-ink);margin-bottom:.15rem;display:block;}
+.jag-article .jag-phase-desc{font-size:var(--font-size-base);color:var(--color-ink-2);margin:0;line-height:1.6;}
+.jag-article .jag-hook-stat{background:var(--color-cream);border-left:3px solid var(--color-teal);border-radius:var(--border-radius-sm);padding:var(--space-m);margin:var(--space-m) 0;}
+.jag-article .jag-hook-stat p{font-size:var(--font-size-base);color:var(--color-ink-2);margin:0;line-height:1.65;}
+.jag-article .jag-hook-stat .jag-stat-num{font-family:var(--font-display);font-weight:700;color:var(--color-ink-3);}
+.jag-article .jag-toggle-box{border:1.5px solid var(--purple-soft);border-radius:var(--border-radius);padding:var(--space-m) var(--space-l);margin:var(--space-m) 0 var(--space-l);background:var(--purple-tint-3);}
+.jag-article .jag-toggle-head{display:flex;gap:.4rem;margin-bottom:var(--space-m);flex-wrap:wrap;}
+.jag-article .jag-toggle-btn{font-family:var(--font-display);font-size:0.8125rem;font-weight:700;letter-spacing:.02em;color:var(--jai-a);background:var(--color-white);border:1.5px solid var(--purple-soft);border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s;}
+.jag-article .jag-toggle-btn:hover{border-color:var(--jai-a);}
+.jag-article .jag-toggle-btn.jag-active{background:var(--jai-gradient);color:#fff;border-color:transparent;}
+.jag-article .jag-toggle-panel{display:none;}
+.jag-article .jag-toggle-panel.jag-active{display:block;animation:fadeIn .25s ease;}
+.jag-article .jag-toggle-panel p{margin-bottom:.6rem;}
+.jag-article .jag-toggle-panel p:last-child{margin-bottom:0;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:translateY(0);}}
+.jag-article .jag-decision-widget{border:1.5px solid var(--color-teal);border-radius:var(--border-radius);padding:var(--space-l) var(--space-m);margin:var(--space-l) 0;background:var(--color-white);}
+.jag-article .jag-decision-widget-head{font-family:var(--font-display);font-size:var(--font-size-lg);font-weight:700;color:var(--color-ink);margin:0 0 var(--space-2xs);}
+.jag-article .jag-decision-widget-sub{font-size:0.8125rem;color:var(--color-ink-3);margin:0 0 var(--space-m);}
+.jag-article .jag-decision-options{display:flex;flex-direction:column;gap:.5rem;margin-bottom:var(--space-m);}
+.jag-article .jag-decision-option{display:flex;align-items:flex-start;gap:.6rem;padding:.6rem var(--space-s);border:var(--border);border-radius:var(--border-radius-sm);cursor:pointer;transition:border-color .2s,background .2s;font-size:var(--font-size-base);color:var(--color-ink-2);}
+.jag-article .jag-decision-option:hover{border-color:var(--jai-a);background:var(--purple-tint-3);}
+.jag-article .jag-decision-option input{margin-top:.2rem;accent-color:var(--jai-a);}
+.jag-article .jag-decision-result{display:none;background:var(--color-cream);border-left:3px solid var(--jai-a);border-radius:var(--border-radius-sm);padding:var(--space-m);font-size:var(--font-size-base);color:var(--color-ink-2);}
+.jag-article .jag-decision-result.jag-show{display:block;animation:fadeIn .25s ease;}
+.jag-article .jag-decision-reset{display:inline-block;margin-top:var(--space-s);font-size:0.8125rem;font-weight:600;color:var(--color-teal);cursor:pointer;background:none;border:none;padding:0;border-bottom:1px solid #4D819440;font-family:var(--font-base);}
+.jag-article .jag-decision-reset:hover{color:var(--color-navy);border-bottom-color:var(--color-navy);}
+.jag-article .jag-diag-checklist{background:var(--color-cream);border:var(--border);border-radius:var(--border-radius-sm);padding:var(--space-m) var(--space-l);margin:var(--space-m) 0;}
+.jag-article .jag-diag-checklist ul{list-style:none;padding-left:0;margin-bottom:0;}
+.jag-article .jag-diag-checklist li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;font-size:var(--font-size-base);}
+.jag-article .jag-diag-checklist li:last-child{margin-bottom:0;}
+.jag-article .jag-diag-checklist li::before{content:"";position:absolute;left:0;top:.2rem;width:1.05rem;height:1.05rem;border-radius:4px;border:1.5px solid var(--color-teal);background:var(--color-white);}
+.jag-article .jag-diag-checklist li::after{content:"✓";position:absolute;left:.22rem;top:-.05rem;color:var(--color-teal);font-size:0.8125rem;font-weight:700;}
+.jag-article .jag-cta{display:flex;align-items:center;justify-content:space-between;gap:var(--space-l);border:1.5px solid var(--color-red);border-radius:14px;background:var(--color-white);padding:var(--space-m) var(--space-l);margin:var(--space-l) 0;transition:box-shadow .2s;flex-wrap:wrap;}
+.jag-article .jag-cta:hover{box-shadow:0 6px 20px rgba(210,36,40,.1);}
+.jag-article .jag-cta-body{flex:1;min-width:0;}
+.jag-article .jag-cta-head{font-size:var(--font-size-base);font-weight:700;color:var(--color-ink);margin:0 0 .3rem;line-height:1.4;}
+.jag-article .jag-cta-desc{font-size:var(--font-size-base);color:var(--color-ink-3);margin:0;line-height:1.55;}
+.jag-article .jag-cta-btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-base);font-size:var(--font-size-base);font-weight:700;color:#fff;background:var(--color-red);padding:.65rem 1.4rem;text-decoration:none;border:none;white-space:nowrap;text-align:center;line-height:1.4;flex-shrink:0;border-radius:8px;transition:background .2s;}
+.jag-article .jag-cta-btn:hover{background:var(--color-grey);color:#fff;border-bottom:none;}
+@media(max-width:580px){.jag-article .jag-cta{flex-direction:column;align-items:flex-start;}
+.jag-article .jag-cta-btn{align-self:stretch;text-align:center;}
+}
+.jag-article .jag-faq-item{border:var(--border);border-radius:var(--border-radius-sm);margin-bottom:3px;overflow:hidden;}
+.jag-article .jag-faq-item summary{display:flex;justify-content:space-between;align-items:center;padding:var(--space-s) var(--space-m);font-weight:600;color:var(--color-ink);cursor:pointer;font-size:var(--font-size-base);list-style:none;gap:var(--space-m);background:var(--color-white);transition:background .15s;}
+.jag-article .jag-faq-item summary:hover{background:var(--color-cream);}
+.jag-article .jag-faq-item summary::-webkit-details-marker{display:none;}
+.jag-article .jag-faq-icon{font-size:1.1rem;color:var(--color-teal);flex-shrink:0;line-height:1;}
+.jag-article .jag-faq-body{padding:var(--space-s) var(--space-m) var(--space-m);font-size:var(--font-size-base);color:var(--color-ink-2);line-height:1.65;border-top:var(--border);background:var(--color-white);}
+@media(max-width:1060px){.jag-article .jag-toc-sidebar{display:none;}
+.jag-article .jag-page-wrapper{padding:0;max-width:100%;}
+.jag-article article{max-width:760px;margin:0 auto;padding:var(--space-xl) var(--space-l) var(--space-2xl);}
+}
+@media(max-width:768px){.jag-article .jag-article-header{padding:var(--space-l) var(--space-l) 0;}
+.jag-article .jag-article-header h1{font-size:clamp(1.75rem,5vw,2.4rem);}
+.jag-article article{padding:var(--space-l) var(--space-m) var(--space-2xl);}
+}
+@media(prefers-reduced-motion:reduce){.jag-article, .jag-article *, .jag-article *::before, .jag-article *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}
+}
+.jag-article .jag-lede{font-size:1.0625rem;color:var(--color-ink);}
+.jag-article .jag-section-eyebrow{display:block;font-family:var(--font-display);font-size:0.8125rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--color-teal);margin:var(--space-l) 0 calc(-1 * var(--space-s));}
+.jag-article .jag-cta-label{display:inline-block;font-size:0.8125rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--color-red);padding:.15rem .7rem;border-radius:9999px;white-space:nowrap;margin-bottom:.35rem;}
+.jag-article .jag-cta-sub{font-size:var(--font-size-base);color:var(--color-ink-3);margin:0;line-height:1.55;}
+.jag-article .jag-criteria-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:var(--space-m) 0 var(--space-l);}
+.jag-article .jag-criteria-card{display:flex;flex-direction:column;border:1px solid var(--purple-soft);border-radius:var(--border-radius-sm);padding:.9rem 1rem;background:linear-gradient(180deg,var(--purple-tint-3),var(--color-white) 55%);}
+.jag-article .jag-criteria-head{display:flex;align-items:center;gap:.55rem;margin-bottom:.5rem;}
+.jag-article .jag-criteria-badge{width:1.85rem;height:1.85rem;border-radius:50%;background:var(--jai-gradient);color:#fff;font-weight:800;font-size:.82rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.jag-article .jag-criteria-title{font-family:var(--font-display);font-size:.82rem;font-weight:700;color:var(--color-ink);text-transform:uppercase;letter-spacing:.02em;margin:0;}
+.jag-article .jag-criteria-desc{font-size:.95rem;color:var(--color-ink-2);line-height:1.55;margin:0 0 .5rem;}
+.jag-article .jag-criteria-test{font-size:.95rem;color:var(--color-ink-2);line-height:1.55;margin:auto 0 0;padding-top:.5rem;border-top:1px dashed var(--purple-soft);}
+.jag-article .jag-criteria-test span{font-weight:700;color:var(--jai-a);}
+@media(max-width:620px){.jag-article .jag-criteria-grid{grid-template-columns:1fr;}
+}
+.jag-article .jag-callout-note{background:var(--color-light-blue);border-left:3px solid var(--color-teal);border-radius:var(--border-radius-sm);padding:.8rem 1rem;margin:var(--space-m) 0;}
+.jag-article .jag-callout-note-label{display:block;font-size:0.8125rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--color-navy);margin-bottom:var(--space-2xs);}
+.jag-article .jag-callout-note p{margin:0;}
+.jag-article .jag-hook-stat{display:flex;align-items:center;gap:var(--space-m);background:var(--purple-tint);border:1px solid var(--purple-soft);border-left:3px solid var(--jai-a);}
+.jag-article .jag-hook-stat-num{font-family:var(--font-display);font-size:clamp(1.6rem,2.4vw,2rem);font-weight:800;color:var(--jai-a);line-height:1;flex-shrink:0;}
+.jag-article .jag-hook-stat-lead{font-weight:600;color:var(--color-ink);margin:0 0 .25rem;}
+.jag-article .jag-hook-stat-sub{font-size:0.8125rem;color:var(--color-ink-3);margin:0;}
+@media(max-width:580px){.jag-article .jag-hook-stat{flex-direction:column;align-items:flex-start;}
+}
+.jag-article .jag-risk-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:var(--space-m) 0 var(--space-l);}
+.jag-article .jag-risk-item{display:flex;flex-direction:column;border:1px solid var(--purple-soft);border-top:3px solid #B7791F;border-radius:var(--border-radius-sm);padding:.8rem .9rem;background:var(--color-white);}
+.jag-article .jag-risk-head{display:flex;align-items:center;gap:.55rem;margin-bottom:.45rem;}
+.jag-article .jag-risk-icon{width:1.9rem;height:1.9rem;border-radius:50%;background:#FBF0DD;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.jag-article .jag-risk-icon svg{width:15px;height:15px;stroke:#B7791F;}
+.jag-article .jag-risk-title{font-family:var(--font-display);font-size:0.8125rem;font-weight:700;color:var(--color-ink);text-transform:uppercase;letter-spacing:.02em;margin:0;}
+.jag-article .jag-risk-desc{font-size:.95rem;color:var(--color-ink-2);line-height:1.55;margin:0;}
+@media(max-width:820px){.jag-article .jag-risk-cards{grid-template-columns:1fr;}
+}
+.jag-article .jag-stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin:var(--space-m) 0 .4rem;border:1px solid var(--purple-soft);border-radius:var(--border-radius-sm);overflow:hidden;background:var(--purple-soft);}
+.jag-article .jag-stat-cell{background:var(--purple-tint-3);padding:.85rem .9rem;}
+.jag-article .jag-stat-big{display:block;font-family:var(--font-display);font-size:1.5rem;font-weight:800;color:var(--color-ink);line-height:1.1;}
+.jag-article .jag-stat-cap{display:block;font-size:.85rem;color:var(--color-ink-2);line-height:1.4;margin-top:.2rem;}
+.jag-article .jag-stat-row-source{font-size:0.8125rem;color:var(--color-ink-3);margin-bottom:var(--space-m);}
+@media(max-width:700px){.jag-article .jag-stat-row{grid-template-columns:repeat(2,1fr);}
+}
+.jag-article .jag-scorecard{border:1.5px solid var(--color-teal);border-radius:var(--border-radius);padding:var(--space-m);margin:var(--space-l) 0;background:var(--color-white);}
+.jag-article .jag-scorecard-head{font-family:var(--font-display);font-size:1.05rem;font-weight:700;color:var(--color-ink);margin:0 0 .2rem;}
+.jag-article .jag-scorecard-sub{font-size:.9rem;color:var(--color-ink-3);margin:0 0 var(--space-s);}
+.jag-article .jag-scorecard-wrap{margin:0 0 var(--space-s);}
+.jag-article .jag-scorecard-table td{vertical-align:middle;}
+.jag-article .jag-scorecard-table input{width:4.2rem;padding:.3rem .4rem;font:inherit;font-size:.95rem;border:1px solid var(--border-color);border-radius:6px;text-align:center;color:var(--color-ink);background:var(--color-white);}
+.jag-article .jag-scorecard-table input:focus{outline:2px solid var(--jai-a);outline-offset:1px;}
+.jag-article .jag-scorecard-table tfoot td{font-weight:700;color:var(--color-ink);background:var(--purple-tint);border-top:1px solid var(--purple-soft);}
+.jag-article .jag-scorecard-table td.jag-sc-best{color:var(--jai-a);}
+.jag-article .jag-scorecard-note{font-size:.85rem;color:var(--color-ink-3);margin:0;}
+.jag-article .jag-scorecard-note.jag-warn{color:var(--color-red);font-weight:600;}
+.jag-article .jag-next-grid{display:flex;flex-direction:column;gap:3px;margin:var(--space-m) 0;}
+.jag-article .jag-next-card{display:flex;align-items:center;justify-content:space-between;gap:var(--space-m);border:var(--border);border-radius:var(--border-radius-sm);padding:var(--space-s) var(--space-m);background:var(--color-white);flex-wrap:wrap;transition:border-color .2s,box-shadow .2s;}
+.jag-article .jag-next-card:hover{border-color:var(--jai-a);box-shadow:0 4px 16px rgba(83,0,206,.08);}
+.jag-article .jag-next-card-title{font-weight:700;color:var(--color-ink);margin:0 0 .2rem;}
+.jag-article .jag-next-card-desc{font-size:.95rem;color:var(--color-ink-2);margin:0;}
+.jag-article .jag-next-card-link{flex-shrink:0;font-size:.88rem;font-weight:600;color:var(--jai-a);border-bottom:1px solid #5300ce40;white-space:nowrap;}
+.jag-article .jag-decision-option{align-items:center;}
+.jag-article .jag-stat-row{grid-template-columns:repeat(3,1fr);}
+.jag-article .jag-callout-note ul{margin:0;padding-left:1.25rem;}
+.jag-article .jag-callout-note ul li:last-child{margin-bottom:0;}
+.jag-article .jag-article-list{margin:var(--space-m) 0 var(--space-l);}
+.jag-article .jag-article-list li{margin-bottom:.6rem;}
+.jag-article .jag-article-image{margin:var(--space-m) 0 var(--space-l);}
+.jag-article .jag-article-image img{display:block;max-width:100%;height:auto;border:var(--border);border-radius:var(--border-radius-sm);}
+.jag-article .jag-article-header h1 strong{color:inherit;font-weight:inherit;}
+.jag-article .jag-lede strong{color:var(--color-ink);}
+@media(max-width:580px){.jag-article .jag-cta-btn{white-space:normal;}
+}
+.jag-article .jag-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.jag-article .jag-data-table caption{caption-side:top;text-align:left;font-weight:700;color:var(--color-ink);padding:var(--space-s) var(--space-m);}
+.jag-article .jag-summary-box p{margin:0;color:var(--color-ink);font-size:1.0625rem;line-height:1.6;}
+.jag-article .jag-faq-item{border:1px solid var(--color-border);border-radius:.5rem;padding:1rem 1.25rem;margin:0 0 .75rem;background:#fff;}
+.jag-article .jag-faq-q{font-size:1.0625rem;margin:0 0 .5rem;font-weight:600;}
+.jag-article .jag-faq-item p{margin:0;}
+.jag-article .jag-cat-list li{margin-bottom:.5rem;}
+.jag-article .jag-vs-img{margin:var(--space-l) 0;}
+.jag-article .jag-vs-img img{display:block;width:100%;height:auto;border-radius:1rem;}
+.jag-article .jag-fig-cap{font-size:.8125rem;color:#3a3f4a;margin-top:.5rem;text-align:center;}
+@media (max-width:640px){.jag-article .jag-vs-img{overflow-x:auto;-webkit-overflow-scrolling:touch;}.jag-article .jag-vs-img img{width:760px;max-width:none;}}
+</style>
+<div class="jag-article">
+<div class="jag-page-wrapper">
+
+  <aside class="jag-toc-sidebar" aria-label="Table of Contents">
+    <div class="jag-toc-head"><span class="jag-toc-head-lbl">Contents</span></div>
+    <nav class="jag-toc-nav" aria-label="Article sections">
+      <a class="jag-toc-link" href="#jag-s1">What Is Direct Spend?</a>
+      <a class="jag-toc-link" href="#jag-s2">Direct Spend Categories</a>
+      <a class="jag-toc-link" href="#jag-s3">Direct vs Indirect Spend</a>
+      <a class="jag-toc-link" href="#jag-s4">How to Manage Direct Spend</a>
+      <a class="jag-toc-link" href="#jag-s5">Where Software Fits</a>
+      <a class="jag-toc-link" href="#jag-s6">Next Steps</a>
+      <a class="jag-toc-link" href="#jag-s7">People Also Ask</a>
+    </nav>
+  </aside>
+
+  <article>
+
+    <header class="jag-article-header">
+      <div class="jag-article-header-inner">
+        <div class="jag-article-tags">
+          <span class="jag-tag-pill">Direct Spend</span>
+          <span class="jag-tag-pill">Direct Materials</span>
+          <span class="jag-tag-pill">Procurement Strategy</span>
+        </div>
+        <h1>Direct Spend: What It Is, Categories and How to Manage It</h1>
+        <div class="jag-article-meta">
+          <span class="jag-meta-item"> 10 min read</span>
+          <span class="jag-meta-sep" aria-hidden="true">|</span>
+          <span class="jag-meta-item"> By Prashanth Siripuram</span>
+          <span class="jag-meta-sep" aria-hidden="true">|</span>
+          <span class="jag-meta-item">Published: <time datetime="2026-12">December 2026</time></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="jag-callout-note jag-summary-box">
+      <span class="jag-callout-note-label">Summary</span>
+      <p>Direct spend is what a company pays for the raw materials, components, subassemblies, contract manufacturing, packaging and inbound freight that go into its products. It has 6 categories, feeds cost of goods sold and is managed against the bill of materials with 5 practices and 6 KPIs.</p>
+    </div>
+    <p>A car maker can go months without new office chairs, but not a day without steel or tires. Direct spend drives cost of goods sold, and it is the spend that can stop a factory. When a single part runs short, the line stops, however good its price was.</p>
+    <p>A typical spend report groups these purchases by GL account and purchase order. That view shows what you paid. It hides which part has a sole supplier, which supplier is slipping on delivery and which price increase is about to hit a high-volume product.</p>
+    <p>Direct spend management closes that gap by tying every purchase to a part, a supplier and the bill of materials (BOM). That is the daily job of <a href="https://www.jaggaer.com/need/direct-procurement" target="_blank" rel="noopener">direct procurement</a>: the right parts, at the right cost, before the line needs them.</p>
+    <div class="jag-callout-note">
+      <span class="jag-callout-note-label">In This Guide</span>
+      <ul>
+        <li>What direct spend is, and why inbound freight counts</li>
+        <li>The 6 categories, with examples</li>
+        <li>How direct spend differs from indirect spend</li>
+        <li>The 5 practices and 6 KPIs used to manage it</li>
+        <li>Where software fits, plus answers to 5 common questions</li>
+      </ul>
+    </div>
+    <div class="jag-cta">
+      <div class="jag-cta-body">
+        <p class="jag-cta-head">See how Jaggaer was named a Leader in the IDC MarketScape for direct spend</p>
+        <p class="jag-cta-desc">Get the IDC MarketScape: Worldwide AI-Enabled Direct Spend 2026 Vendor Assessment. See how IDC assessed direct spend platforms and where Jaggaer stands.</p>
+      </div>
+      <a href="https://www.jaggaer.com/download/analyst-report/idc-marketscape-direct-spend-2026?utm_source=jaggaer-blog&amp;utm_medium=cta&amp;utm_campaign=direct-spend" class="jag-cta-btn" target="_blank" rel="noopener">Download the Report</a>
+    </div>
+
+    <h2 id="jag-s1">What Is Direct Spend?</h2>
+    <p>Direct spend covers every purchase that becomes part of a product or brings its inputs to the plant. That means raw materials, components, subassemblies, contract manufacturing, product packaging and inbound freight. It feeds cost of goods sold and moves with the production plan, not a budget cycle.</p>
+    <p>Across all US manufacturing, spending on materials, parts, resales, energy and contract work reached $3.81 trillion in 2024, about 55% of the $6.98 trillion shipped. That is according to the US Census Bureau <a href="https://data.census.gov/table/AIESBASIC2024.AIES31BASIC01?g=010XX00US&amp;codeset=naics~31-33" target="_blank" rel="noopener">Annual Integrated Economic Survey</a>, released September 2026. Census counts energy and resales here too, but at that ratio a 1% cut in materials cost still adds about 0.5% of revenue to margin.</p>
+    <p>Inbound freight counts because it is part of the landed cost of the material. <a href="https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias2.html" target="_blank" rel="noopener">IAS 2</a> (IFRS Foundation, 2026 edition) includes transport in the cost of inventory. US tax rules agree: <a href="https://www.ecfr.gov/current/title-26/section-1.263A-1" target="_blank" rel="noopener">26 CFR 1.263A-1</a> (eCFR, December 2026) counts transporting goods as inventory cost and leaves distribution out.</p>
+    <p>Direct spend has 2 traits that set it apart. Volume follows the BOM, so spend moves with the forecast. Suppliers can be few: some parts have only 1 or 2 qualified sources, since approval can take testing, a production part approval (PPAP) and months.</p>
+
+    <h2 id="jag-s2">Direct Spend Categories</h2>
+    <p>These purchases fall into 6 categories, each with its own cost driver. Knowing the driver tells you where to negotiate and where to hedge.</p>
+    <ul class="jag-article-list jag-cat-list">
+      <li><strong>Raw materials.</strong> Examples: steel coil, aluminum, resins, copper, specialty chemicals. Cost drivers: commodity indexes, energy prices, tariffs.</li>
+      <li><strong>Components and parts.</strong> Examples: fasteners, castings, PCBs, semiconductors, sensors (see <a href="https://www.jaggaer.com/vertical/tech-and-hardware" target="_blank" rel="noopener">tech and hardware procurement</a>). Cost drivers: specifications, supplier capacity, allocation in tight markets.</li>
+      <li><strong>Subassemblies and modules.</strong> Examples: wire harnesses, gearboxes, battery packs. Cost drivers: labor content, Tier 2 inputs, engineering changes.</li>
+      <li><strong>Contract manufacturing and outsourced processing.</strong> Examples: contract assembly, machining, heat treating, coating. Cost drivers: capacity, yield, conversion cost.</li>
+      <li><strong>Product packaging.</strong> Examples: retail boxes, inserts, labels, protective packaging that ships with the unit. Cost drivers: material cost, artwork changes, minimum order quantities.</li>
+      <li><strong>Inbound freight.</strong> Examples: carrier charges from supplier to plant, expedite fees. Cost drivers: lanes, fuel, mode, Incoterms.</li>
+    </ul>
+    <figure class="jag-vs-img">
+      <img src="images/direct-spend-categories.png" alt="Chart of the 6 direct spend categories with examples and cost drivers." width="888" height="612" loading="lazy">
+      <figcaption class="jag-fig-cap">The 6 direct spend categories at a glance.</figcaption>
+    </figure>
+    <p>The usual classification arguments are about tooling and MRO. Finance often books molds and dies as assets, so track tooling beside direct spend and source it with the parts it makes. MRO supplies keep the plant running but never become part of the product, so they are indirect.</p>
+    <p>The mix shifts by industry; see <a href="https://www.jaggaer.com/vertical/manufacturing" target="_blank" rel="noopener">manufacturing procurement</a> for how it plays out by sector.</p>
+
+    <h2 id="jag-s3">Direct vs Indirect Spend</h2>
+    <p>Direct spend changes what a unit costs to make; indirect spend changes what it costs to run the business. That line settles most direct spend vs indirect spend questions. The rest is about who manages each and what a miss costs.</p>
+    <div class="jag-table-wrap">
+      <table class="jag-data-table">
+        <caption>Indirect vs Direct Spend: How You Manage Each</caption>
+        <thead><tr><th></th><th>Direct spend</th><th>Indirect spend</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Where it lands</strong></td><td>Cost of goods sold</td><td>Operating expense</td></tr>
+          <tr><td><strong>Who owns it</strong></td><td>Direct procurement category managers, with engineering, planning and quality</td><td>Indirect procurement, with budget holders across functions</td></tr>
+          <tr><td><strong>Sourcing horizon</strong></td><td>Multi-year, tied to the product life cycle</td><td>Annual or per requirement</td></tr>
+          <tr><td><strong>What a supplier miss costs</strong></td><td>A stopped line and missed customer ship dates</td><td>A delayed service or project</td></tr>
+          <tr><td><strong>Freight</strong></td><td>Inbound freight to the plant</td><td>Outbound distribution and general logistics</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figure class="jag-vs-img">
+      <img src="images/direct-vs-indirect-spend.png" alt="Chart comparing how direct and indirect spend are managed." width="888" height="582" loading="lazy">
+      <figcaption class="jag-fig-cap">Direct versus indirect spend at a glance.</figcaption>
+    </figure>
+    <p>For indirect spend, see the Jaggaer guide to <a href="https://www.jaggaer.com/blog/tail-spend-management-direct-vs-indirect-spend" target="_blank" rel="noopener">tail spend and indirect spend</a>.</p>
+
+    <h2 id="jag-s4">How to Manage Direct Spend</h2>
+    <p>Direct spend management works at part and supplier level, tied to the BOM and the production plan, not at purchase-order level. It rests on 5 practices: analyze by part, source against the BOM, share forecasts, find sole-source risk early and track cost and continuity KPIs together.</p>
+    <h3 class="jag-sub-question">Analyze Spend by Part, Supplier and BOM</h3>
+    <p>Analyze direct spend by classifying every line to part number and supplier, then comparing price, volume and lead time against the BOM.</p>
+    <ul class="jag-article-list">
+      <li><strong>Classify to part number, not GL code.</strong> Clean supplier names and part masters first; every later step depends on them.</li>
+      <li><strong>Map parts to BOMs.</strong> You then see which finished products each price move hits, and by how much.</li>
+      <li><strong>Compare actual price to contract and to should-cost.</strong> The gap is your purchase price variance, now with a cause attached.</li>
+      <li><strong>Read lead time beside price.</strong> A cheaper supplier with a longer lead time moves cost into inventory and expediting.</li>
+    </ul>
+    <p>Here is how that plays out, with illustrative numbers. A connector supplier raises its price from $1.20 to $1.32. In a GL report, that is a small rise in “electrical components.”</p>
+    <p>The BOM view shows the connector in 4 finished products. The top seller ships 200,000 units a year with 1 connector each, so it now costs $24,000 more to build. You know which negotiation to open first, and what it is worth.</p>
+    <p>As of December 2026, the Jaggaer <a href="https://www.jaggaer.com/solutions/spend-analytics" target="_blank" rel="noopener">spend analytics</a> page lists “BOM-level direct material spend rollups” and transactions “auto-classified to your taxonomy at 95%+ accuracy.”</p>
+    <p>Then check spend under management. When it is low, look at expedites and engineering-led purchases first, because both can bypass the contract. <a href="https://www.jaggaer.com/need/spend-visibility" target="_blank" rel="noopener">Spend visibility</a> across plants shows where they cluster.</p>
+    <h3 class="jag-sub-question">Direct Spend Procurement: Source Against the BOM</h3>
+    <p>Direct spend procurement starts from the BOM and forecast volumes, not from a requisition. You source parts before production needs them, at volumes the plan already predicts.</p>
+    <ul class="jag-article-list">
+      <li><strong>Build a should-cost model</strong> for high-value parts: material, labor, overhead and margin. It turns a price negotiation into a cost negotiation.</li>
+      <li><strong>Bundle parts by commodity or process</strong> so suppliers bid on volume worth their time.</li>
+      <li><strong>Run several negotiation rounds</strong> in a single event rather than restarting the event each time.</li>
+      <li><strong>Dual-source critical parts</strong> and qualify the second source before you need it.</li>
+    </ul>
+    <p>Bundling pays off most across sites. Jonathan Turoff, Strategic Sourcing Manager at Illinois Tool Works, explains why in a Jaggaer <a href="https://www.jaggaer.com/success-stories/manufacturer-itw-optimize-sourcing-savings" target="_blank" rel="noopener">success story</a>. “With this sourcing tool, we can identify when two or more entities have similar category spends and required materials, and consolidate buying power between them.”</p>
+    <p>Cycle time is where these practices show first. Each restarted event pushes back the date a part goes under contract, and production does not wait. As of December 2026, Jaggaer’s strategic sourcing page cites <strong>“58% faster sourcing cycle times”</strong> (<a href="https://www.jaggaer.com/lp/strategic_sourcing" target="_blank" rel="noopener">Jaggaer</a>).</p>
+    <p>For the wider process, read the Jaggaer pages on <a href="https://www.jaggaer.com/need/direct-procurement" target="_blank" rel="noopener">direct procurement</a>, <a href="https://www.jaggaer.com/solutions/sourcing" target="_blank" rel="noopener">direct material and BOM sourcing</a> and <a href="https://www.jaggaer.com/vertical/manufacturing" target="_blank" rel="noopener">manufacturing procurement</a>.</p>
+    <div class="jag-cta">
+      <div class="jag-cta-body">
+        <p class="jag-cta-head">See how Jaggaer sources direct materials</p>
+        <p class="jag-cta-desc">Download the Jaggaer One Sourcing for Direct Materials brochure. Its promise, in Jaggaer’s words: “Streamline and automate complex direct material sourcing processes.”</p>
+      </div>
+      <a href="https://www.jaggaer.com/download/brochure/direct-sourcing?utm_source=jaggaer-blog&amp;utm_medium=cta&amp;utm_campaign=direct-spend" class="jag-cta-btn" target="_blank" rel="noopener">Download the Brochure</a>
+    </div>
+    <h3 class="jag-sub-question">Share Forecasts and Changes With Suppliers</h3>
+    <p>Suppliers can only meet lead times for demand they can see coming, so share forecasts, engineering changes and scorecards in a single place. When forecasts travel by email and spreadsheet, a supplier learns about a volume jump after the order lands. An engineering change reaches them after the old revision has shipped.</p>
+    <p>Fix it with a shared record. Publish rolling forecasts and get supplier commitments against them. Send engineering changes with the revision and effective date attached.</p>
+    <p>Share scorecards on delivery and quality every month, so a slipping supplier hears it from you first. Jaggaer’s <a href="https://www.jaggaer.com/solutions/supply-chain-collaboration" target="_blank" rel="noopener">supplier collaboration</a> page covers this step. In Jaggaer’s words, it lets you “Share forecast information with suppliers and receive feedback on demand changes”.</p>
+    <h3 class="jag-sub-question">Find Sole-Source Risk Before It Stops the Line</h3>
+    <p>Map single-source parts and their Tier 2 dependencies before a supplier fails, not after. A part with a single qualified supplier looks fine on a spend report until that supplier misses a ship date. Then the line stops while purchase price variance is still green.</p>
+    <ol class="jag-article-list">
+      <li>Flag every part with a single qualified source, and separate single-source choices (others could supply it) from sole-source parts (no one else can make it).</li>
+      <li>Rank them by revenue at risk: the finished products each part feeds and what those products earn.</li>
+      <li>Ask your Tier 1 suppliers for their critical Tier 2 sources on your top-ranked parts.</li>
+      <li>For the highest risks, qualify a second source, hold buffer stock or sign a capacity agreement.</li>
+    </ol>
+    <h3 class="jag-sub-question">Track the KPIs That Tie Cost to Continuity</h3>
+    <p>Track these 6 KPIs together, because a cost metric alone hides continuity risk and a delivery metric alone hides cost creep.</p>
+    <ul class="jag-article-list">
+      <li><strong>Purchase price variance:</strong> actual price against standard cost. It shows price movement by part and supplier.</li>
+      <li><strong>Spend under management:</strong> the share of spend on contract or sourced by procurement. It shows how much of the BOM is under procurement control.</li>
+      <li><strong>Savings against should-cost:</strong> negotiated price against modeled cost. It separates real savings from list-price discounts.</li>
+      <li><strong>Supplier on-time in-full (OTIF):</strong> orders delivered complete and on the promised date. It is your early warning of a line stoppage.</li>
+      <li><strong>Defect rate in PPM:</strong> defective parts per million received. It feeds <a href="https://www.jaggaer.com/solutions/quality-management" target="_blank" rel="noopener">supplier quality management</a> and corrective action.</li>
+      <li><strong>Single-source exposure:</strong> the share of BOM spend on parts with a single qualified source. It sizes the risk that cost metrics miss.</li>
+    </ul>
+    <p>Review them by category every month. Falling purchase price variance looks like a win. But if the same supplier’s PPM is rising, you are buying cheaper parts that cost more on the line.</p>
+
+    <h2 id="jag-s5">Where Software Fits</h2>
+    <p>Direct spend management software earns its place when sourcing, supplier collaboration, quality and analytics share a single record of parts and suppliers. Price variance, late deliveries and audit findings then show up side by side, not in 3 systems. If a price increase lands and you cannot see which finished products it hits, spreadsheets are no longer enough.</p>
+    <p>The same success story (updated June 1, 2026) lists one result under Bottom Line Results. “Savings averaging nearly 5% for high-quantity direct material sourcing.”</p>
+    <p>The story also notes that “Savings on sourcing events depend on the type of materials” and on “other factors like industry, time of year, etc.” As an illustration only, 5% of a $100 million direct spend base would be about $5 million a year.</p>
+    <p>The <a href="https://www.jaggaer.com/releases/26-3-release-highlights" target="_blank" rel="noopener">26.3 release</a> page describes JAI S2P Analyst, a Jaggaer AI Worker, in one line. “Ask questions on live spend, contract, sourcing and supplier data and get root causes with ranked next steps.” A separate Guardrails feature on the same page promises “Controls, approvals and audit trails on every AI action.”</p>
+    <p>See Jaggaer’s <a href="#">direct spend management software</a> page.</p>
+
+    <h2 id="jag-s6">Next Steps</h2>
+    <p>Direct spend decides whether your products ship on time and at the cost you planned. Start where the risk is highest.</p>
+    <p>Classify spend to part number, map single-source parts on your top-revenue products, then move those parts into multi-round sourcing. Track the 6 KPIs monthly from day 1.</p>
+    <p>For the product side, see the Jaggaer <a href="#">direct spend management software</a> page.</p>
+    <div class="jag-cta jag-cta--red">
+      <div class="jag-cta-body">
+        <p class="jag-cta-head">See how Jaggaer handles your hardest direct spend scenario</p>
+        <p class="jag-cta-desc">Book a demo and bring a real case, such as a sole-source part or a price increase on a high-volume product.</p>
+      </div>
+      <a href="https://www.jaggaer.com/book-a-demo?utm_source=jaggaer-blog&amp;utm_medium=cta&amp;utm_campaign=direct-spend" class="jag-cta-btn" target="_blank" rel="noopener">Book a Demo</a>
+    </div>
+
+    <h2 id="jag-s7">People Also Ask</h2>
+    <div class="jag-faq-item">
+        <h3 class="jag-faq-q">What is direct spend?</h3>
+        <p>Direct spend is any purchase that ends up inside a finished product or gets its inputs to the plant. Think steel coil for a chassis, a sensor for a control board or the truck that brings both in.</p>
+      </div>
+    <div class="jag-faq-item">
+        <h3 class="jag-faq-q">What counts as direct spend?</h3>
+        <p>Anything bought to make the product, or to bring its inputs to the plant, qualifies. That covers raw materials, components, subassemblies, contract manufacturing, product packaging that ships with the unit and inbound freight. MRO supplies, office goods, IT and outbound logistics are indirect.</p>
+      </div>
+    <div class="jag-faq-item">
+        <h3 class="jag-faq-q">How do you analyze direct spend?</h3>
+        <p>Start with clean data: every purchase tagged to a part number and a supplier. Then link parts to the finished products they feed, compare what you paid with contract and should-cost prices and check lead times next to prices. Spend under management then shows how much is bought on and off contract.</p>
+      </div>
+    <div class="jag-faq-item">
+        <h3 class="jag-faq-q">What is the difference between direct and indirect spend?</h3>
+        <p>Direct spend buys what goes into the product and the inbound freight that delivers it, so it lands in cost of goods sold. Indirect spend keeps the business running, through services, IT and MRO, so it lands in operating expense. A late direct delivery can stop production; a late indirect one rarely does.</p>
+      </div>
+    <div class="jag-faq-item">
+        <h3 class="jag-faq-q">Is logistics direct or indirect spend?</h3>
+        <p>It depends on direction. Inbound freight that brings production materials to your plant is direct spend, because it is part of their landed cost. Outbound distribution, finished-goods warehousing and fleet costs are usually managed as indirect, although some companies report them in cost of sales.</p>
+      </div>
+
+  </article>
+
+</div>
+</div>
