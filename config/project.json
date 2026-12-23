@@ -5193,11 +5193,11 @@
               "title": "Contract Management KPIs: 10 Metrics to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "contract management tools",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -5206,10 +5206,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-17T12:05:12.074Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-23T12:10:52.503Z",
+                  "by": "m-e10nz"
                 }
               ],
-              "last_updated": "2026-12-17T12:05:15.784Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-23T12:10:52.503Z",
+              "last_updated_by": "m-e10nz",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Contract_Management_KPIs_2027_New_Blog.pdf",
@@ -5218,7 +5223,12 @@
                   "uploaded_at": "2026-12-17T12:05:15.784Z"
                 }
               ],
-              "brief_last_updated": "2026-12-17T12:05:15.784Z"
+              "brief_last_updated": "2026-12-17T12:05:15.784Z",
+              "deliverable_ext": "htm",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-23T12:10:52.503Z",
+              "last_upload_by": "m-e10nz"
             },
             {
               "id": "piece-szdsrd",
