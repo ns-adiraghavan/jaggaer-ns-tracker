@@ -5000,7 +5000,7 @@
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 1,
+              "revision_count": 2,
               "primary_keyword": "ai in procurement",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -5014,9 +5014,14 @@
                   "stage": "ed-review",
                   "ts": "2026-12-23T12:01:13.710Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-23T12:05:07.428Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-23T12:01:13.710Z",
+              "last_updated": "2026-12-23T12:05:07.428Z",
               "last_updated_by": "orlagh",
               "brief_files": [
                 {
@@ -5031,7 +5036,7 @@
               "deliverable_ext": "html",
               "return_to_stage": null,
               "revisions_from": null,
-              "last_upload": "2026-12-23T12:01:13.710Z",
+              "last_upload": "2026-12-23T12:05:07.428Z",
               "last_upload_by": "orlagh",
               "seo": {
                 "meta_title": "AI in Procurement for 2027: Use Cases, Value and Readiness",
