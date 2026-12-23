@@ -1,0 +1,350 @@
+<!-- uploaded by orlagh at 2026-12-23T12:01:11.895Z -->
+<!-- piece: AI in Procurement for 2027: Use Cases, Value and Readiness -->
+<title>AI in Procurement for 2027: Use Cases, Value and Readiness</title>
+<meta name="description" content="AI in procurement automates and improves source to pay. See use cases and what Gartner&#8217;s 2026 survey says about value and readiness.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Plus+Jakarta+Sans:wght@500..800&display=swap');
+.jag-article{--color-ink:         #0B0D12;
+  --color-ink-2:       #3a3f4a;
+  --color-ink-3:       #6a7180;
+  --color-red:         #D22428;
+  --color-grey:        #3F434F;
+  --color-border:      #dce0e8;
+  --color-cream:       #eef0f3;
+  --color-light-grey:  #dce0e8;
+  --color-light-blue:  #E9EFF4;
+  --color-white:       #ffffff;
+  --color-teal:        #4D8194;
+  --color-navy:        #1B3A5C;
+  --jai-a:             #5300CE;
+  --purple-tint:       #EAE2F8;
+  --purple-tint-2:     #E0D4F4;
+  --purple-soft:       #D4C4F0;
+  --purple-tint-3:     #F6F2FC;
+  --jai-b:             #E22B83;
+  --jai-gradient:      linear-gradient(90deg, #5300CE 0%, #E22B83 100%);
+  --font-base:         Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display:      'Plus Jakarta Sans', var(--font-base);
+  --font-size-xs:      0.8125rem;
+  --font-size-sm:      0.8125rem;
+  --font-size-base:    1rem;
+  --font-size-lg:      1rem;
+  --font-size-h5:      clamp(1rem, 0.95rem + 0.23vw, 1.13rem);
+  --font-size-h4:      clamp(1.2rem, 1.13rem + 0.38vw, 1.41rem);
+  --font-size-h3:      clamp(1.44rem, 1.32rem + 0.58vw, 1.76rem);
+  --font-size-h2:      clamp(1.73rem, 1.56rem + 0.85vw, 2.2rem);
+  --font-size-h1:      clamp(2rem, calc(1.72rem + 1.05vw), 2.25rem);
+  --font-weight-heading: 600;
+  --line-height-base:  1.7;
+  --line-height-heading: 1.15;
+  --space-2xs: 0.44rem;
+  --space-xs:  0.67rem;
+  --space-s:   clamp(0.75rem, 0.68rem + 0.37vw, 1rem);
+  --space-m:   clamp(1rem, 0.85rem + 0.74vw, 1.5rem);
+  --space-l:   clamp(1.5rem, 1.28rem + 1.11vw, 2.25rem);
+  --space-xl:  clamp(2rem, 1.59rem + 2.04vw, 3.38rem);
+  --space-2xl: clamp(3rem, 2.39rem + 3.05vw, 5.06rem);
+  --border-radius: 1rem;
+  --border-radius-sm: 0.5rem;
+  --border-color: #dce0e8;
+  --border: 1px solid var(--border-color);
+  interpolate-size: allow-keywords;}
+.jag-article, .jag-article *, .jag-article *::before, .jag-article *::after{box-sizing:border-box;margin:0;padding:0;}
+.jag-article{scroll-behavior:smooth;}
+.jag-article{font-family:var(--font-base);font-size:var(--font-size-base);line-height:var(--line-height-base);color:var(--color-ink-2);background:var(--color-white);-webkit-font-smoothing:antialiased;}
+.jag-article h1, .jag-article h2, .jag-article h3, .jag-article h4, .jag-article h5, .jag-article h6{font-family:var(--font-display);font-weight:var(--font-weight-heading);line-height:var(--line-height-heading);color:var(--color-ink);letter-spacing:-0.01em;}
+.jag-article h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;}
+.jag-article h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;}
+.jag-article p{color:var(--color-ink-2);line-height:var(--line-height-base);margin-bottom:var(--space-m);font-size:var(--font-size-base);}
+.jag-article p:last-child{margin-bottom:0;}
+.jag-article a{color:var(--color-teal);text-decoration:none;border-bottom:1px solid #4D819440;transition:color .2s,border-color .2s;font-weight:400;}
+.jag-article a:hover{color:var(--color-navy);border-bottom-color:var(--color-navy);}
+.jag-article ul, .jag-article ol{padding-left:1.25rem;margin-bottom:var(--space-m);}
+.jag-article ul li, .jag-article ol li{color:var(--color-ink-2);font-size:var(--font-size-base);line-height:1.65;margin-bottom:.3rem;}
+.jag-article strong{color:var(--color-ink);font-weight:700;}
+.jag-article .jag-article-header{padding-top:var(--space-l);margin-bottom:var(--space-m);}
+.jag-article .jag-article-header-inner{max-width:980px;}
+.jag-article .jag-article-tags{display:flex;gap:.5rem;margin-bottom:var(--space-m);flex-wrap:wrap;}
+.jag-article .jag-tag-pill{display:inline-flex;align-items:center;font-family:var(--font-display);font-size:0.8125rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--color-navy);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:999px;padding:.4rem .9rem;}
+.jag-article .jag-article-header h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;line-height:var(--line-height-heading);color:var(--color-ink);max-width:980px;}
+.jag-article .jag-article-meta{display:flex;align-items:center;gap:var(--space-m);margin-top:var(--space-s);padding:.3rem var(--space-m);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:var(--border-radius-sm);flex-wrap:wrap;}
+.jag-article .jag-meta-item{display:flex;align-items:center;gap:var(--space-2xs);font-size:0.8125rem;color:var(--color-ink-2);font-weight:400;}
+.jag-article .jag-meta-sep{color:var(--color-light-grey);font-size:1rem;line-height:1;}
+.jag-article .jag-page-wrapper{display:flex;align-items:flex-start;max-width:1480px;margin:0 auto;padding:0 var(--space-m) 0 0;gap:0;}
+.jag-article .jag-toc-sidebar{width:230px;flex-shrink:0;position:sticky;top:30px;max-height:calc(100vh - 60px);overflow-y:auto;padding:0 var(--space-s) var(--space-l) var(--space-m);scrollbar-width:thin;}
+.jag-article .jag-toc-sidebar::-webkit-scrollbar{width:3px;}
+.jag-article .jag-toc-sidebar::-webkit-scrollbar-thumb{background:var(--border-color);}
+.jag-article .jag-toc-head{background:var(--purple-tint-2);padding:var(--space-xs) var(--space-m);margin-bottom:4px;border-radius:var(--border-radius-sm) var(--border-radius-sm) 0 0;}
+.jag-article .jag-toc-head-lbl{font-family:var(--font-display);font-size:0.8125rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--jai-a);display:block;}
+.jag-article .jag-toc-nav{display:flex;flex-direction:column;background:var(--purple-tint-3);border:1px solid var(--purple-soft);border-top:none;border-radius:0 0 var(--border-radius-sm) var(--border-radius-sm);}
+.jag-article .jag-toc-link{display:block;padding:var(--space-xs) var(--space-m);font-size:0.8125rem;font-weight:400;color:var(--color-ink-3);text-decoration:none;line-height:1.4;border:none;border-bottom:1px solid var(--purple-soft);transition:color .2s,background .2s;}
+.jag-article .jag-toc-link:last-child{border-bottom:none;}
+.jag-article .jag-toc-link:hover{color:var(--jai-a);background:var(--purple-tint);}
+.jag-article article{flex:1;min-width:0;max-width:980px;padding:0 0 var(--space-2xl) var(--space-l);}
+.jag-article article h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;color:var(--color-ink);margin:var(--space-l) 0 var(--space-m);line-height:var(--line-height-heading);padding-bottom:var(--space-s);border-bottom:var(--border);}
+.jag-article article h3{font-family:var(--font-display);font-size:var(--font-size-sm);font-weight:600;color:var(--color-ink);margin:var(--space-l) 0 var(--space-s);line-height:var(--line-height-heading);text-transform:uppercase;letter-spacing:.08em;}
+.jag-article article h3.jag-sub-question{font-size:var(--font-size-h4);text-transform:none;letter-spacing:-0.01em;font-weight:700;border-bottom:none;padding-bottom:0;}
+.jag-article .jag-table-wrap{overflow-x:auto;margin:var(--space-m) 0 var(--space-l);border:var(--border);border-radius:var(--border-radius-sm);}
+.jag-article .jag-data-table{width:100%;border-collapse:collapse;font-size:var(--font-size-base);min-width:520px;}
+.jag-article .jag-data-table th{background:var(--purple-tint-2);color:var(--color-navy);font-family:var(--font-display);font-weight:700;font-size:0.8125rem;text-transform:uppercase;letter-spacing:.04em;text-align:left;padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--purple-soft);}
+.jag-article .jag-data-table td{padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--border-color);vertical-align:top;color:var(--color-ink-2);}
+.jag-article .jag-data-table tr:last-child td{border-bottom:none;}
+.jag-article .jag-data-table tr:nth-child(even) td{background:var(--color-cream);}
+.jag-article .jag-data-table td strong, .jag-article .jag-data-table th strong{color:var(--color-ink);}
+.jag-article .jag-phase-cards{display:flex;flex-direction:column;gap:2px;margin:var(--space-m) 0 var(--space-l);border-radius:var(--border-radius-sm);overflow:hidden;border:var(--border);}
+.jag-article .jag-phase-item{display:flex;gap:var(--space-m);padding:var(--space-s) var(--space-m);background:var(--color-white);align-items:flex-start;}
+.jag-article .jag-phase-num{flex-shrink:0;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--jai-gradient);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:var(--font-size-base);}
+.jag-article .jag-phase-body{flex:1;min-width:0;}
+.jag-article .jag-phase-title{font-family:var(--font-display);font-weight:700;font-size:var(--font-size-base);color:var(--color-ink);margin-bottom:.15rem;display:block;}
+.jag-article .jag-phase-desc{font-size:var(--font-size-base);color:var(--color-ink-2);margin:0;line-height:1.6;}
+.jag-article .jag-cta{display:flex;align-items:center;justify-content:space-between;gap:var(--space-l);border:1.5px solid var(--color-red);border-radius:14px;background:var(--color-white);padding:var(--space-m) var(--space-l);margin:var(--space-l) 0;transition:box-shadow .2s;flex-wrap:wrap;}
+.jag-article .jag-cta:hover{box-shadow:0 6px 20px rgba(210,36,40,.1);}
+.jag-article .jag-cta-body{flex:1;min-width:0;}
+.jag-article .jag-cta-head{font-size:var(--font-size-base);font-weight:700;color:var(--color-ink);margin:0 0 .3rem;line-height:1.4;}
+.jag-article .jag-cta-desc{font-size:var(--font-size-base);color:var(--color-ink-3);margin:0;line-height:1.55;}
+.jag-article .jag-cta-btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-base);font-size:var(--font-size-base);font-weight:700;color:#fff;background:var(--color-red);padding:.65rem 1.4rem;text-decoration:none;border:none;white-space:nowrap;text-align:center;line-height:1.4;flex-shrink:0;border-radius:8px;transition:background .2s;}
+.jag-article .jag-cta-btn:hover{background:var(--color-grey);color:#fff;border-bottom:none;}
+@media(max-width:580px){
+.jag-article .jag-cta{flex-direction:column;align-items:flex-start;}
+.jag-article .jag-cta-btn{align-self:stretch;text-align:center;}
+}
+.jag-article .jag-faq-item{border:var(--border);border-radius:var(--border-radius-sm);margin-bottom:3px;overflow:hidden;}
+.jag-article .jag-faq-item summary{display:flex;justify-content:space-between;align-items:center;padding:var(--space-s) var(--space-m);font-weight:600;color:var(--color-ink);cursor:pointer;font-size:var(--font-size-base);list-style:none;gap:var(--space-m);background:var(--color-white);transition:background .15s;}
+.jag-article .jag-faq-item summary:hover{background:var(--color-cream);}
+.jag-article .jag-faq-item summary::-webkit-details-marker{display:none;}
+@media(max-width:1060px){
+.jag-article .jag-toc-sidebar{display:none;}
+.jag-article .jag-page-wrapper{padding:0;max-width:100%;}
+.jag-article article{max-width:760px;margin:0 auto;padding:var(--space-xl) var(--space-l) var(--space-2xl);}
+}
+@media(max-width:768px){
+.jag-article .jag-article-header{padding:var(--space-l) var(--space-l) 0;}
+.jag-article .jag-article-header h1{font-size:clamp(1.75rem,5vw,2.4rem);}
+.jag-article article{padding:var(--space-l) var(--space-m) var(--space-2xl);}
+}
+@media(prefers-reduced-motion:reduce){
+.jag-article, .jag-article *, .jag-article *::before, .jag-article *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}
+}
+.jag-article .jag-lede{font-size:1.0625rem;color:var(--color-ink);}
+.jag-article .jag-callout-note{background:var(--color-light-blue);border-left:3px solid var(--color-teal);border-radius:var(--border-radius-sm);padding:.8rem 1rem;margin:var(--space-m) 0;}
+.jag-article .jag-callout-note-label{display:block;font-size:0.8125rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--color-navy);margin-bottom:var(--space-2xs);}
+.jag-article .jag-callout-note p{margin:0;}
+.jag-article .jag-callout-note ul{margin:0;padding-left:1.25rem;}
+.jag-article .jag-callout-note ul li:last-child{margin-bottom:0;}
+.jag-article .jag-article-list{margin:var(--space-m) 0 var(--space-l);}
+.jag-article .jag-article-list li{margin-bottom:.6rem;}
+.jag-article .jag-article-header h1 strong{color:inherit;font-weight:inherit;}
+.jag-article .jag-lede strong{color:var(--color-ink);}
+@media(max-width:580px){
+.jag-article .jag-cta-btn{white-space:normal;}
+}
+.jag-article .jag-data-table caption{caption-side:top;text-align:left;font-weight:700;color:var(--color-ink);padding:var(--space-s) var(--space-m);}
+.jag-article .jag-summary-box p{margin:0;color:var(--color-ink);font-size:1.0625rem;line-height:1.6;}
+.jag-article .jag-faq-item{border:1px solid var(--color-border);border-radius:.5rem;padding:1rem 1.25rem;margin:0 0 .75rem;background:#fff;}
+.jag-article .jag-faq-q{font-size:1.0625rem;margin:0 0 .5rem;font-weight:600;}
+.jag-article .jag-faq-item p{margin:0;}
+.jag-article .jag-data-table--wide{min-width:820px;}
+.jag-article .jag-when{display:inline-block;font-family:var(--font-display);font-size:0.8125rem;font-weight:700;border-radius:999px;padding:.15rem .7rem;white-space:nowrap;border:1px solid var(--purple-soft);color:var(--color-navy);background:var(--color-white);}
+.jag-article .jag-when--now{background:var(--jai-a);border-color:var(--jai-a);color:#fff;}
+.jag-article .jag-when--next{background:var(--purple-tint-2);}
+.jag-article .jag-phase-example{margin-top:.35rem;}
+.jag-article article h3.jag-faq-q{text-transform:none;letter-spacing:-0.01em;font-size:1.0625rem;margin:0 0 .5rem;}
+@media(max-width:768px){.jag-article .jag-article-header{padding:var(--space-s) 0 0;}}
+.jag-article .jag-table-img{margin:var(--space-m) 0 var(--space-l);}
+.jag-article .jag-table-img img{display:block;width:100%;height:auto;}
+.jag-article .jag-table-img-title{font-weight:700;color:var(--color-ink);margin-bottom:var(--space-xs);}
+.jag-article .jag-table-img-src{font-size:.8125rem;color:var(--color-ink-2);margin-top:var(--space-xs);}
+.jag-article .jag-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.jag-article article{position:relative;}
+.jag-article a{color:#38687A;}
+.jag-article a.jag-toc-link{color:#5C6372;}
+.jag-article a.jag-toc-link:hover{color:var(--jai-a);}
+.jag-article a.jag-cta-btn{color:#fff;}
+.jag-article h2[id]{scroll-margin-top:100px;}
+.jag-article .jag-data-table--wide{min-width:680px;}
+@media(max-width:768px){.jag-article .jag-data-table--wide{min-width:0;}
+.jag-article .jag-data-table--wide,.jag-article .jag-data-table--wide caption,.jag-article .jag-data-table--wide tbody,.jag-article .jag-data-table--wide tr,.jag-article .jag-data-table--wide td{display:block;width:100%;}
+.jag-article .jag-data-table--wide thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
+.jag-article .jag-data-table--wide tr{padding:var(--space-s) var(--space-m);border-top:1px solid var(--border-color);}
+.jag-article .jag-data-table--wide tr:nth-child(even){background:var(--color-cream);}
+.jag-article .jag-data-table--wide td,.jag-article .jag-data-table--wide tr:nth-child(even) td{padding:0 0 .55rem;border:none;background:none;}
+.jag-article .jag-data-table--wide td:not(:first-child)::before{content:attr(data-label);display:block;font-family:var(--font-display);font-size:.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--color-navy);}
+.jag-article .jag-data-table--wide td:first-child{font-size:1.0625rem;}
+}
+.jag-article .jag-chapters{margin:0 0 var(--space-m);}
+.jag-article .jag-chapters-label{font-family:var(--font-display);font-weight:700;color:var(--color-navy);margin:0 0 var(--space-xs);}
+.jag-article .jag-chapters .jag-article-list{margin-top:0;}
+</style>
+<div class="jag-article">
+<div class="jag-page-wrapper">
+<aside class="jag-toc-sidebar" aria-label="Table of Contents">
+<div class="jag-toc-head"><span class="jag-toc-head-lbl">Contents</span></div>
+<nav class="jag-toc-nav" aria-label="Article sections">
+<a class="jag-toc-link" href="#jag-s1">What Is AI in Procurement?</a>
+<a class="jag-toc-link" href="#jag-s2">Where Is AI Used?</a>
+<a class="jag-toc-link" href="#jag-s3">Benefits and Risks</a>
+<a class="jag-toc-link" href="#jag-s4">Does AI Deliver Value?</a>
+<a class="jag-toc-link" href="#jag-s5">Keep AI Under Control</a>
+<a class="jag-toc-link" href="#jag-s6">How to Get Started</a>
+<a class="jag-toc-link" href="#jag-s7">Frequently Asked Questions</a>
+<a class="jag-toc-link" href="#jag-s8">Next Steps</a>
+</nav>
+</aside>
+<article>
+<header class="jag-article-header">
+<div class="jag-article-header-inner">
+<div class="jag-article-tags"><span class="jag-tag-pill">AI in Procurement</span><span class="jag-tag-pill">AI Workers</span><span class="jag-tag-pill">Source to Pay</span></div>
+<h1>AI in Procurement for 2027: Use Cases, Value and Readiness</h1>
+<div class="jag-article-meta"><span class="jag-meta-item">10 min read</span><span class="jag-meta-sep" aria-hidden="true">|</span><span class="jag-meta-item">By Prashanth Siripuram</span><span class="jag-meta-sep" aria-hidden="true">|</span><span class="jag-meta-item">Published: <time datetime="2026-12">December 2026</time></span></div>
+</div>
+</header>
+<div class="jag-callout-note jag-summary-box">
+<span class="jag-callout-note-label">Summary</span>
+<p>AI in procurement uses machine learning, generative AI and AI agents to automate and improve work across source to pay. Leaders report more value from it in productivity than in cost. Readiness is the top factor in getting value, and you can start in 5 steps.</p>
+</div>
+<div class="jag-chapters">
+<p class="jag-chapters-label">In this guide</p>
+<ul class="jag-article-list">
+<li><strong>Use cases:</strong> 7 places AI works and which 3 to start now</li>
+<li><strong>Risks:</strong> 5 things that go wrong and the control for each</li>
+<li><strong>Value and readiness:</strong> what Gartner found and a 5-question test</li>
+<li><strong>Getting started:</strong> the controls to set first and 5 steps to follow</li>
+</ul>
+</div>
+<p class="jag-lede">An hour saved by AI does not cut costs by itself. Your buyers have to spend it on work that does. AI can speed up a team without lowering what it spends. In <a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers" target="_blank" rel="noopener">Gartner&#8217;s 2026 survey</a>, 34% of procurement executives reported very high value from AI in staff productivity and speed. Only 23% said the same of purchasing costs and commercial outcomes.</p>
+<p>Readiness is what most separates the teams that get value. Your first decision for 2027 is whether your processes, data and approval rules are ready for artificial intelligence in procurement. Start using AI for procurement where your team can check the results. To see it working inside source to pay, explore <a href="https://www.jaggaer.com/need/ai-in-procurement">AI in procurement with JAI</a>, short for Jaggaer AI.</p>
+<div class="jag-cta">
+  <div class="jag-cta-body">
+    <p class="jag-cta-head">See AI at Work in Your Source-to-Pay Process</p>
+    <p class="jag-cta-desc">JAI acts only within the permissions you set, with a human at every approval checkpoint.</p>
+  </div>
+  <a href="https://www.jaggaer.com/book-a-demo?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=ai-in-procurement&amp;utm_content=top" class="jag-cta-btn">Book a Demo</a>
+</div>
+<h2 id="jag-s1">What Is AI in Procurement?</h2>
+<p>AI in procurement is the use of machine learning, generative AI and AI agents to automate and improve work across source to pay. It classifies spend, drafts sourcing events, reads contracts, guides purchases and flags supplier risk. People set the rules and keep the decisions that carry commercial or legal weight.</p>
+<h3 class="jag-sub-question">How Does AI Fit the Procurement Process?</h3>
+<p>Artificial intelligence and procurement fit together in 3 ways, each doing more of the work than the last:</p>
+<ul class="jag-article-list">
+<li><strong>Machine learning</strong> classifies and predicts. It sorts spend into categories and flags unusual invoices.</li>
+<li><strong>Generative AI</strong> drafts and summarizes. It writes a first version of a request for proposal (RFP) or pulls key terms from a contract, for your team to check.</li>
+<li><strong>AI agents</strong> complete whole tasks within rules you set. They can prepare a sourcing event and recommend an award, then pause where you require approval.</li>
+</ul>
+<p>The further artificial intelligence in procurement moves from sorting to acting, the clearer its limits need to be.</p>
+<h2 id="jag-s2">Where Is AI Used in Procurement?</h2>
+<p>The use of AI in procurement runs from spend analytics to invoices. The Hackett Group reported in March 2026 that <a href="https://www.thehackettgroup.com/the-hackett-group-reports-rapid-progress-in-procurements-ai-agenda/" target="_blank" rel="noopener">current use centers on</a> areas such as contract management, market intelligence and spend analytics. Table 1 shows what AI takes on, what stays with your team and when to start. The timing is our own rating, based on how easily your team can check the output and what a mistake would cost. &#8220;Now&#8221; suits a first project. &#8220;Next&#8221; means once you have set and tested your approval rules. Names that start with JAI are Jaggaer&#8217;s AI Workers.</p>
+<div class="jag-table-wrap">
+<table class="jag-data-table jag-data-table--wide">
+<caption>Table 1: AI use cases in procurement and when to start each one</caption>
+<thead><tr><th scope="col">AI procurement use case</th><th scope="col">What AI does</th><th scope="col">What stays with your team</th><th scope="col">When to start</th><th scope="col">Where Jaggaer fits</th></tr></thead>
+<tbody>
+<tr><td data-label="AI procurement use case"><strong>Spend analytics</strong></td><td data-label="What AI does">Classifies transactions and catches maverick spend</td><td data-label="What stays with your team">Which gaps to close first</td><td data-label="When to start"><span class="jag-when jag-when--now">Now</span></td><td data-label="Where Jaggaer fits"><a href="https://www.jaggaer.com/solutions/spend-analytics">spend analytics</a>, <a href="https://www.jaggaer.com/blog/ai-spend-management-reducing-unmanaged-spend">AI in spend management</a></td></tr>
+<tr><td data-label="AI procurement use case"><strong>Category management</strong></td><td data-label="What AI does">Spots patterns across suppliers and surfaces consolidation options</td><td data-label="What stays with your team">Strategy and trade-offs</td><td data-label="When to start"><span class="jag-when jag-when--next">Next</span></td><td data-label="Where Jaggaer fits"><a href="https://www.jaggaer.com/blog/ai-powered-category-management">AI-powered category management</a></td></tr>
+<tr><td data-label="AI procurement use case"><strong>Sourcing</strong></td><td data-label="What AI does">Sets up events, scores responses and recommends an award</td><td data-label="What stays with your team">The award decision</td><td data-label="When to start"><span class="jag-when jag-when--next">Next</span></td><td data-label="Where Jaggaer fits"><a href="https://www.jaggaer.com/solutions/sourcing">strategic sourcing</a></td></tr>
+<tr><td data-label="AI procurement use case"><strong>Contracts</strong></td><td data-label="What AI does">Searches the full contract repository and returns the exact clause text and source</td><td data-label="What stays with your team">Terms and legal judgment</td><td data-label="When to start"><span class="jag-when jag-when--now">Now</span></td><td data-label="Where Jaggaer fits">JAI Contracts Advisor</td></tr>
+<tr><td data-label="AI procurement use case"><strong>Purchasing AI and intake</strong></td><td data-label="What AI does">AI in purchasing turns a plain-language request into a compliant requisition</td><td data-label="What stays with your team">Final approval</td><td data-label="When to start"><span class="jag-when jag-when--next">Next</span></td><td data-label="Where Jaggaer fits">JAI Purchasing Advisor</td></tr>
+<tr><td data-label="AI procurement use case"><strong>Supplier onboarding and risk</strong></td><td data-label="What AI does">Pre-fills supplier registration and checks bank and value-added tax (VAT) data</td><td data-label="What stays with your team">Approve, correct or escalate</td><td data-label="When to start"><span class="jag-when jag-when--next">Next</span></td><td data-label="Where Jaggaer fits">JAI Supplier Assistant</td></tr>
+<tr><td data-label="AI procurement use case"><strong>Invoices</strong></td><td data-label="What AI does">Compares each invoice with the supplier&#8217;s last 90 days and flags possible duplicates</td><td data-label="What stays with your team">Whether to pay</td><td data-label="When to start"><span class="jag-when jag-when--now">Now</span></td><td data-label="Where Jaggaer fits"><a href="https://www.jaggaer.com/releases/26-3-release-highlights">JAI S2P Analyst</a></td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="jag-sub-question">AI in Procurement Examples: Faster Invoices at RPI</h3>
+<p>Rensselaer Polytechnic Institute (RPI) cut its invoice processing time from days to under one minute, <a href="https://www.jaggaer.com/success-stories/rpi-appzen">Jaggaer reports</a>. RPI and Jaggaer worked to &#8220;rethink and streamline the process before any new technology was deployed.&#8221; RPI then used Jaggaer Invoicing with a technology partner&#8217;s AI. The team now has time for more strategic work, such as &#8220;proactively contacting suppliers to expedite payments for better rebates.&#8221; Copy the pattern: fix the process, then put the saved time to work.</p>
+<h3 class="jag-sub-question">Artificial Intelligence Procurement Technology: From Assistants to AI Workers</h3>
+<p>AI Workers &#8220;complete whole tasks within set rules, rather than only answering questions about them.&#8221; Jaggaer&#8217;s guide explains <a href="https://www.jaggaer.com/blog/what-are-ai-workers">what AI Workers are</a>.</p>
+<p><a href="https://www.jaggaer.com/solutions/jai">Jaggaer AI (JAI)</a> does both jobs. As an assistant, it answers only from approved source documents and cites them every time. As an AI Worker, the JAI Sourcing Advisor scores responses against your policy and recommends an award. Buyers keep the decision.</p>
+<h2 id="jag-s3">What Are the Benefits and Risks of AI in Procurement?</h2>
+<p>AI can speed up routine work and raise productivity. Poor data, wrong answers, weak security, unclear accountability and decisions you cannot audit can undo those gains.</p>
+<h3 class="jag-sub-question">How Procurement AI Helps</h3>
+<p>Early gains are mainly in cycle time, productivity and effectiveness, <a href="https://www.thehackettgroup.com/the-hackett-group-reports-rapid-progress-in-procurements-ai-agenda/" target="_blank" rel="noopener">according to The Hackett Group</a>. <a href="https://www.pwc.com/us/en/tech-effect/ai-analytics/agentic-ai-in-procurement.html" target="_blank" rel="noopener">PwC describes</a> how AI can help in procurement. Agents route requests to the right buying channel and notify owners when approvals stall or a contract is expiring.</p>
+<h3 class="jag-sub-question">Pair Each Risk With a Control</h3>
+<p>Give each risk its own control before you scale AI. <a href="https://www.bcg.com/publications/2026/scaling-agentic-ai-in-tech-procurement" target="_blank" rel="noopener">BCG&#8217;s 2026 study of technology procurement</a> names inconsistent data, security, accountability and auditability as barriers to scaling AI agents. BCG advises putting data readiness and integration ahead of broad deployment. We added wrong answers to that list. The other controls follow Jaggaer&#8217;s published guidance on AI security and governance.</p>
+<figure class="jag-table-img">
+<figcaption class="jag-table-img-title">Table 2: AI risks in procurement and the control for each</figcaption>
+<picture><source media="(max-width:640px)" srcset="images/ai-risks-and-controls-mobile.png" width="362" height="985"><img src="images/ai-risks-and-controls.png" alt="Table of 5 AI risks in procurement, what goes wrong with each and the control for it." width="948" height="478"></picture>
+</figure>
+<div class="jag-sr-only"><table>
+<thead><tr><th scope="col">Risk</th><th scope="col">What goes wrong</th><th scope="col">Control</th></tr></thead>
+<tbody>
+<tr><td><strong>Poor data</strong></td><td>AI repeats errors in your spend, supplier and contract records</td><td>Clean the data behind each process before you automate it</td></tr>
+<tr><td><strong>Wrong answers</strong></td><td>AI states something false, such as a contract term that does not exist</td><td>Limit AI to approved sources and check cited text</td></tr>
+<tr><td><strong>Weak security</strong></td><td>Pricing or supplier data reaches the wrong people or models</td><td>Limit AI access and confirm your data never trains AI models</td></tr>
+<tr><td><strong>Unclear accountability</strong></td><td>Nobody owns a decision that AI shaped</td><td>Name the person who approves it</td></tr>
+<tr><td><strong>Decisions you cannot audit</strong></td><td>An answer or award has no source behind it</td><td>Require cited sources and a log of every AI action</td></tr>
+</tbody>
+</table></div>
+<p>The quieter risk is never leaving the trial stage. In <a href="https://www.mckinsey.com/capabilities/operations/our-insights/agentic-ai-in-strategic-sourcing-hype-or-hero" target="_blank" rel="noopener">McKinsey&#8217;s June 2026 survey</a> of 200 chief procurement officers (CPOs) and senior procurement leaders, 55% were still in pilot mode. Only 2% had AI embedded at scale. Choose a first use case you would run every day.</p>
+<h2 id="jag-s4">Does AI Deliver Value in Procurement?</h2>
+<p>Yes, for some teams, and more often in productivity than in cost. <a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers" target="_blank" rel="noopener">Gartner&#8217;s December 2026 survey on AI value for CPOs</a> found that cost is where AI delivers the least value.</p>
+<h3 class="jag-sub-question">Where AI Procurement Value Shows Up</h3>
+<p>Staff productivity and speed lead, while purchasing costs and commercial outcomes trail. Gartner surveyed 213 procurement executives in March and April 2026, at organizations with at least $500 million in annual revenue.</p>
+<p>AI can still cut costs. In the same survey, 23% reported very high value in purchasing costs and commercial outcomes. In our view, one reason for the gap is that the saved time goes unplanned. Gartner advises planning that time before you deploy AI, for work such as category strategy or supplier development.</p>
+<p>The teams getting the most value track more than savings, including supplier-enabled innovation, supplier experience and stakeholder satisfaction, Gartner says.</p>
+<h3 class="jag-sub-question">What Separates the Teams That Get Value</h3>
+<p>According to Gartner, readiness accounts for 65% of the difference in the value procurement organizations capture from AI.</p>
+<h3 class="jag-sub-question">Test Your Readiness With 5 Questions</h3>
+<p>Answer these 5 questions, yes or no, for one process at a time. They are our own test, built on Gartner&#8217;s 2 parts of readiness: how procurement runs and whether you document policies and decision logic.</p>
+<ol class="jag-article-list">
+<li>Does a single person own the result of this process?</li>
+<li>Have you redesigned its steps and roles for AI, rather than adding AI to the old ones?</li>
+<li>Could a new buyer follow your written rules and reach the same decision as your best buyer?</li>
+<li>Would you trust its data enough to act on it without rechecking?</li>
+<li>Have you written down what AI may do alone and what needs approval?</li>
+</ol>
+<p>If every answer is yes, the process is likely ready for a controlled rollout. Each no shows you what to fix first.</p>
+<div class="jag-cta">
+  <div class="jag-cta-body">
+    <p class="jag-cta-head">Check How Ready Your Team Is for AI</p>
+    <p class="jag-cta-desc">See where you stand on collaboration, process automation, data, change management and return on investment.</p>
+  </div>
+  <a href="https://www.jaggaer.com/download/checklist/procurement-ai-ready-steps?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=ai-in-procurement&amp;utm_content=checklist" class="jag-cta-btn">Get the AI-Ready Checklist</a>
+</div>
+<h2 id="jag-s5">How Do You Keep Procurement AI Under Control?</h2>
+<p>Set what AI may do alone, make its answers traceable and keep a named person on the decisions that matter. Gartner found that only 18% of procurement teams have fully defined when AI can act alone and when a person must approve.</p>
+<h3 class="jag-sub-question">The Controls to Put in Place First</h3>
+<ul class="jag-article-list">
+<li><strong>Set the limits.</strong> List what AI may do alone, what it may only recommend and what it must hand over.</li>
+<li><strong>Make it traceable.</strong> Ask for cited sources and a log of every action. This is central to <a href="https://www.jaggaer.com/blog/agentic-ai-in-procurement-part-4-building-security-right-into-your-automated-business-processes">security in agentic AI for procurement</a>.</li>
+<li><strong>Name the decision-maker.</strong> AI can complete the routine work, but one person owns the outcome. That is <a href="https://www.jaggaer.com/blog/agentic-ai-governance-in-source-to-pay">what governance looks like for agentic AI in source to pay</a>.</li>
+</ul>
+<p><a href="https://www.jaggaer.com/solutions/jai">Jaggaer AI (JAI)</a> follows the same controls. <a href="https://www.jaggaer.com/solutions/jai#guardrails">JAI guardrails</a> include least-privilege access and a human at every approval checkpoint, so JAI acts only within the permissions you set. JAI does not use customer data for any model training.</p>
+<h2 id="jag-s6">How Do You Get Started With AI for Procurement?</h2>
+<p>Start with 2 or 3 priority processes, and decide where the saved time will go before you deploy anything. Each of the 5 steps below follows a hypothetical example: checking invoices for duplicates.</p>
+<figure class="jag-table-img">
+<p class="jag-table-img-title">Figure 1: 5 steps to get started with AI for procurement</p>
+<picture><source media="(max-width:640px)" srcset="images/5-steps-to-start-with-ai-mobile.png" width="362" height="1133"><img src="images/5-steps-to-start-with-ai.png" alt="The 5 steps to get started with AI for procurement, each with an example about checking invoices for duplicates." width="948" height="667"></picture>
+<figcaption class="jag-table-img-src">Sources: Gartner and <a href="https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/upstream-shift-procurement-supply-chain.pdf" target="_blank" rel="noopener">KPMG</a> (step 1) and <a href="https://www.mckinsey.com/capabilities/operations/our-insights/agentic-ai-in-strategic-sourcing-hype-or-hero" target="_blank" rel="noopener">McKinsey&#8217;s June 2026 survey</a> (step 3).</figcaption>
+</figure>
+<ol class="jag-sr-only"><li>Pick 2 or 3 priority processes. Gartner advises starting there when you document how you make decisions. Choose ones that recur often and have a single accountable owner, 2 of the 5 tests KPMG gives for choosing a first decision area. Example: the accounts payable lead owns the check.</li><li>Decide where the saved time goes. Name the work and track whether it happens, alongside savings. Example: the hours go to fixing repeat billing errors with suppliers.</li><li>Fix the data those processes use. In McKinsey&#8217;s June 2026 survey, data quality was the top challenge to returns on generative AI, selected by 30% of respondents. Example: merge duplicate supplier records, so one invoice cannot hide under 2 names.</li><li>Write down how your best buyers decide. Capture the trade-offs they accept, how they handle exceptions and when they escalate. Example: list the near-matches that are fine, such as identical monthly fees.</li><li>Set the limits. Agree what AI may do alone and what needs approval. Widen those limits only when the results and the audit log support it. Example: AI flags the invoice, and a person decides whether to pay.</li></ol>
+<h2 id="jag-s7">Frequently Asked Questions</h2>
+<div class="jag-faq-item">
+<h3 class="jag-faq-q">What is AI in procurement?</h3>
+<p>AI in procurement, also called procurement artificial intelligence, is software that sorts data, drafts documents and completes set tasks for procurement teams. Unlike rule-based automation, it can handle work that varies, such as reading a contract, so check its output.</p>
+</div>
+<div class="jag-faq-item">
+<h3 class="jag-faq-q">Where is AI used in procurement?</h3>
+<p>Contract management, market intelligence and spend analytics are among the main areas today, <a href="https://www.thehackettgroup.com/the-hackett-group-reports-rapid-progress-in-procurements-ai-agenda/" target="_blank" rel="noopener">according to The Hackett Group</a>. Spend analytics can suit a first project, because your team can check the results before acting on them. Leave award recommendations until you have set your approval rules.</p>
+</div>
+<div class="jag-faq-item">
+<h3 class="jag-faq-q">What are the benefits and risks of AI in procurement?</h3>
+<p>AI can save time on tasks such as routing requests and tracking contract dates. The risks start when it works from bad data, gives wrong answers, exposes sensitive information or makes choices nobody owns or can trace. Keep strategy, trade-offs and award decisions with your team.</p>
+</div>
+<div class="jag-faq-item">
+<h3 class="jag-faq-q">Does AI deliver value in procurement?</h3>
+<p>It can, and productivity is ahead of cost, according to Gartner. Savings depend on what your buyers do with the time AI frees up. Measure more than savings: track cycle time, hours moved to strategic work and stakeholder satisfaction. Record a baseline before you deploy.</p>
+</div>
+<div class="jag-faq-item">
+<h3 class="jag-faq-q">How do you get started with AI in procurement?</h3>
+<p>Choose 2 or 3 processes that each have a named owner. Give the saved time a purpose, clean the data, record how your best buyers think and agree what AI may do alone. Then choose the tool that fits.</p>
+</div>
+<h2 id="jag-s8">Next Steps</h2>
+<p>Start with readiness, and decide how far AI goes. Choose your first 2 or 3 processes, take each one through the 5 steps and settle who approves what before AI does any work. To see where AI fits across your source-to-pay process, explore <a href="https://www.jaggaer.com/need/ai-in-procurement">AI in procurement with JAI</a>.</p>
+<div class="jag-cta jag-cta--red">
+  <div class="jag-cta-body">
+    <p class="jag-cta-head">Find the First Process to Hand to AI</p>
+    <p class="jag-cta-desc">You decide what AI may do alone and what your team approves.</p>
+  </div>
+  <a href="https://www.jaggaer.com/book-a-demo?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=ai-in-procurement&amp;utm_content=bottom" class="jag-cta-btn">Book a Demo</a>
+</div>
+</article>
+</div>
+</div>
