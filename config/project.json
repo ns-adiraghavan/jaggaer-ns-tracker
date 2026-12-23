@@ -3462,7 +3462,7 @@
               "title": "Supplier Financial Risk Signals Procurement Should Monitor in 2026",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -3511,6 +3511,11 @@
                   "stage": "approved",
                   "ts": "2026-12-21T11:47:29.887Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-23T13:56:26.940Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-12-21T11:47:29.887Z",
@@ -3529,7 +3534,14 @@
               "last_upload": "2026-12-17T09:09:29.681Z",
               "last_upload_by": "jason",
               "revisions_from": null,
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-23",
+                "live_url": "https://www.jaggaer.com/blog/supplier-financial-risk-signals-procurement-should-monitor-in-2027",
+                "performance_data": "",
+                "updated_at": "2026-12-23T13:56:26.940Z"
+              }
             },
             {
               "id": "piece-d47t8g",
