@@ -8124,7 +8124,7 @@
               "title": "Vendor Selection Process: A Step-by-Step Guide for Procurement Teams",
               "format": "Article",
               "assignee": "",
-              "status": "approved",
+              "status": "live",
               "content_type": "seo",
               "phase": 3,
               "tier": "SEO Tier 1 (Quick Win)",
@@ -8163,6 +8163,11 @@
                   "stage": "approved",
                   "ts": "2026-12-21T11:32:26.342Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-23T14:24:09.697Z",
+                  "by": "m-pifrn"
                 }
               ],
               "seo": {
@@ -8182,7 +8187,14 @@
                 }
               ],
               "brief_last_updated": "2026-12-03T18:14:34.638Z",
-              "revisions_from": null
+              "revisions_from": null,
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-23",
+                "live_url": "https://www.jaggaer.com/blog/vendor-selection-process",
+                "performance_data": "",
+                "updated_at": "2026-12-23T14:24:09.697Z"
+              }
             },
             {
               "id": "p3-seo-cpg-tail-spend-optimization-sector-cuts-for-public-sector-cp",
