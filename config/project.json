@@ -5032,7 +5032,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-23T12:01:13.710Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "AI in Procurement for 2027: Use Cases, Value and Readiness",
+                "meta_description": "AI in procurement automates and improves source to pay. See use cases and what Gartner's \n2026 survey says about value and readiness.",
+                "slug": "blog-ai-in-procurement",
+                "updated_at": "2026-12-23T12:01:57.943Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-ynqv64",
