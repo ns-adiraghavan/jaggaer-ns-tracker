@@ -5228,7 +5228,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-23T12:10:52.503Z",
-              "last_upload_by": "m-e10nz"
+              "last_upload_by": "m-e10nz",
+              "seo": {
+                "meta_title": "Contract Management KPIs for 2027: 10 Metrics With Formulas",
+                "meta_description": "Track 10 contract management KPIs for 2027 with formulas, benchmarks and worked examples, plus the data your contract management tools must capture for each.",
+                "slug": "blog-contract-management-kpis",
+                "updated_at": "2026-12-23T12:12:25.234Z",
+                "updated_by": "m-e10nz"
+              }
             },
             {
               "id": "piece-szdsrd",
