@@ -16955,6 +16955,18 @@
         "section": "General",
         "revision": 1
       }
+    ],
+    "piece-avbgn2": [
+      {
+        "id": "ann-ud9u91",
+        "author": "m-72umx",
+        "verdict": "question",
+        "body": "please check before making it live",
+        "ts": "2026-12-23T11:51:38.539Z",
+        "annotation": true,
+        "section": "¶24 — \"Direct and indirect procurement can shar…\"",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
