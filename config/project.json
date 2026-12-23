@@ -4996,11 +4996,11 @@
               "title": "AI in Procurement for 2027: Use Cases, Value and Readiness",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "ai in procurement",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -5009,10 +5009,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-14T09:56:56.494Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-23T12:01:13.710Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-21T09:45:50.038Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-23T12:01:13.710Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_AI_in_Procurement_2027_New_Blog.pdf",
@@ -5022,7 +5027,12 @@
                 }
               ],
               "brief_last_updated": "2026-12-21T09:45:50.038Z",
-              "review_owner": "m-14bwv"
+              "review_owner": "m-14bwv",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-23T12:01:13.710Z",
+              "last_upload_by": "orlagh"
             },
             {
               "id": "piece-ynqv64",
