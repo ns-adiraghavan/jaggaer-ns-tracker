@@ -16938,6 +16938,18 @@
         "ts": "2026-12-23T11:47:51.373Z",
         "stage": "ed-review"
       }
+    ],
+    "piece-x8mf3o": [
+      {
+        "id": "ann-qoptui",
+        "author": "m-72umx",
+        "verdict": "question",
+        "body": "Both images not loading can you check",
+        "ts": "2026-12-23T11:50:10.480Z",
+        "annotation": true,
+        "section": "General",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
