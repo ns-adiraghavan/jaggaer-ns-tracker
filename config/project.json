@@ -5176,7 +5176,7 @@
               "phase": 3,
               "schedule_month": "p3-month-1",
               "revision_count": 0,
-              "primary_keyword": "category management platform",
+              "primary_keyword": "ai category management",
               "geography": "all",
               "created_via": "briefs-tab",
               "status_history": [
@@ -5197,7 +5197,8 @@
                 }
               ],
               "brief_last_updated": "2026-12-21T09:50:48.221Z",
-              "review_owner": "m-14bwv"
+              "review_owner": "m-14bwv",
+              "secondary_keyword": ""
             },
             {
               "id": "piece-g8nrjy",
