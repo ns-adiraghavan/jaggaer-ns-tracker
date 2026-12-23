@@ -4890,7 +4890,7 @@
               "title": "Direct Spend: What It Is, Categories and How to Manage It",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "revisions",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4908,10 +4908,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-22T11:15:43.135Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-23T11:50:13.796Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-22T11:15:43.135Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-23T11:50:13.796Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Direct_Spend_New_Blog.pdf",
@@ -4922,8 +4927,8 @@
               ],
               "brief_last_updated": "2026-12-10T12:31:53.079Z",
               "deliverable_ext": "html",
-              "return_to_stage": null,
-              "revisions_from": null,
+              "return_to_stage": "ed-review",
+              "revisions_from": "ed-review",
               "last_upload": "2026-12-22T11:15:43.135Z",
               "last_upload_by": "orlagh",
               "seo": {
