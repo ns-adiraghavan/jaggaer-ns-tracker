@@ -5487,6 +5487,38 @@
                 }
               ],
               "brief_last_updated": "2026-12-19T19:21:31.975Z"
+            },
+            {
+              "id": "piece-cgetqk",
+              "title": "Source to Settle Software: What It Is and How It Differs from Source to Pay",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "source to settle software",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-24T12:58:24.298Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-24T12:58:28.146Z",
+              "last_updated_by": "m-14bwv",
+              "brief_files": [
+                {
+                  "filename": "JAGGAER_SEO_Brief_Source_to_Settle_Software_New_Blog.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-cgetqk/brief/JAGGAER_SEO_Brief_Source_to_Settle_Software_New_Blog.pdf",
+                  "uploaded_by": "m-14bwv",
+                  "uploaded_at": "2026-12-24T12:58:28.146Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-24T12:58:28.146Z"
             }
           ]
         }
