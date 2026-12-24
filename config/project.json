@@ -5606,6 +5606,29 @@
                 }
               ],
               "brief_last_updated": "2026-12-24T13:11:16.430Z"
+            },
+            {
+              "id": "piece-f8y367",
+              "title": "Category Strategy Implementation: Golden Rules and a Checklist",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "category strategy implementation",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-24T13:11:46.494Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-24T13:11:46.494Z",
+              "last_updated_by": "m-14bwv"
             }
           ]
         }
