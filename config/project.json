@@ -5542,6 +5542,29 @@
                 }
               ],
               "brief_last_updated": "2026-12-24T13:04:49.243Z"
+            },
+            {
+              "id": "piece-0qxfyf",
+              "title": "AI in Spend Analytics: 7 Use Cases and How to Test the Results",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-14bwv",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "ai in spend analytics",
+              "geography": "all",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-24T13:05:28.453Z",
+                  "by": "m-14bwv"
+                }
+              ],
+              "last_updated": "2026-12-24T13:05:28.453Z",
+              "last_updated_by": "m-14bwv"
             }
           ]
         }
