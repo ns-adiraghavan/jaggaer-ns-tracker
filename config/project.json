@@ -4980,7 +4980,7 @@
               "title": "Direct vs Indirect Procurement: 8 Differences, Examples and KPIs",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5008,6 +5008,11 @@
                   "stage": "approved",
                   "ts": "2026-12-23T11:51:52.921Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-24T12:46:13.254Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-23T11:51:52.921Z",
@@ -5025,7 +5030,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-22T12:42:31.493Z",
-              "last_upload_by": "jason"
+              "last_upload_by": "jason",
+              "publishing": {
+                "published_by": "Prashanth S",
+                "launch_date": "2026-12-24",
+                "live_url": "https://www.jaggaer.com/blog/direct-vs-indirect-procurement",
+                "performance_data": "",
+                "updated_at": "2026-12-24T12:46:13.254Z"
+              }
             },
             {
               "id": "piece-mtnf8o",
