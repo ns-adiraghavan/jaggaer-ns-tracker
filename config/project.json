@@ -5638,6 +5638,39 @@
                 }
               ],
               "brief_last_updated": "2026-12-24T13:11:50.260Z"
+            },
+            {
+              "id": "piece-swc83c",
+              "title": "The Difference Between Supply Chain Management and Procurement (Current title)",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "procurement and supply chain management",
+              "geography": "all",
+              "notes": "Optimizing the old piece: https://www.jaggaer.com/blog/procurement-vs-supply-chain-management",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-25T13:46:18.093Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-25T13:46:20.540Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer SEO Brief - Procurement vs Supply Chain Management.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-swc83c/brief/Jaggaer_SEO_Brief_-_Procurement_vs_Supply_Chain_Management.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-25T13:46:20.540Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-25T13:46:20.540Z"
             }
           ]
         }
