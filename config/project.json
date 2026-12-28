@@ -5232,7 +5232,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-28T06:48:22.904Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Sourcing KPIs: 8 Metrics to Report in 2027 (With Formulas)",
+                "meta_description": "8 sourcing KPIs for 2027, each with a formula, a benchmark where one exists and what your sourcing system must capture to report it",
+                "slug": "blog-sourcing-kpis",
+                "updated_at": "2026-12-28T06:49:45.664Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-a2fcs1",
