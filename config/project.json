@@ -5197,11 +5197,11 @@
               "title": "Sourcing KPIs: 8 Metrics to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "sourcing system",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -5210,10 +5210,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-17T12:04:01.805Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-28T06:48:22.904Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-17T12:04:20.025Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-28T06:48:22.904Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Sourcing_KPIs_2027_New_Blog.pdf",
@@ -5222,7 +5227,12 @@
                   "uploaded_at": "2026-12-17T12:04:20.025Z"
                 }
               ],
-              "brief_last_updated": "2026-12-17T12:04:20.025Z"
+              "brief_last_updated": "2026-12-17T12:04:20.025Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-28T06:48:22.904Z",
+              "last_upload_by": "orlagh"
             },
             {
               "id": "piece-a2fcs1",
