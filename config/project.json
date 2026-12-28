@@ -5142,11 +5142,11 @@
               "title": "Tail Spend Analysis: 6 Metrics to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "tail spend analysis",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -5155,10 +5155,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-17T12:00:09.761Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-28T12:00:11.614Z",
+                  "by": "jason"
                 }
               ],
-              "last_updated": "2026-12-17T12:00:13.215Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-28T12:00:11.614Z",
+              "last_updated_by": "jason",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Tail_Spend_KPIs_2027_New_Blog.pdf",
@@ -5167,7 +5172,12 @@
                   "uploaded_at": "2026-12-17T12:00:13.215Z"
                 }
               ],
-              "brief_last_updated": "2026-12-17T12:00:13.215Z"
+              "brief_last_updated": "2026-12-17T12:00:13.215Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-28T12:00:11.614Z",
+              "last_upload_by": "jason"
             },
             {
               "id": "piece-tdvp6k",
