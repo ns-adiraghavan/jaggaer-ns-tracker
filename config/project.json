@@ -5719,8 +5719,18 @@
                   "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-25T13:46:18.093Z",
-              "last_updated_by": "m-pifrn"
+              "last_updated": "2026-12-28T13:36:37.083Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "Jaggaer SEO Brief - Procurement vs Supply Chain Management.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-swc83c/brief/Jaggaer_SEO_Brief_-_Procurement_vs_Supply_Chain_Management.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-28T13:36:37.083Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-28T13:36:37.083Z",
+              "review_owner": "m-pifrn"
             },
             {
               "id": "piece-a14z4e",
