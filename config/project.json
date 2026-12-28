@@ -5505,7 +5505,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-28T13:14:47.628Z",
-              "last_upload_by": "m-e10nz"
+              "last_upload_by": "m-e10nz",
+              "seo": {
+                "meta_title": "Purchase Order vs Invoice: Key Differences | Jaggaer",
+                "meta_description": "Purchase order vs invoice: see how they differ, who issues each, and how they work together in procure-to-pay. Compare them here.",
+                "slug": "blog-purchase-order-vs-invoice",
+                "updated_at": "2026-12-28T13:20:47.586Z",
+                "updated_by": "m-e10nz"
+              }
             },
             {
               "id": "piece-142a0y",
