@@ -5436,11 +5436,11 @@
               "title": "Supply Chain Strategy: Definition, Types, Examples and How to Build One",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "supply chain strategy",
               "geography": "all",
               "notes": "Fully new piece - please reach me with any questions if needed.",
@@ -5450,10 +5450,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-17T16:08:23.771Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-28T14:47:07.618Z",
+                  "by": "jason"
                 }
               ],
-              "last_updated": "2026-12-17T16:08:26.765Z",
-              "last_updated_by": "m-pifrn",
+              "last_updated": "2026-12-28T14:47:07.618Z",
+              "last_updated_by": "jason",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Supply_Chain_Strategy (1).pdf",
@@ -5462,7 +5467,12 @@
                   "uploaded_at": "2026-12-17T16:08:26.765Z"
                 }
               ],
-              "brief_last_updated": "2026-12-17T16:08:26.765Z"
+              "brief_last_updated": "2026-12-17T16:08:26.765Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-28T14:47:07.618Z",
+              "last_upload_by": "jason"
             },
             {
               "id": "piece-es1o6f",
