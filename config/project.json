@@ -5412,7 +5412,7 @@
               "title": "9 Steps to Improving Supplier Collaboration for Competitive Advantage (old title)",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5431,10 +5431,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-23T16:21:10.086Z",
                   "by": "manager"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-29T10:12:39.861Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-23T16:21:10.085Z",
-              "last_updated_by": "manager",
+              "last_updated": "2026-12-29T10:12:39.861Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_9_Steps_Supply_Chain_Collaboration (2).pdf",
@@ -17537,6 +17542,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-29T10:12:11.698Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-g8nrjy": [
+      {
+        "id": "fb-31wqaz",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-29T10:12:39.857Z",
         "stage": "ed-review"
       }
     ]
