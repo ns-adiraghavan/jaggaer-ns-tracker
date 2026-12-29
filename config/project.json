@@ -5928,8 +5928,17 @@
                   "by": "m-pifrn"
                 }
               ],
-              "last_updated": "2026-12-29T14:32:37.811Z",
-              "last_updated_by": "m-pifrn"
+              "last_updated": "2026-12-29T14:32:39.966Z",
+              "last_updated_by": "m-pifrn",
+              "brief_files": [
+                {
+                  "filename": "JAGGAER_SEO_Brief_Template.pdf",
+                  "path": "content/month-1/ad-hoc-articles/c-ad-hoc/piece-yixofw/brief/JAGGAER_SEO_Brief_Template.pdf",
+                  "uploaded_by": "m-pifrn",
+                  "uploaded_at": "2026-12-29T14:32:39.966Z"
+                }
+              ],
+              "brief_last_updated": "2026-12-29T14:32:39.966Z"
             }
           ]
         }
