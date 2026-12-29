@@ -5054,7 +5054,7 @@
               "title": "AI in Procurement for 2027: Use Cases, Value and Readiness",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5077,10 +5077,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-23T12:05:07.428Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-29T10:08:15.165Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-23T12:05:07.428Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-29T10:08:15.165Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_AI_in_Procurement_2027_New_Blog.pdf",
@@ -17443,6 +17448,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-23T11:51:52.919Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-mtnf8o": [
+      {
+        "id": "fb-sksnyl",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-29T10:08:15.160Z",
         "stage": "ed-review"
       }
     ]
