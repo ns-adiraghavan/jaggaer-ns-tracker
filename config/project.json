@@ -5565,7 +5565,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-29T05:15:50.130Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Supply Chain Planning: Process, Steps & Benefits",
+                "meta_description": "Supply chain planning explained: what it is, the planning process and steps, key methods and why suppliers matter. See how\nit works",
+                "slug": "blog-supply-chain-planning",
+                "updated_at": "2026-12-29T05:17:03.323Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-cgetqk",
