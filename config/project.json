@@ -17475,6 +17475,18 @@
         "ts": "2026-12-29T10:08:55.765Z",
         "stage": "ed-review"
       }
+    ],
+    "piece-qnccmo": [
+      {
+        "id": "ann-ckxz9w",
+        "author": "m-72umx",
+        "verdict": "question",
+        "body": "please add what in it for the reader or summary",
+        "ts": "2026-12-29T10:09:36.692Z",
+        "annotation": true,
+        "section": "¶2 — \"What is tail spend? It is low-value purc…\"",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
