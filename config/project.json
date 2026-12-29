@@ -5162,7 +5162,7 @@
               "title": "Tail Spend Analysis: 6 Metrics to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "revisions",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5180,10 +5180,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-28T12:00:11.614Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "revisions",
+                  "ts": "2026-12-29T10:09:44.209Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-28T12:00:11.614Z",
-              "last_updated_by": "jason",
+              "last_updated": "2026-12-29T10:09:44.209Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Tail_Spend_KPIs_2027_New_Blog.pdf",
@@ -5194,8 +5199,8 @@
               ],
               "brief_last_updated": "2026-12-17T12:00:13.215Z",
               "deliverable_ext": "html",
-              "return_to_stage": null,
-              "revisions_from": null,
+              "return_to_stage": "ed-review",
+              "revisions_from": "ed-review",
               "last_upload": "2026-12-28T12:00:11.614Z",
               "last_upload_by": "jason"
             },
