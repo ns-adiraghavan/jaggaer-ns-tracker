@@ -5491,7 +5491,7 @@
               "title": "Supplier Collaboration: What It Is, Why It Matters and How It Works",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5515,6 +5515,11 @@
                   "stage": "approved",
                   "ts": "2026-12-29T10:13:10.563Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-29T20:28:28.029Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-12-29T10:13:10.563Z",
@@ -5539,6 +5544,13 @@
                 "slug": "blog-essential-guide-to-supplier-collaboration",
                 "updated_at": "2026-12-29T06:30:34.557Z",
                 "updated_by": "orlagh"
+              },
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-29",
+                "live_url": "https://www.jaggaer.com/blog/essential-guide-to-supplier-collaboration",
+                "performance_data": "",
+                "updated_at": "2026-12-29T20:28:28.029Z"
               }
             },
             {
