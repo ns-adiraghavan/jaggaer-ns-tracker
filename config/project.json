@@ -5558,7 +5558,7 @@
               "title": "Supply Chain Strategy: Definition, Types, Examples and How to Build One",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5582,6 +5582,11 @@
                   "stage": "approved",
                   "ts": "2026-12-29T10:13:43.119Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-29T20:53:06.922Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-12-29T10:13:43.118Z",
@@ -5599,7 +5604,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-28T14:47:07.618Z",
-              "last_upload_by": "jason"
+              "last_upload_by": "jason",
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-29",
+                "live_url": "https://www.jaggaer.com/blog/supply-chain-strategy",
+                "performance_data": "",
+                "updated_at": "2026-12-29T20:53:06.922Z"
+              }
             },
             {
               "id": "piece-es1o6f",
