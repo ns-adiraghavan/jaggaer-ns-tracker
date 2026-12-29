@@ -5460,7 +5460,7 @@
               "title": "Supplier Collaboration: What It Is, Why It Matters and How It Works",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5479,10 +5479,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-29T06:29:32.343Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-29T10:13:10.563Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-29T06:29:32.343Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-29T10:13:10.563Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Essential_Guide_Supplier_Collaboration (1).pdf",
@@ -17552,6 +17557,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-29T10:12:39.857Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-8ov3xe": [
+      {
+        "id": "fb-gh9jq3",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-29T10:13:10.559Z",
         "stage": "ed-review"
       }
     ]
