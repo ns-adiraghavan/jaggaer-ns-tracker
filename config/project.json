@@ -4294,7 +4294,14 @@
                 "updated_at": "2026-12-16T12:20:16.013Z",
                 "updated_by": "m-e10nz"
               },
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-17",
+                "live_url": "https://www.jaggaer.com/blog/procurement-automation",
+                "performance_data": "",
+                "updated_at": "2026-12-29T20:15:16.622Z"
+              }
             },
             {
               "id": "piece-n3qa4v",
