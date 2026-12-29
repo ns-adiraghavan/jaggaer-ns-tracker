@@ -5939,6 +5939,30 @@
                 }
               ],
               "brief_last_updated": "2026-12-29T14:32:39.966Z"
+            },
+            {
+              "id": "piece-oe7x4f",
+              "title": "Supplier Onboarding Process: Steps, Best Practices and Automation",
+              "format": "Ad-Hoc Article",
+              "assignee": "m-pifrn",
+              "status": "not-started",
+              "content_type": "ad-hoc",
+              "phase": 3,
+              "schedule_month": "p3-month-1",
+              "revision_count": 0,
+              "primary_keyword": "supplier onboarding/supplier onboarding process",
+              "geography": "all",
+              "notes": "new piece",
+              "created_via": "briefs-tab",
+              "status_history": [
+                {
+                  "stage": "not-started",
+                  "ts": "2026-12-29T15:24:39.918Z",
+                  "by": "m-pifrn"
+                }
+              ],
+              "last_updated": "2026-12-29T15:24:39.918Z",
+              "last_updated_by": "m-pifrn"
             }
           ]
         }
