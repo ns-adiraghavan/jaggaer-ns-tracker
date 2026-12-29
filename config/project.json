@@ -5618,7 +5618,7 @@
               "title": "Purchase Order vs Invoice: What's the Difference?",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5642,6 +5642,11 @@
                   "stage": "approved",
                   "ts": "2026-12-29T10:14:06.406Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-29T21:11:14.836Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-12-29T10:14:06.406Z",
@@ -5666,6 +5671,13 @@
                 "slug": "blog-purchase-order-vs-invoice",
                 "updated_at": "2026-12-28T13:20:47.586Z",
                 "updated_by": "m-e10nz"
+              },
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-29",
+                "live_url": "https://www.jaggaer.com/blog/purchase-order-vs-invoice",
+                "performance_data": "",
+                "updated_at": "2026-12-29T21:11:14.836Z"
               }
             },
             {
