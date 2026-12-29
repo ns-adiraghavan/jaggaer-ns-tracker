@@ -5114,7 +5114,7 @@
               "title": "Intake-to-Procure in 2027: 7 KPIs and Benchmarks to Track",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5132,10 +5132,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-28T11:38:39.364Z",
                   "by": "jason"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-29T10:08:55.769Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-28T11:38:39.364Z",
-              "last_updated_by": "jason",
+              "last_updated": "2026-12-29T10:08:55.769Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Intake_to_Procure_2027_KPIs_New_Blog.pdf",
@@ -17458,6 +17463,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-29T10:08:15.160Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-ynqv64": [
+      {
+        "id": "fb-let7tg",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-29T10:08:55.765Z",
         "stage": "ed-review"
       }
     ]
