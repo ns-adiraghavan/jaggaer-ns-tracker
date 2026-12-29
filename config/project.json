@@ -5439,7 +5439,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-29T06:29:32.343Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Supplier Collaboration: Meaning, Benefits & Guide | Jaggaer",
+                "meta_description": "Supplier collaboration explained: what it is, why it matters, key benefits and types, and how multi-tier partnerships work.Explore the guide.",
+                "slug": "blog-essential-guide-to-supplier-collaboration",
+                "updated_at": "2026-12-29T06:30:34.557Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-l240gi",
