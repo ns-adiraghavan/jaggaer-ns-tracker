@@ -5403,11 +5403,11 @@
               "title": "Supplier Collaboration: What It Is, Why It Matters and How It Works",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "supplier collaboration",
               "geography": "all",
               "notes": "Updating old post - https://www.jaggaer.com/blog/essential-guide-to-supplier-collaboration",
@@ -5417,10 +5417,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-17T15:58:33.509Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-29T06:29:32.343Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-17T15:58:38.775Z",
-              "last_updated_by": "m-pifrn",
+              "last_updated": "2026-12-29T06:29:32.343Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Essential_Guide_Supplier_Collaboration (1).pdf",
@@ -5429,7 +5434,12 @@
                   "uploaded_at": "2026-12-17T15:58:38.775Z"
                 }
               ],
-              "brief_last_updated": "2026-12-17T15:58:38.775Z"
+              "brief_last_updated": "2026-12-17T15:58:38.775Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-29T06:29:32.343Z",
+              "last_upload_by": "orlagh"
             },
             {
               "id": "piece-l240gi",
