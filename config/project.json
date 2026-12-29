@@ -5424,7 +5424,7 @@
               "title": "9 Steps to Improving Supplier Collaboration for Competitive Advantage (old title)",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5448,6 +5448,11 @@
                   "stage": "approved",
                   "ts": "2026-12-29T10:12:39.861Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-29T19:49:19.875Z",
+                  "by": "m-pifrn"
                 }
               ],
               "last_updated": "2026-12-29T10:12:39.861Z",
@@ -5465,7 +5470,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-23T16:21:10.085Z",
-              "last_upload_by": "manager"
+              "last_upload_by": "manager",
+              "publishing": {
+                "published_by": "Visnja",
+                "launch_date": "2026-12-29",
+                "live_url": "https://www.jaggaer.com/blog/9-steps-to-improving-supplier-collaboration",
+                "performance_data": "",
+                "updated_at": "2026-12-29T19:49:19.875Z"
+              }
             },
             {
               "id": "piece-8ov3xe",
