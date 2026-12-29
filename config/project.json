@@ -17492,6 +17492,18 @@
         "section": "¶2 — \"What is tail spend? It is low-value purc…\"",
         "revision": 1
       }
+    ],
+    "piece-alkze6": [
+      {
+        "id": "ann-9eu7hp",
+        "author": "m-72umx",
+        "verdict": "question",
+        "body": "add summary of this blog after this para",
+        "ts": "2026-12-29T10:10:51.143Z",
+        "annotation": true,
+        "section": "¶2 — \"Sourcing KPIs show whether sourcing save…\"",
+        "revision": 1
+      }
     ]
   },
   "build_with_claude": [
