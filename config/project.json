@@ -5225,7 +5225,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-29T07:14:06.223Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Spend Analytics IT Solution for CPG: Categories, Data and KPIs",
+                "meta_description": "A spend analytics IT solution for CPG unifies ingredient, packaging and indirect spend data. See the categories, data and KPIs to track",
+                "slug": "blog-spend-analytics-cpg",
+                "updated_at": "2026-12-29T07:15:18.088Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-alkze6",
