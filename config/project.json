@@ -5318,7 +5318,7 @@
               "title": "Contract Management KPIs: 10 Metrics to Report in 2027 (With Formulas)",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5336,10 +5336,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-23T12:10:52.503Z",
                   "by": "m-e10nz"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-29T10:12:11.702Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-23T12:10:52.503Z",
-              "last_updated_by": "m-e10nz",
+              "last_updated": "2026-12-29T10:12:11.702Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Contract_Management_KPIs_2027_New_Blog.pdf",
@@ -17522,6 +17527,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-29T10:11:37.188Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-a2fcs1": [
+      {
+        "id": "fb-p251wd",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-29T10:12:11.698Z",
         "stage": "ed-review"
       }
     ]
