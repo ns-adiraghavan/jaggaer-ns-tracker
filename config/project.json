@@ -5529,11 +5529,11 @@
               "title": "Supply Chain Planning: Definition, Process, Steps and Benefits",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "supply chain planning",
               "geography": "all",
               "notes": "New piece - feel free to reach me with any questions",
@@ -5543,10 +5543,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-19T19:21:28.970Z",
                   "by": "m-pifrn"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-29T05:15:50.130Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-19T19:21:31.975Z",
-              "last_updated_by": "m-pifrn",
+              "last_updated": "2026-12-29T05:15:50.130Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Supply_Chain_Planning (1).pdf",
@@ -5555,7 +5560,12 @@
                   "uploaded_at": "2026-12-19T19:21:31.975Z"
                 }
               ],
-              "brief_last_updated": "2026-12-19T19:21:31.975Z"
+              "brief_last_updated": "2026-12-19T19:21:31.975Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-29T05:15:50.130Z",
+              "last_upload_by": "orlagh"
             },
             {
               "id": "piece-cgetqk",
