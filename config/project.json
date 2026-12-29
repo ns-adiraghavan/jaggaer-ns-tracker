@@ -5618,7 +5618,7 @@
               "title": "Supply Chain Planning: Definition, Process, Steps and Benefits",
               "format": "Ad-Hoc Article",
               "assignee": "m-pifrn",
-              "status": "ed-review",
+              "status": "approved",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -5637,10 +5637,15 @@
                   "stage": "ed-review",
                   "ts": "2026-12-29T05:15:50.130Z",
                   "by": "orlagh"
+                },
+                {
+                  "stage": "approved",
+                  "ts": "2026-12-29T10:14:31.092Z",
+                  "by": "m-72umx"
                 }
               ],
-              "last_updated": "2026-12-29T05:15:50.130Z",
-              "last_updated_by": "orlagh",
+              "last_updated": "2026-12-29T10:14:31.092Z",
+              "last_updated_by": "m-72umx",
               "brief_files": [
                 {
                   "filename": "Jaggaer_SEO_Brief_Supply_Chain_Planning (1).pdf",
@@ -17597,6 +17602,16 @@
         "verdict": "approved",
         "body": "(no note)",
         "ts": "2026-12-29T10:14:06.402Z",
+        "stage": "ed-review"
+      }
+    ],
+    "piece-142a0y": [
+      {
+        "id": "fb-bu68y1",
+        "author": "m-72umx",
+        "verdict": "approved",
+        "body": "(no note)",
+        "ts": "2026-12-29T10:14:31.089Z",
         "stage": "ed-review"
       }
     ]
