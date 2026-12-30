@@ -1,0 +1,394 @@
+<!-- uploaded by orlagh at 2026-12-30T06:27:44.388Z -->
+<!-- piece: Spend Analysis KPIs: 10 Metrics to Report (With Formulas) -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Plus+Jakarta+Sans:wght@500..800&display=swap');
+.jag-article{--color-ink:         #0B0D12;
+  --color-ink-2:       #3a3f4a;
+  --color-ink-3:       #6a7180;
+  --color-red:         #D22428;
+  --color-grey:        #3F434F;
+  --color-border:      #dce0e8;
+  --color-cream:       #eef0f3;
+  --color-light-grey:  #dce0e8;
+  --color-light-blue:  #E9EFF4;
+  --color-white:       #ffffff;
+  --color-teal:        #4D8194;
+  --color-navy:        #1B3A5C;
+  --jai-a:             #5300CE;
+  --purple-tint:       #EAE2F8;
+  --purple-tint-2:     #E0D4F4;
+  --purple-soft:       #D4C4F0;
+  --purple-tint-3:     #F6F2FC;
+  --jai-b:             #E22B83;
+  --jai-gradient:      linear-gradient(90deg, #5300CE 0%, #E22B83 100%);
+  --font-base:         Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display:      'Plus Jakarta Sans', var(--font-base);
+  --font-size-xs:      0.8125rem;
+  --font-size-sm:      0.8125rem;
+  --font-size-base:    1rem;
+  --font-size-lg:      1rem;
+  --font-size-h5:      clamp(1rem, 0.95rem + 0.23vw, 1.13rem);
+  --font-size-h4:      clamp(1.2rem, 1.13rem + 0.38vw, 1.41rem);
+  --font-size-h3:      clamp(1.44rem, 1.32rem + 0.58vw, 1.76rem);
+  --font-size-h2:      clamp(1.73rem, 1.56rem + 0.85vw, 2.2rem);
+  --font-size-h1:      clamp(2rem, calc(1.72rem + 1.05vw), 2.25rem);
+  --font-weight-heading: 600;
+  --line-height-base:  1.7;
+  --line-height-heading: 1.15;
+  --space-2xs: 0.44rem;
+  --space-xs:  0.67rem;
+  --space-s:   clamp(0.75rem, 0.68rem + 0.37vw, 1rem);
+  --space-m:   clamp(1rem, 0.85rem + 0.74vw, 1.5rem);
+  --space-l:   clamp(1.5rem, 1.28rem + 1.11vw, 2.25rem);
+  --space-xl:  clamp(2rem, 1.59rem + 2.04vw, 3.38rem);
+  --space-2xl: clamp(3rem, 2.39rem + 3.05vw, 5.06rem);
+  --border-radius: 1rem;
+  --border-radius-sm: 0.5rem;
+  --border-color: #dce0e8;
+  --border: 1px solid var(--border-color);
+  interpolate-size: allow-keywords;}
+.jag-article, .jag-article *, .jag-article *::before, .jag-article *::after{box-sizing:border-box;margin:0;padding:0;}
+.jag-article{scroll-behavior:smooth;}
+.jag-article{font-family:var(--font-base);font-size:var(--font-size-base);line-height:var(--line-height-base);color:var(--color-ink-2);background:var(--color-white);-webkit-font-smoothing:antialiased;}
+.jag-article h1, .jag-article h2, .jag-article h3, .jag-article h4, .jag-article h5, .jag-article h6{font-family:var(--font-display);font-weight:var(--font-weight-heading);line-height:var(--line-height-heading);color:var(--color-ink);letter-spacing:-0.01em;}
+.jag-article h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;}
+.jag-article h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;}
+.jag-article p{color:var(--color-ink-2);line-height:var(--line-height-base);margin-bottom:var(--space-m);font-size:var(--font-size-base);}
+.jag-article p:last-child{margin-bottom:0;}
+.jag-article a{color:var(--color-teal);text-decoration:none;border-bottom:1px solid #4D819440;transition:color .2s,border-color .2s;font-weight:400;}
+.jag-article a:hover{color:var(--color-navy);border-bottom-color:var(--color-navy);}
+.jag-article ul, .jag-article ol{padding-left:1.25rem;margin-bottom:var(--space-m);}
+.jag-article ul li, .jag-article ol li{color:var(--color-ink-2);font-size:var(--font-size-base);line-height:1.65;margin-bottom:.3rem;}
+.jag-article strong{color:var(--color-ink);font-weight:700;}
+.jag-article .jag-article-header{padding-top:var(--space-l);margin-bottom:var(--space-m);}
+.jag-article .jag-article-header-inner{max-width:980px;}
+.jag-article .jag-article-tags{display:flex;gap:.5rem;margin-bottom:var(--space-m);flex-wrap:wrap;}
+.jag-article .jag-tag-pill{display:inline-flex;align-items:center;font-family:var(--font-display);font-size:0.8125rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--color-navy);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:999px;padding:.4rem .9rem;}
+.jag-article .jag-article-header h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;line-height:var(--line-height-heading);color:var(--color-ink);max-width:980px;}
+.jag-article .jag-article-meta{display:flex;align-items:center;gap:var(--space-m);margin-top:var(--space-s);padding:.3rem var(--space-m);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:var(--border-radius-sm);flex-wrap:wrap;}
+.jag-article .jag-meta-item{display:flex;align-items:center;gap:var(--space-2xs);font-size:0.8125rem;color:var(--color-ink-2);font-weight:400;}
+.jag-article .jag-meta-sep{color:var(--color-light-grey);font-size:1rem;line-height:1;}
+.jag-article .jag-page-wrapper{display:flex;align-items:flex-start;max-width:1480px;margin:0 auto;padding:0 var(--space-m) 0 0;gap:0;}
+.jag-article .jag-toc-sidebar{width:230px;flex-shrink:0;position:sticky;top:30px;max-height:calc(100vh - 60px);overflow-y:auto;padding:0 var(--space-s) var(--space-l) var(--space-m);scrollbar-width:thin;}
+.jag-article .jag-toc-sidebar::-webkit-scrollbar{width:3px;}
+.jag-article .jag-toc-sidebar::-webkit-scrollbar-thumb{background:var(--border-color);}
+.jag-article .jag-toc-head{background:var(--purple-tint-2);padding:var(--space-xs) var(--space-m);margin-bottom:4px;border-radius:var(--border-radius-sm) var(--border-radius-sm) 0 0;}
+.jag-article .jag-toc-head-lbl{font-family:var(--font-display);font-size:0.8125rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--jai-a);display:block;}
+.jag-article .jag-toc-nav{display:flex;flex-direction:column;background:var(--purple-tint-3);border:1px solid var(--purple-soft);border-top:none;border-radius:0 0 var(--border-radius-sm) var(--border-radius-sm);}
+.jag-article .jag-toc-link{display:block;padding:var(--space-xs) var(--space-m);font-size:0.8125rem;font-weight:400;color:var(--color-ink-3);text-decoration:none;line-height:1.4;border:none;border-bottom:1px solid var(--purple-soft);transition:color .2s,background .2s;}
+.jag-article .jag-toc-link:last-child{border-bottom:none;}
+.jag-article .jag-toc-link:hover{color:var(--jai-a);background:var(--purple-tint);}
+.jag-article article{flex:1;min-width:0;max-width:980px;padding:0 0 var(--space-2xl) var(--space-l);}
+.jag-article article h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;color:var(--color-ink);margin:var(--space-l) 0 var(--space-m);line-height:var(--line-height-heading);padding-bottom:var(--space-s);border-bottom:var(--border);}
+.jag-article article h3{font-family:var(--font-display);font-size:var(--font-size-sm);font-weight:600;color:var(--color-ink);margin:var(--space-l) 0 var(--space-s);line-height:var(--line-height-heading);text-transform:uppercase;letter-spacing:.08em;}
+.jag-article article h3.jag-sub-question{font-size:var(--font-size-h4);text-transform:none;letter-spacing:-0.01em;font-weight:700;border-bottom:none;padding-bottom:0;}
+.jag-article .jag-table-wrap{overflow-x:auto;margin:var(--space-m) 0 var(--space-l);border:var(--border);border-radius:var(--border-radius-sm);}
+.jag-article .jag-data-table{width:100%;border-collapse:collapse;font-size:var(--font-size-base);min-width:520px;}
+.jag-article .jag-data-table th{background:var(--purple-tint-2);color:var(--color-navy);font-family:var(--font-display);font-weight:700;font-size:0.8125rem;text-transform:uppercase;letter-spacing:.04em;text-align:left;padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--purple-soft);}
+.jag-article .jag-data-table td{padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--border-color);vertical-align:top;color:var(--color-ink-2);}
+.jag-article .jag-data-table tr:last-child td{border-bottom:none;}
+.jag-article .jag-data-table tr:nth-child(even) td{background:var(--color-cream);}
+.jag-article .jag-data-table td strong, .jag-article .jag-data-table th strong{color:var(--color-ink);}
+.jag-article .jag-cta{display:flex;align-items:center;justify-content:space-between;gap:var(--space-l);border:1.5px solid var(--color-red);border-radius:14px;background:var(--color-white);padding:var(--space-m) var(--space-l);margin:var(--space-l) 0;transition:box-shadow .2s;flex-wrap:wrap;}
+.jag-article .jag-cta:hover{box-shadow:0 6px 20px rgba(210,36,40,.1);}
+.jag-article .jag-cta-body{flex:1;min-width:0;}
+.jag-article .jag-cta-desc{font-size:var(--font-size-base);color:var(--color-ink-2);margin:0;line-height:1.55;}
+@media(max-width:580px){.jag-article .jag-cta{flex-direction:column;align-items:flex-start;}}
+.jag-article .jag-faq-item{border:var(--border);border-radius:var(--border-radius-sm);margin-bottom:3px;overflow:hidden;}
+.jag-article .jag-faq-item summary{display:flex;justify-content:space-between;align-items:center;padding:var(--space-s) var(--space-m);font-weight:600;color:var(--color-ink);cursor:pointer;font-size:var(--font-size-base);list-style:none;gap:var(--space-m);background:var(--color-white);transition:background .15s;}
+.jag-article .jag-faq-item summary:hover{background:var(--color-cream);}
+.jag-article .jag-faq-item summary::-webkit-details-marker{display:none;}
+@media(max-width:1060px){.jag-article .jag-toc-sidebar{display:none;}
+.jag-article .jag-page-wrapper{padding:0;max-width:100%;}
+.jag-article article{max-width:760px;margin:0 auto;padding:var(--space-xl) var(--space-l) var(--space-2xl);}}
+@media(max-width:768px){.jag-article .jag-article-header{padding:var(--space-l) var(--space-l) 0;}
+.jag-article .jag-article-header h1{font-size:clamp(1.75rem,5vw,2.4rem);}
+.jag-article article{padding:var(--space-l) var(--space-m) var(--space-2xl);}}
+@media(prefers-reduced-motion:reduce){.jag-article, .jag-article *, .jag-article *::before, .jag-article *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}}
+.jag-article .jag-callout-note{background:var(--color-light-blue);border-left:3px solid var(--color-teal);border-radius:var(--border-radius-sm);padding:.8rem 1rem;margin:var(--space-m) 0;}
+.jag-article .jag-callout-note-label{display:block;font-size:0.8125rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--color-navy);margin-bottom:var(--space-2xs);}
+.jag-article .jag-callout-note p{margin:0;}
+.jag-article .jag-callout-note ul{margin:0;padding-left:1.25rem;}
+.jag-article .jag-callout-note ul li:last-child{margin-bottom:0;}
+.jag-article .jag-article-list{margin:var(--space-m) 0 var(--space-l);}
+.jag-article .jag-article-list li{margin-bottom:.6rem;}
+.jag-article .jag-article-header h1 strong{color:inherit;font-weight:inherit;}
+.jag-article .jag-data-table caption{caption-side:top;text-align:left;font-weight:700;color:var(--color-ink);padding:var(--space-s) var(--space-m);}
+.jag-article .jag-summary-box p{margin:0;color:var(--color-ink);font-size:1.0625rem;line-height:1.6;}
+.jag-article .jag-faq-item{border:1px solid var(--color-border);border-radius:.5rem;padding:1rem 1.25rem;margin:0 0 .75rem;background:#fff;}
+.jag-article .jag-faq-q{font-size:1.0625rem;margin:0 0 .5rem;font-weight:600;}
+.jag-article .jag-faq-item p{margin:0;}
+.jag-article h2[id]{scroll-margin-top:24px;}
+.jag-article article h4.jag-minor-question{font-size:1.0625rem;font-weight:600;color:var(--color-ink-2);margin:var(--space-m) 0 var(--space-s);}
+.jag-article strong a{font-weight:700;}
+.jag-article .jag-case{text-transform:none;}
+@media(max-width:580px){.jag-article .jag-table-narrow{min-width:0;}.jag-article .jag-table-narrow th, .jag-article .jag-table-narrow td{padding:var(--space-s);overflow-wrap:break-word;}}
+</style>
+<div class="jag-article">
+<div class="jag-page-wrapper">
+
+  <aside class="jag-toc-sidebar" aria-label="Table of contents">
+    <div class="jag-toc-head"><span class="jag-toc-head-lbl">Contents</span></div>
+    <nav class="jag-toc-nav" aria-label="Article sections">
+      <a class="jag-toc-link" href="#jag-s1">What are spend analysis KPIs?</a>
+      <a class="jag-toc-link" href="#jag-s2">10 spend analysis metrics at a glance</a>
+      <a class="jag-toc-link" href="#jag-s3">What is the difference between cost savings and cost avoidance?</a>
+      <a class="jag-toc-link" href="#jag-s4">Measure how much spend you control and where it goes</a>
+      <a class="jag-toc-link" href="#jag-s5">Check that negotiated prices hold</a>
+      <a class="jag-toc-link" href="#jag-s6">See where supplier spend concentrates and how suppliers perform</a>
+      <a class="jag-toc-link" href="#jag-s7">Fix the data before you trust the formula</a>
+      <a class="jag-toc-link" href="#jag-s8">How often should you report spend analysis KPIs?</a>
+      <a class="jag-toc-link" href="#jag-s9">What does a spend analysis report look like?</a>
+      <a class="jag-toc-link" href="#jag-s10">Look beyond spend analysis</a>
+      <a class="jag-toc-link" href="#jag-s11">Frequently asked questions</a>
+      <a class="jag-toc-link" href="#jag-s12">Next steps</a>
+    </nav>
+  </aside>
+
+  <article>
+
+    <header class="jag-article-header">
+      <div class="jag-article-header-inner">
+        <div class="jag-article-tags">
+          <span class="jag-tag-pill">Spend Analysis</span>
+          <span class="jag-tag-pill">Spend Under Management</span>
+          <span class="jag-tag-pill">Supplier Performance</span>
+        </div>
+        <h1>Spend Analysis KPIs: 10 Metrics to Report (With Formulas)</h1>
+        <div class="jag-article-meta">
+          <span class="jag-meta-item">9 min read</span>
+          <span class="jag-meta-sep" aria-hidden="true">|</span>
+          <span class="jag-meta-item">By Prashanth Siripuram</span>
+          <span class="jag-meta-sep" aria-hidden="true">|</span>
+          <span class="jag-meta-item">Published: <time datetime="2026-12">December 2026</time></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="jag-callout-note jag-summary-box">
+      <span class="jag-callout-note-label">Summary</span>
+      <p><strong>Spend analysis KPIs show where your money goes, how much of it procurement controls and whether negotiated value reaches the budget.</strong> The 10 KPIs cover savings, spend control, contract prices and suppliers. Results depend on 3 choices: your spend base, your baselines and your savings rule.</p>
+    </div>
+    <div class="jag-callout-note">
+      <ul>
+        <li>Calculate 10 metrics and avoid common errors.</li>
+        <li>Separate cost savings from cost avoidance.</li>
+        <li>Check spend control, negotiated prices and suppliers.</li>
+        <li>Fix your data, set a schedule and build your report.</li>
+      </ul>
+    </div>
+    <p>For the basics, read <a href="https://www.jaggaer.com/blog/what-is-spend-analysis">what is spend analysis</a>. For the wider function, see the <a href="https://www.jaggaer.com/blog/important-areas-to-track-procurement-kpis">15 procurement KPIs to report</a>.</p>
+
+    <h2 id="jag-s1">What are spend analysis KPIs?</h2>
+    <p><strong>Spend analysis KPIs are measurable values that procurement and finance teams use to track, control and improve how an organization spends money.</strong> They cover savings, spend control, contract prices and suppliers. Each KPI needs a written formula, an agreed spend base, an owner and a target.</p>
+
+    <h2 id="jag-s2">10 spend analysis metrics at a glance</h2>
+    <div class="jag-table-wrap">
+      <table class="jag-data-table jag-table-narrow">
+        <caption>Spend analysis metrics and formulas</caption>
+        <thead><tr><th scope="col">KPI</th><th scope="col">Formula</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1. Savings rate</strong></td><td>Finance-validated savings ÷ addressable spend × 100</td></tr>
+          <tr><td><strong>2. Cost reduction</strong></td><td>(Baseline price − new price) × actual volume, plus spend eliminated</td></tr>
+          <tr><td><strong>3. Cost avoidance</strong></td><td>(Proposed cost − agreed cost) × actual volume, or the documented cost of an event avoided</td></tr>
+          <tr><td><strong>4. Spend under management</strong></td><td>Managed addressable spend ÷ total addressable spend × 100</td></tr>
+          <tr><td><strong>5. Maverick spend</strong></td><td>Maverick spend ÷ addressable spend × 100</td></tr>
+          <tr><td><strong>6. Contribution to total spend</strong></td><td>Category or supplier spend ÷ total spend × 100</td></tr>
+          <tr><td><strong>7. Contract compliance</strong></td><td>On-contract spend ÷ spend in categories with a contract × 100</td></tr>
+          <tr><td><strong>8. Purchase price variance (PPV)</strong></td><td>(Actual price − standard price) × quantity purchased</td></tr>
+          <tr><td><strong>9. Supplier concentration</strong></td><td>Spend with top 20% of suppliers ÷ total spend × 100</td></tr>
+          <tr><td><strong>10. Supplier performance</strong></td><td>Sum of (score × weight)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The examples below use one illustrative company with $100M in total quarterly spend. Procurement cannot influence $20M of it, such as taxes. <strong>The other $80M is addressable spend.</strong> KPIs 1, 4 and 5 judge procurement, so they use that base. KPIs 6 and 9 use total spend.</p>
+
+    <h2 id="jag-s3">What is the difference between cost savings and cost avoidance?</h2>
+    <p><strong>Cost savings lower what you actually spend against an agreed baseline, while cost avoidance stops a cost from rising or occurring.</strong> Report them separately.</p>
+    <p><strong>Set the baseline before you negotiate, because it decides every savings figure.</strong></p>
+    <ul class="jag-article-list">
+        <li><strong>Repeat purchase:</strong> Use the previous price.</li>
+        <li><strong>Market-priced purchase:</strong> Adjust that price for market changes, so a market drop does not count as savings.</li>
+        <li><strong>First purchase:</strong> Use an approved budget or comparable quotes, never one opening offer.</li>
+    </ul>
+    <p>Then agree on one counting rule with finance, because official definitions differ. <strong>The US Office of Management and Budget’s 2013 <a href="https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/circulars/A131/a131-122013.pdf" target="_blank" rel="noopener">Circular A-131</a>, which covers value engineering, counts spending below a projected cost as savings.</strong> A <strong><a href="https://files.gao.gov/reports/GAO-25-107398/index.html" target="_blank" rel="noopener">September 2025 US Government Accountability Office (GAO) report</a></strong> says US government category management counts “paying less” as avoidance.</p>
+    <p><strong>Use one rule: spending less than your baseline is savings, and stopping an increase is avoidance.</strong></p>
+    <h3 class="jag-sub-question">1. Savings rate</h3>
+    <p><strong>Savings rate shows how much of your addressable spend became savings that finance accepts.</strong></p>
+    <p><strong><a href="https://www.deloitte.com/us/en/about/press-room/deloitte-launches-2026-enterprise-cost-transformation-survey.html" target="_blank" rel="noopener">Deloitte’s 2026 survey</a> of 500 senior leaders found that only 14% “fully captured the value targeted by their highest-priority initiative last year.”</strong> The survey covers enterprise cost transformation.</p>
+    <ul class="jag-article-list">
+        <li><strong>Formula:</strong> Finance-validated savings ÷ addressable spend × 100</li>
+        <li><strong>Example:</strong> $1.2M (from KPI 2) ÷ $80M × 100 = 1.5%</li>
+        <li><strong>What skews it:</strong> Savings counted at signature may never reach your invoices.</li>
+        <li><strong>What to do:</strong> Track it monthly against your own trend.</li>
+    </ul>
+    <h3 class="jag-sub-question">2. Cost reduction</h3>
+    <p><strong>Cost reduction is your cost savings in dollars, the top number in your savings rate.</strong> It includes lower prices and purchases you chose to stop, not a drop in demand.</p>
+    <ul class="jag-article-list">
+        <li><strong>Formula:</strong> (Baseline price − new price) × actual volume, plus spend eliminated</li>
+        <li><strong>Example:</strong> ($10.00 − $9.20) × 1,000,000 units = $800,000. With $400,000 in stopped purchases, the total is $1.2M.</li>
+        <li><strong>What skews it:</strong> You use forecast volume. At 600,000 units, the price saving drops to $480,000.</li>
+        <li><strong>What to do:</strong> Recalculate when actual volumes arrive.</li>
+    </ul>
+    <h3 class="jag-sub-question">3. Cost avoidance</h3>
+    <p><strong>Cost avoidance captures increases, repairs, waste and rush orders you prevented.</strong></p>
+    <ul class="jag-article-list">
+        <li><strong>Formula:</strong> (Proposed cost − agreed cost) × actual volume, or the documented cost of an event avoided</li>
+        <li><strong>Example:</strong> A supplier asks for 8% more on $10M of spend, and you agree to 3%. You avoid $500,000, but spend still rises by $300,000.</li>
+        <li><strong>What skews it:</strong> You use an opening offer nobody expected to pay.</li>
+        <li><strong>What to do:</strong> Check the proposal against market prices, then save it. If the agreed cost is below your baseline, use the baseline instead.</li>
+    </ul>
+
+    <h2 id="jag-s4">Measure how much spend you control and where it goes</h2>
+    <p><strong>Savings are hard to defend on spend you do not control, because buyers can bypass the prices you negotiated.</strong> KPI 4 shows how much spend procurement manages, KPI 5 how much bypassed the process and KPI 6 where the money goes. The same purchase can be both unmanaged and maverick.</p>
+    <h3 class="jag-sub-question">4. Spend under management formula</h3>
+    <p><strong>Spend under management shows how much of your addressable spend procurement actively sources or manages.</strong></p>
+    <h4 class="jag-minor-question">How do you calculate spend under management?</h4>
+    <p><strong>Divide managed addressable spend by total addressable spend, then multiply by 100.</strong></p>
+    <ul class="jag-article-list">
+        <li><strong>Example:</strong> $56M ÷ $80M × 100 = 70%. The same $56M is 56% of total spend.</li>
+        <li><strong>What skews it:</strong> The rate can rise when a business unit leaves the base, or when a purchase order (PO) alone counts as managed.</li>
+        <li><strong>What to do:</strong> Write down what counts as managed, such as spend on contracts you negotiated. Then list every business unit the base includes.</li>
+    </ul>
+    <p><strong>The US Department of Veterans Affairs managed <a href="https://files.gao.gov/reports/GAO-25-107398/index.html" target="_blank" rel="noopener">91.7% of its contract obligations in fiscal 2024, up from 71.8% in fiscal 2019</a>, says GAO.</strong> That rate uses total contract obligations, not addressable spend.</p>
+    <p>The <strong><a href="https://www.ahrmm.org/system/files/media/file/2025/07/AHRMM-Keys-Finance-Spend-Under-Management-SUM.pdf" target="_blank" rel="noopener">Association for Health Care Resource &amp; Materials Management</a></strong> definition of spend under management leaves out salaries and interest payments. For deeper formulas, see <a href="https://www.jaggaer.com/blog/spend-analytics-optimization-visibility-kpis-control">spend analytics KPIs and visibility</a>.</p>
+    <h3 class="jag-sub-question">5. Maverick spend</h3>
+    <p><strong><a href="https://www.jaggaer.com/blog/5-tips-to-help-prevent-and-control-maverick-spend">Maverick spend</a> is any purchase made outside your agreed procurement process or contracts.</strong></p>
+    <ul class="jag-article-list">
+        <li><strong>Formula:</strong> Maverick spend ÷ addressable spend × 100</li>
+        <li><strong>Example:</strong> $6.4M ÷ $80M × 100 = 8%</li>
+        <li><strong>What skews it:</strong> Card purchases and invoices without a PO go uncounted. A very low rate can mean weak detection.</li>
+        <li><strong>How to find it:</strong> Look for invoices with no PO, or a PO dated after the invoice. Also check for non-preferred suppliers in contracted categories and orders split just below approval limits.</li>
+        <li><strong>What to do:</strong> Find the categories where maverick spend clusters, then fix the buying route. See how <a href="https://www.jaggaer.com/blog/ai-spend-management-reducing-unmanaged-spend">AI in spend management</a> can detect purchases outside contract. Have a person review each one.</li>
+    </ul>
+    <p>Use <a href="https://www.jaggaer.com/blog/spend-analytics-optimization-visibility-kpis-control">spend analytics KPIs and visibility</a> for the data checks.</p>
+    <h3 class="jag-sub-question">6. Contribution to total spend</h3>
+    <p><strong>This KPI shows which items, categories and suppliers take the most money.</strong></p>
+    <ul class="jag-article-list">
+        <li><strong>Formula:</strong> Category or supplier spend ÷ total spend × 100</li>
+        <li><strong>Example:</strong> $12M on packaging ÷ $100M × 100 = 12%</li>
+        <li><strong>What skews it:</strong> One supplier is recorded under several names, or purchases sit in the wrong category.</li>
+        <li><strong>What to do:</strong> Start with large categories that score low on KPIs 4 and 7, then negotiate or consolidate.</li>
+    </ul>
+
+    <h2 id="jag-s5">Check that negotiated prices hold</h2>
+    <p>Contract compliance and PPV show whether negotiated prices hold. <strong>You need both, because agreed savings can disappear after signature.</strong></p>
+    <h3 class="jag-sub-question">7. Contract compliance</h3>
+    <p><strong>Contract compliance checks whether buyers use the contract and whether suppliers honor the price.</strong></p>
+    <ul class="jag-article-list">
+        <li><strong>Formula:</strong> On-contract spend ÷ spend in categories with a contract × 100</li>
+        <li><strong>Price check:</strong> Orders paid at the contract price ÷ orders placed under contract × 100</li>
+        <li><strong>Example:</strong> $45M ÷ $50M × 100 = 90% on contract. If 9,500 of 10,000 contract orders were paid at the agreed price, the price check gives 95%.</li>
+        <li><strong>What skews it:</strong> The invoice is ignored, which hides orders on the right contract at the wrong price.</li>
+        <li><strong>What to do:</strong> Compare invoiced and contract prices monthly, and recover the difference.</li>
+    </ul>
+    <p>See also <a href="https://www.jaggaer.com/blog/contract-management-kpis">contract management KPIs</a> and the price checks in <a href="https://www.jaggaer.com/blog/spend-analytics-optimization-visibility-kpis-control">spend analytics KPIs and visibility</a>.</p>
+    <h3 class="jag-sub-question">8. Purchase price variance formula</h3>
+    <p><strong>PPV shows the dollar effect of paying more or less than your standard price.</strong> A positive result means you paid more than standard.</p>
+    <ul class="jag-article-list">
+        <li><strong>Formula:</strong> (Actual price − standard price) × quantity purchased</li>
+        <li><strong>Example:</strong> ($4.75 − $4.50) × 240,000 units = $60,000 unfavorable</li>
+        <li><strong>What skews it:</strong> The standard is outdated or was set for a different volume.</li>
+        <li><strong>What to do:</strong> Refresh standards on a set date. Read a favorable PPV beside volume, because bulk discounts can hide overbuying.</li>
+    </ul>
+
+    <h2 id="jag-s6">See where supplier spend concentrates and how suppliers perform</h2>
+    <p><strong>Supplier concentration shows your buying power and dependence, and supplier performance shows whether suppliers deserve the volume.</strong></p>
+    <h3 class="jag-sub-question">9. Supplier concentration</h3>
+    <p><strong>Supplier concentration shows how much of your spend sits with your largest suppliers.</strong></p>
+    <ul class="jag-article-list">
+        <li><strong>Formula:</strong> Spend with top 20% of suppliers ÷ total spend × 100</li>
+        <li><strong>Example:</strong> The top 80 of 400 suppliers hold $78M. That gives $78M ÷ $100M × 100 = 78%.</li>
+        <li><strong>What skews it:</strong> Teams treat the 80/20 rule of thumb as a target.</li>
+        <li><strong>What to do:</strong> Review it by category. Consolidate where you have too many suppliers, and flag single-source categories.</li>
+    </ul>
+    <h3 class="jag-sub-question">10. Supplier performance</h3>
+    <p><strong>Supplier performance combines price, delivery, quality and service into one weighted score.</strong></p>
+    <ul class="jag-article-list">
+        <li><strong>Formula:</strong> Sum of (score × weight)</li>
+        <li><strong>Example:</strong> Score each measure out of 100. Price 90 × 25%, delivery 78 (its on-time percentage) × 30%, quality 95 × 30% and service 80 × 15% give 86.4.</li>
+        <li><strong>What skews it:</strong> A score of 86.4 hides that 22% of orders arrived late.</li>
+        <li><strong>What to do:</strong> Set a minimum for each measure. For the full set, see <a href="https://www.jaggaer.com/blog/supplier-performance-management-kpis">supplier performance management KPIs</a>.</li>
+    </ul>
+
+    <h2 id="jag-s7">Fix the data before you trust the formula</h2>
+    <p>Duplicate suppliers, wrong categories and missing spend break your spend analysis KPIs. <strong>In ProcureAbility’s 2026 study of 160 senior procurement leaders, <a href="https://www.prnewswire.com/news-releases/procureability-cpo-benchmark-study-finds-procurement-expectations-outpacing-organizational-readiness-302873422.html" target="_blank" rel="noopener">51% named data quality as the top gap in analytics</a>.</strong> Run 4 checks first:</p>
+    <ol class="jag-article-list">
+        <li>Each supplier has one record.</li>
+        <li>Finance, procurement and business units share one category list.</li>
+        <li>Spend data covers POs, cards and invoices.</li>
+        <li>PO, invoice and contract lines match.</li>
+    </ol>
+    <p><a href="https://www.jaggaer.com/blog/ai-spend-management-reducing-unmanaged-spend">AI in spend management</a> can cleanse, deduplicate and classify spend data. <strong>Have a person approve the changes.</strong></p>
+
+    <h2 id="jag-s8">How often should you report spend analysis KPIs?</h2>
+    <p><strong>Report most spend analysis KPIs monthly, and contribution to total spend and supplier concentration quarterly.</strong> Wait until finance closes the books, so late invoices are included.</p>
+    <p>For KPI 10, the schedule depends on how much you rely on each supplier. Strategic suppliers are hard to replace. Core suppliers are used often but easier to replace. Tail suppliers are small and used occasionally.</p>
+    <div class="jag-table-wrap">
+      <table class="jag-data-table">
+        <caption>Reporting cadence by KPI</caption>
+        <thead><tr><th scope="col">Cadence</th><th scope="col"><span class="jag-case">KPIs</span></th><th scope="col">Suggested owner</th><th scope="col">Audience</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Monthly</strong></td><td>1, 2, 3, 4, 5, 7 and 8, plus 10 for strategic suppliers</td><td>Category leads</td><td>Procurement and finance</td></tr>
+          <tr><td><strong>Quarterly</strong></td><td>6 and 9, plus 10 for core suppliers</td><td>Head of procurement</td><td>CFO and executive team</td></tr>
+          <tr><td><strong>When a problem arises</strong></td><td>10 for tail suppliers</td><td>Category leads</td><td>Procurement</td></tr>
+          <tr><td><strong>Yearly</strong></td><td>Definitions, baselines and targets</td><td>Head of procurement</td><td>Procurement and finance</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Use your spend analysis KPIs to guide your <a href="https://www.jaggaer.com/solutions/spend-management-software">spend management</a> plan.</p>
+
+    <h2 id="jag-s9">What does a spend analysis report look like?</h2>
+    <p><strong>A useful report shows each result, what it means and what to do next.</strong> This sample uses our example company.</p>
+    <div class="jag-table-wrap">
+      <table class="jag-data-table">
+        <caption>Sample quarter-end report</caption>
+        <thead><tr><th scope="col">KPI</th><th scope="col">Result</th><th scope="col">Last quarter</th><th scope="col">What it means</th><th scope="col">Next step</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1. Savings rate and 2. Cost reduction</strong></td><td>1.5%, or $1.2M</td><td>1.3%, or $1.04M</td><td>A third came from stopped purchases, not better prices.</td><td>Check that those purchases stay stopped.</td></tr>
+          <tr><td><strong>3. Cost avoidance</strong></td><td>$500,000</td><td>$350,000</td><td>Spend still rose $300,000.</td><td>Report it separately.</td></tr>
+          <tr><td><strong>4. Spend under management</strong></td><td>70%</td><td>68%</td><td>Procurement still does not manage $24M.</td><td>Start with the largest category.</td></tr>
+          <tr><td><strong>5. Maverick spend</strong></td><td>8%</td><td>7%</td><td>More buying bypasses the process.</td><td>Find where it clusters.</td></tr>
+          <tr><td><strong>6. Contribution to total spend</strong></td><td>12%</td><td>11%</td><td>Packaging takes a larger share.</td><td>Check if price or volume rose.</td></tr>
+          <tr><td><strong>7. Contract compliance</strong></td><td>90%, with a 95% price check</td><td>91% and 95%</td><td>Buyers spent $5M off contract, and 500 orders missed the agreed price.</td><td>Redirect buyers, and recover the price difference.</td></tr>
+          <tr><td><strong>8. PPV</strong></td><td>$60,000 unfavorable</td><td>$45,000 unfavorable</td><td>The gap to standard is widening.</td><td>Check the standard first.</td></tr>
+          <tr><td><strong>9. Supplier concentration</strong></td><td>78%</td><td>76%</td><td>Dependence on 80 suppliers is growing.</td><td>Flag single-source categories.</td></tr>
+          <tr><td><strong>10. Supplier performance</strong></td><td>86.4</td><td>87.3</td><td>Late delivery pulled the score down.</td><td>Set a delivery minimum.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Read the results together: the first priority is the $24M procurement does not manage.</strong> It is the largest gap, and maverick spend is rising too.</p>
+
+    <h2 id="jag-s10">Look beyond spend analysis</h2>
+    <p><strong>Spend analysis KPIs do not measure process speed, full supply risk or AI value.</strong> Add those from the <a href="https://www.jaggaer.com/blog/important-areas-to-track-procurement-kpis">15 procurement KPIs to report</a>.</p>
+
+    <h2 id="jag-s11">Frequently asked questions</h2>
+    <div class="jag-faq-item">
+      <h3 class="jag-faq-q">How do you calculate spend under management?</h3>
+      <p><strong>The spend under management formula divides managed addressable spend by total addressable spend, then multiplies by 100.</strong> For several business units, add up their spend before dividing, because averaging their rates misleads. If one unit manages $9M of $10M and another $10M of $40M, the result is 38%, not 57.5%. For the version based on total spend, see <a href="https://www.jaggaer.com/blog/spend-analytics-optimization-visibility-kpis-control">spend analytics KPIs and visibility</a>.</p>
+    </div>
+    <div class="jag-faq-item">
+      <h3 class="jag-faq-q">What is the difference between cost savings and cost avoidance?</h3>
+      <p><strong>Cost savings lower what you pay against a baseline, while cost avoidance stops an increase.</strong> One deal can produce both. A supplier charging $100 a unit asks for $110, and you agree to $95. Of that $15 gap, count $5 as savings and $10 as avoidance, so the same dollars are not counted twice.</p>
+    </div>
+    <div class="jag-faq-item">
+      <h3 class="jag-faq-q">How often should you report spend analysis <span class="jag-case">KPIs</span>?</h3>
+      <p><strong>Report most spend analysis KPIs monthly.</strong> Contribution to total spend and supplier concentration change more slowly, so quarterly is enough. If your buying is seasonal, compare each month with the same month last year. When a definition changes, recalculate earlier results so the trend stays comparable.</p>
+    </div>
+    <div class="jag-faq-item">
+      <h3 class="jag-faq-q">What is a good result for a spend analysis KPI?</h3>
+      <p><strong>A good result improves on your own trend, using the same formula and spend base each time.</strong> Set your target from that trend, and review it yearly. Use another company’s figure only when its definitions match yours.</p>
+    </div>
+
+    <h2 id="jag-s12">Next steps</h2>
+    <p><strong>Reliable spend analysis KPIs start with 3 choices: your spend base, your baselines and your savings rule.</strong> Get finance to approve them, then fix the data. Act on the largest gap first.</p>
+    <div class="jag-cta">
+      <div class="jag-cta-body">
+        <p class="jag-cta-desc">See how <a href="https://www.jaggaer.com/solutions/spend-analytics">spend analytics software</a> combines spend from any ERP across every business unit, then classifies it with confidence scores shown inline.</p>
+      </div>
+    </div>
+
+  </article>
+
+</div>
+</div>
