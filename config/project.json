@@ -4427,11 +4427,11 @@
               "title": "Supplier Diversity Statistics for 2027",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "revisions",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 2,
+              "revision_count": 3,
               "primary_keyword": "supplier diversity statistics",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -4460,10 +4460,15 @@
                   "stage": "revisions",
                   "ts": "2026-12-17T15:08:15.582Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-30T05:39:49.849Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-17T15:08:15.582Z",
-              "last_updated_by": "m-72umx",
+              "last_updated": "2026-12-30T05:39:49.848Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Supplier_Diversity_Statistics_2027_Rebuild.pdf",
@@ -4474,10 +4479,10 @@
               ],
               "brief_last_updated": "2026-12-03T10:17:03.454Z",
               "deliverable_ext": "html",
-              "return_to_stage": "ed-review",
-              "revisions_from": "ed-review",
-              "last_upload": "2026-12-17T10:29:01.462Z",
-              "last_upload_by": "jason"
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-30T05:39:49.848Z",
+              "last_upload_by": "orlagh"
             },
             {
               "id": "piece-lz8974",
