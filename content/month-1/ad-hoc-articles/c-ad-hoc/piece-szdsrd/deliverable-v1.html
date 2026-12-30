@@ -1,0 +1,370 @@
+<!-- uploaded by orlagh at 2026-12-30T06:58:28.192Z -->
+<!-- piece: AI Category Management: 7 Use Cases for Procurement Teams -->
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Category Management: 7 Use Cases for Procurement Teams</title>
+<meta name="description" content="See 7 ways AI helps category managers forecast demand, model scenarios, track supplier risk and draft strategy, and where people decide.">
+<link rel="canonical" href="https://www.jaggaer.com/blog/ai-powered-category-management">
+<meta property="og:title" content="AI Category Management: 7 Use Cases for Procurement Teams">
+<meta property="og:description" content="See 7 ways AI helps category managers forecast demand, model scenarios, track supplier risk and draft strategy, and where people decide.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.jaggaer.com/blog/ai-powered-category-management">
+<meta property="og:site_name" content="Jaggaer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Category Management: 7 Use Cases for Procurement Teams">
+<meta name="twitter:description" content="See 7 ways AI helps category managers forecast demand, model scenarios, track supplier risk and draft strategy, and where people decide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Plus+Jakarta+Sans:wght@500..800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "AI Category Management: 7 Use Cases for Procurement Teams", "description": "See 7 ways AI helps category managers forecast demand, model scenarios, track supplier risk and draft strategy, and where people decide.", "datePublished": "2026-02-23", "inLanguage": "en-US", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.jaggaer.com/blog/ai-powered-category-management"}, "author": {"@type": "Person", "name": "Visnja Radosavljevic"}, "publisher": {"@type": "Organization", "name": "Jaggaer", "url": "https://www.jaggaer.com"}, "dateModified": "2026-12-30"}
+</script>
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is AI category management?", "acceptedAnswer": {"@type": "Answer", "text": "It is category management in which AI models do the data-heavy work, such as reading invoice lines and scanning supplier news. For example, a category manager can ask which suppliers drove last quarter’s price rises and get an answer drawn from the spend data. People still own the strategy and its approval."}}, {"@type": "Question", "name": "How is AI used in category management?", "acceptedAnswer": {"@type": "Answer", "text": "Teams use AI in category management to classify spend, forecast demand and prices, monitor supplier risk and model scenarios. For example, a model can flag that a key supplier’s deliveries are slipping, so the category manager can line up a backup source before stock runs short."}}, {"@type": "Question", "name": "Can AI replace a category manager?", "acceptedAnswer": {"@type": "Answer", "text": "No. AI can take over data preparation and first drafts, but it cannot own supplier relationships, weigh trade-offs or answer for a decision. The role shifts toward judgment, negotiation and stakeholder work, so teams should plan for that change."}}, {"@type": "Question", "name": "What data does AI category management need?", "acceptedAnswer": {"@type": "Answer", "text": "Start with spend data. Map invoice and purchase order lines to one category taxonomy and merge duplicate supplier records, so each supplier appears once. Then add contract terms, demand plans and market price indices."}}]}
+</script>
+
+<style>
+:root {
+  --color-ink:         #0B0D12;
+  --color-ink-2:       #3a3f4a;
+  --color-ink-3:       #6a7180;
+  --color-red:         #D22428;
+  --color-grey:        #3F434F;
+  --color-border:      #dce0e8;
+  --color-cream:       #eef0f3;
+  --color-light-grey:  #dce0e8;
+  --color-light-blue:  #E9EFF4;
+  --color-white:       #ffffff;
+  --color-teal:        #4D8194;
+  --color-navy:        #1B3A5C;
+  --jai-a:             #5300CE;
+  --purple-tint:       #EAE2F8;
+  --purple-tint-2:     #E0D4F4;
+  --purple-soft:       #D4C4F0;
+  --purple-tint-3:     #F6F2FC;
+  --jai-b:             #E22B83;
+  --jai-gradient:      linear-gradient(90deg, #5300CE 0%, #E22B83 100%);
+  --font-base:         Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display:      'Plus Jakarta Sans', var(--font-base);
+  --font-size-xs:      0.8125rem;
+  --font-size-sm:      0.8125rem;
+  --font-size-base:    1rem;
+  --font-size-lg:      1rem;
+  --font-size-h5:      clamp(1rem, 0.95rem + 0.23vw, 1.13rem);
+  --font-size-h4:      clamp(1.2rem, 1.13rem + 0.38vw, 1.41rem);
+  --font-size-h3:      clamp(1.44rem, 1.32rem + 0.58vw, 1.76rem);
+  --font-size-h2:      clamp(1.73rem, 1.56rem + 0.85vw, 2.2rem);
+  --font-size-h1:      clamp(2rem, calc(1.72rem + 1.05vw), 2.25rem);
+  --font-weight-heading: 600;
+  --line-height-base:  1.7;
+  --line-height-heading: 1.15;
+  --space-2xs: 0.44rem;
+  --space-xs:  0.67rem;
+  --space-s:   clamp(0.75rem, 0.68rem + 0.37vw, 1rem);
+  --space-m:   clamp(1rem, 0.85rem + 0.74vw, 1.5rem);
+  --space-l:   clamp(1.5rem, 1.28rem + 1.11vw, 2.25rem);
+  --space-xl:  clamp(2rem, 1.59rem + 2.04vw, 3.38rem);
+  --space-2xl: clamp(3rem, 2.39rem + 3.05vw, 5.06rem);
+  --border-radius: 1rem;
+  --border-radius-sm: 0.5rem;
+  --border-color: #dce0e8;
+  --border: 1px solid var(--border-color);
+  interpolate-size: allow-keywords;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-base);font-size:var(--font-size-base);line-height:var(--line-height-base);color:var(--color-ink-2);background:var(--color-white);-webkit-font-smoothing:antialiased;}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-display);font-weight:var(--font-weight-heading);line-height:var(--line-height-heading);color:var(--color-ink);letter-spacing:-0.01em;}
+h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;}
+h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;}
+p{color:var(--color-ink-2);line-height:var(--line-height-base);margin-bottom:var(--space-m);font-size:var(--font-size-base);}
+p:last-child{margin-bottom:0;}
+a{color:var(--color-teal);text-decoration:none;border-bottom:1px solid #4D819440;transition:color .2s,border-color .2s;font-weight:400;}
+a:hover{color:var(--color-navy);border-bottom-color:var(--color-navy);}
+ul,ol{padding-left:1.25rem;margin-bottom:var(--space-m);}
+ul li,ol li{color:var(--color-ink-2);font-size:var(--font-size-base);line-height:1.65;margin-bottom:.3rem;}
+strong{color:var(--color-ink-3);font-weight:700;}
+.section-divider{border:none;border-top:var(--border);margin:var(--space-l) 0 0;}
+
+/* Article Header */
+.article-header{padding-top:var(--space-l);margin-bottom:var(--space-m);}
+.article-header-inner{max-width:980px;}
+.article-tags{display:flex;gap:.5rem;margin-bottom:var(--space-m);flex-wrap:wrap;}
+.tag-pill{display:inline-flex;align-items:center;font-family:var(--font-display);font-size:0.8125rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--color-navy);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:999px;padding:.4rem .9rem;}
+.article-header h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;line-height:var(--line-height-heading);color:var(--color-ink);max-width:980px;}
+.article-meta{display:flex;align-items:center;gap:var(--space-m);margin-top:var(--space-s);padding:.3rem var(--space-m);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:var(--border-radius-sm);flex-wrap:wrap;}
+.meta-item{display:flex;align-items:center;gap:var(--space-2xs);font-size:0.8125rem;color:var(--color-ink-2);font-weight:400;}
+.meta-sep{color:var(--color-light-grey);font-size:1rem;line-height:1;}
+
+/* Page Layout */
+.page-wrapper{display:flex;align-items:flex-start;max-width:1480px;margin:0 auto;padding:0 var(--space-m) 0 0;gap:0;}
+
+/* TOC Sidebar */
+.toc-sidebar{width:230px;flex-shrink:0;position:sticky;top:30px;max-height:calc(100vh - 60px);overflow-y:auto;padding:0 var(--space-s) var(--space-l) var(--space-m);scrollbar-width:thin;}
+.toc-sidebar::-webkit-scrollbar{width:3px;}
+.toc-sidebar::-webkit-scrollbar-thumb{background:var(--border-color);}
+.toc-head{background:var(--purple-tint-2);padding:var(--space-xs) var(--space-m);margin-bottom:4px;border-radius:var(--border-radius-sm) var(--border-radius-sm) 0 0;}
+.toc-head-lbl{font-family:var(--font-display);font-size:0.8125rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--jai-a);display:block;}
+.toc-nav{display:flex;flex-direction:column;background:var(--purple-tint-3);border:1px solid var(--purple-soft);border-top:none;border-radius:0 0 var(--border-radius-sm) var(--border-radius-sm);}
+.toc-link{display:block;padding:var(--space-xs) var(--space-m);font-size:0.8125rem;font-weight:400;color:var(--color-ink-3);text-decoration:none;line-height:1.4;border:none;border-bottom:1px solid var(--purple-soft);transition:color .2s,background .2s;}
+.toc-link:last-child{border-bottom:none;}
+.toc-link:hover{color:var(--jai-a);background:var(--purple-tint);}
+.toc-link.active{color:var(--jai-a);font-weight:600;background:var(--purple-tint);border-left:2px solid var(--jai-a);}
+
+/* Article Body */
+article{flex:1;min-width:0;max-width:980px;padding:0 0 var(--space-2xl) var(--space-l);}
+article h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;color:var(--color-ink);margin:var(--space-l) 0 var(--space-m);line-height:var(--line-height-heading);padding-bottom:var(--space-s);border-bottom:var(--border);}
+article h3{font-family:var(--font-display);font-size:var(--font-size-sm);font-weight:600;color:var(--color-ink);margin:var(--space-l) 0 var(--space-s);line-height:var(--line-height-heading);text-transform:uppercase;letter-spacing:.08em;}
+article h3.sub-question{font-size:var(--font-size-h4);text-transform:none;letter-spacing:-0.01em;font-weight:700;border-bottom:none;padding-bottom:0;}
+
+/* Comparison / data tables */
+.table-wrap{overflow-x:auto;margin:var(--space-m) 0 var(--space-l);border:var(--border);border-radius:var(--border-radius-sm);}
+.data-table{width:100%;border-collapse:collapse;font-size:var(--font-size-base);min-width:520px;}
+.data-table th{background:var(--purple-tint-2);color:var(--color-navy);font-family:var(--font-display);font-weight:700;font-size:0.8125rem;text-transform:uppercase;letter-spacing:.04em;text-align:left;padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--purple-soft);}
+.data-table td{padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--border-color);vertical-align:top;color:var(--color-ink-2);}
+.data-table tr:last-child td{border-bottom:none;}
+.data-table tr:nth-child(even) td{background:var(--color-cream);}
+.data-table td strong,.data-table th strong{color:var(--color-ink);}
+
+/* CTA block */
+.jag-cta{display:flex;align-items:center;justify-content:space-between;gap:var(--space-l);border:1.5px solid var(--color-red);border-radius:14px;background:var(--color-white);padding:var(--space-m) var(--space-l);margin:var(--space-l) 0;transition:box-shadow .2s;flex-wrap:wrap;}
+.jag-cta:hover{box-shadow:0 6px 20px rgba(210,36,40,.1);}
+.jag-cta-body{flex:1;min-width:0;}
+.jag-cta-head{font-size:var(--font-size-base);font-weight:700;color:var(--color-ink);margin:0 0 .3rem;line-height:1.4;}
+.jag-cta-desc{font-size:var(--font-size-base);color:var(--color-ink-3);margin:0;line-height:1.55;}
+.jag-cta-btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-base);font-size:var(--font-size-base);font-weight:700;color:#fff;background:var(--color-red);padding:.65rem 1.4rem;text-decoration:none;border:none;white-space:nowrap;text-align:center;line-height:1.4;flex-shrink:0;border-radius:8px;transition:background .2s;}
+.jag-cta-btn:hover{background:var(--color-grey);color:#fff;border-bottom:none;}
+@media(max-width:580px){.jag-cta{flex-direction:column;align-items:flex-start;}.jag-cta-btn{align-self:stretch;text-align:center;}}
+
+/* FAQ */
+.faq-item{border:var(--border);border-radius:var(--border-radius-sm);margin-bottom:3px;overflow:hidden;}
+.faq-item summary{display:flex;justify-content:space-between;align-items:center;padding:var(--space-s) var(--space-m);font-weight:600;color:var(--color-ink);cursor:pointer;font-size:var(--font-size-base);list-style:none;gap:var(--space-m);background:var(--color-white);transition:background .15s;}
+.faq-item summary:hover{background:var(--color-cream);}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-icon{font-size:1.1rem;color:var(--color-teal);flex-shrink:0;line-height:1;}
+.faq-body{padding:var(--space-s) var(--space-m) var(--space-m);font-size:var(--font-size-base);color:var(--color-ink-2);line-height:1.65;border-top:var(--border);background:var(--color-white);}
+
+/* Responsive */
+@media(max-width:1060px){.toc-sidebar{display:none;}.page-wrapper{padding:0;max-width:100%;}article{max-width:760px;margin:0 auto;padding:var(--space-xl) var(--space-l) var(--space-2xl);}}
+@media(max-width:768px){.article-header{padding:var(--space-l) var(--space-l) 0;}.article-header h1{font-size:clamp(1.75rem,5vw,2.4rem);}article{padding:var(--space-l) var(--space-m) var(--space-2xl);}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}}
+
+.summary-box{background:var(--purple-tint-3);border:1px solid var(--purple-soft);border-left:3px solid var(--jai-a);border-radius:var(--border-radius-sm);padding:var(--space-m);margin:0 0 var(--space-m);}
+.summary-label{display:block;font-family:var(--font-display);font-size:0.8125rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--jai-a);margin-bottom:var(--space-2xs);}
+.summary-box p{margin:0;color:var(--color-ink);font-size:1.0625rem;}
+.summary-box strong{color:#0B0D12;}
+.jag-cta-note{color:var(--color-ink-2);}
+
+/* Additions for this article */
+.article-list{margin:var(--space-m) 0 var(--space-l);}
+.article-list li{margin-bottom:.6rem;}
+
+/* Additions for this article */
+article strong{color:#0B0D12;}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+.data-table th:first-child,.data-table td:first-child{min-width:10rem;}
+.jag-cta-btn{white-space:normal;max-width:100%;}
+</style>
+
+</head>
+<body>
+
+<div id="progress-bar" style="position:fixed;top:0;left:0;width:0%;height:3px;background:var(--color-red);z-index:1000;"></div>
+
+<div class="page-wrapper">
+
+  <aside class="toc-sidebar" aria-label="Table of Contents">
+    <div class="toc-head"><span class="toc-head-lbl">Contents</span></div>
+    <nav class="toc-nav" aria-label="Article sections">
+      <a class="toc-link" href="#s1">What is AI category management?</a>
+      <a class="toc-link" href="#s2">What is intelligent category management?</a>
+      <a class="toc-link" href="#s3">How is AI used in category management?</a>
+      <a class="toc-link" href="#s4">Where AI fits in the category management process</a>
+      <a class="toc-link" href="#s5">Artificial intelligence category management: Where people decide</a>
+      <a class="toc-link" href="#s6">What data does AI category management need?</a>
+      <a class="toc-link" href="#faq">Frequently asked questions</a>
+      <a class="toc-link" href="#next">Next steps</a>
+    </nav>
+  </aside>
+
+  <article>
+
+    <header class="article-header">
+      <div class="article-header-inner">
+        <div class="article-tags">
+          <span class="tag-pill">Category Management</span>
+          <span class="tag-pill">AI in Procurement</span>
+        </div>
+        <h1>AI Category Management: 7 Use Cases for Procurement Teams</h1>
+        <div class="article-meta">
+          <span class="meta-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 7 min read</span>
+          <span class="meta-sep" aria-hidden="true">|</span>
+          <span class="meta-item">Published: <time datetime="2026-12">December 2026</time></span>
+          <span class="meta-sep" aria-hidden="true">|</span>
+          <span class="meta-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> By Visnja Radosavljevic</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="summary-box">
+      <span class="summary-label">Summary</span>
+      <p>AI category management uses machine learning and generative AI to classify spend, forecast demand and prices, monitor supplier risk and draft category strategy. It speeds up the analysis behind each decision. People still set the strategy, weigh the trade-offs and approve every major decision.</p>
+    </div>
+    <p>Artificial intelligence category management does not change the discipline itself. It changes how fast a category manager can move from data to a decision. This post covers 7 uses of AI in category management, the data each one needs and where human judgment stays essential. For the basics of the discipline, start with our <a href="https://www.jaggaer.com/blog/category-management-procurement-guide">category management guide</a>. To see these capabilities in one workflow, explore our <a href="https://www.jaggaer.com/solutions/category-management">category management software</a>.</p>
+    <hr class="section-divider">
+    <h2 id="s1">What is AI category management?</h2>
+    <p><strong>It is the use of AI models to support each step of category work, from spend analysis to strategy review.</strong> Machine learning finds patterns in spend, price and supplier data. Generative AI turns that analysis into drafts, summaries and answers to plain-language questions. The category manager reviews the output, adds context and decides.</p>
+    <p>A newer layer is the AI agent. An agent can run a sequence of tasks, such as gathering data, comparing suppliers and preparing a sourcing event. It then hands the result to a person for approval.</p>
+    <hr class="section-divider">
+    <h2 id="s2">What is intelligent category management?</h2>
+    <p><strong>Intelligent category management builds on classic category management and adds analytics and AI for continuous, evidence-based decisions.</strong> Classic programs often refresh strategy once a year from manual analysis. With AI, intelligent category management keeps the analysis current, so strategy can change when markets do.</p>
+    <p>The aim is decision support, not decision replacement. Category management remains a stakeholder discipline shaped by experience, context and trade-offs.</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <caption class="visually-hidden">Classic versus intelligent category management</caption>
+        <thead><tr><th>Area</th><th>Classic category management</th><th>Intelligent category management</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Data refresh</strong></td><td>Typically quarterly or annual extracts</td><td>Continuous feeds from spend, supplier and market sources</td></tr>
+          <tr><td><strong>Analysis</strong></td><td>Often manual work in spreadsheets</td><td>Automated classification, forecasts and alerts</td></tr>
+          <tr><td><strong>Strategy updates</strong></td><td>Typically an annual review cycle</td><td>Updated when market or supplier signals change</td></tr>
+          <tr><td><strong>Risk view</strong></td><td>Typically point-in-time assessments</td><td>Ongoing monitoring with early warnings</td></tr>
+          <tr><td><strong>Category manager role</strong></td><td>Often data preparation and reporting</td><td>Judgment, negotiation and stakeholder alignment</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <hr class="section-divider">
+    <h2 id="s3">How is AI used in category management?</h2>
+    <p><strong>AI is used in category management for 7 main tasks: 5 rely mostly on machine learning and 2 on generative AI.</strong> Start with the first 2, because every later use case depends on clean, classified data.</p>
+    <h3 class="sub-question" id="s3-ml">ML category management: Classify, forecast and monitor</h3>
+    <p>Machine learning category management learns from historical data and improves as more data arrives. It suits repeatable analysis at scale.</p>
+    <p><strong>1. Spend classification.</strong> Models sort invoice and purchase order lines into a category taxonomy, even when descriptions are vague. Category managers then see their true spend by supplier, region and business unit.</p>
+    <p><strong>2. Demand and price forecasting.</strong> Models combine past volumes, demand plans and commodity indices to project needs and prices. A category manager can time a sourcing event before a forecast price rise.</p>
+    <p><strong>3. Market intelligence.</strong> AI scans price indices, news and supplier signals and flags what matters for each category. This is the core of <a href="https://www.jaggaer.com/solutions/category-intelligence">category intelligence</a>: turning market and supplier data into a view of cost drivers for each category.</p>
+    <p><strong>4. Supplier risk monitoring.</strong> Models watch financial, geographic, compliance and delivery signals across the supply base. Alerts reach the category manager before a weak signal becomes a disruption.</p>
+    <p><strong>5. Scenario modeling.</strong> Teams test what-if questions, such as a 10% price increase, a lost supplier or a shift to dual sourcing. The model shows cost and risk effects, so trade-offs are explicit before a decision.</p>
+    <h3 class="sub-question" id="s3-gen">Generative AI category management: Draft and report</h3>
+    <p>Generative AI works with language: it drafts, summarizes and answers questions. This is what people mean by gen AI category management, and in GPT category management a ChatGPT-style assistant does the work through a chat window.</p>
+    <p><strong>6. Strategy drafting.</strong> An assistant drafts a first version of a <a href="https://www.jaggaer.com/solutions/category-strategy">category strategy</a> from spend, market and supplier inputs. It can fill a Kraljic or SWOT structure, which the category manager then edits and validates.</p>
+    <p><strong>7. Reporting and performance tracking.</strong> AI summarizes savings, compliance and supplier performance in plain language. Managers can ask a question and get an answer from the data behind a <a href="https://www.jaggaer.com/blog/category-management-tools-dashboards">category management dashboard</a>.</p>
+    <p>Generative AI can state wrong facts with confidence. Check every figure in a draft against the source data. Keep confidential supplier prices out of public assistants that may store or reuse what you enter.</p>
+    <p><strong>McKinsey says its client work shows AI category agents adding 5% to 20% more value across procurement functions</strong>, in its <a href="https://www.mckinsey.com/capabilities/operations/our-insights/operations-blog/the-future-of-category-management-the-power-of-ai-category-agents" target="_blank" rel="noopener">April 2025 article on AI category agents</a>. It also cites 15% to 30% efficiency gains from automating work that adds no value.</p>
+    <h3 class="sub-question" id="s3-ex">How the use cases work together: An example</h3>
+    <p>Take a corrugated packaging category, as an illustration. Classification shows spend spread across 14 suppliers in 3 regions. A forecast links box prices to a containerboard price index and flags a likely rise next quarter. Risk monitoring shows 1 supplier with growing delivery delays.</p>
+    <p>Scenario modeling then compares consolidating to 4 suppliers across all regions with keeping 2 sources in each region. An assistant drafts the strategy from these inputs. The category manager decides which suppliers to keep, when to go to market and how to negotiate.</p>
+    <div class="jag-cta">
+      <div class="jag-cta-body">
+        <p class="jag-cta-head">14 steps to the indirect category strategy of your dreams</p>
+        <p class="jag-cta-desc">A Jaggaer checklist on preparing the groundwork, defining category roles, building the team, designing a sourcing framework and measuring success.</p>
+      </div>
+      <a href="https://www.jaggaer.com/download/checklist/indirect-category-strategy-steps" class="jag-cta-btn">Download the Checklist</a>
+    </div>
+    <hr class="section-divider">
+    <h2 id="s4">Where AI fits in the category management process</h2>
+    <p>Each stage of the <a href="https://www.jaggaer.com/blog/category-management-process-procurement">category management process</a> gains something different from AI. The table follows the stages in that post. People keep the final call at every stage.</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <caption class="visually-hidden">Where AI helps in each stage of the category management process</caption>
+        <thead><tr><th>Process stage</th><th>Where AI helps</th><th>What people decide</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1. Initiate and prepare</strong></td><td>Spend classification and a first category profile</td><td>Scope, team and goals</td></tr>
+          <tr><td><strong>2. Identify and prioritize opportunities</strong></td><td>Market scans, price forecasts and supplier risk scores</td><td>Which opportunities to pursue first</td></tr>
+          <tr><td><strong>3. Prepare and present the category strategy</strong></td><td>Scenarios and a first strategy draft</td><td>Levers, acceptable risk and approval</td></tr>
+          <tr><td><strong>4. Implement the strategy</strong></td><td>Supplier shortlists and bid analysis</td><td>Supplier choice and final terms</td></tr>
+          <tr><td><strong>5. Maintain</strong></td><td>Performance summaries and alerts on compliance and delivery</td><td>How to resolve issues with suppliers</td></tr>
+          <tr><td><strong>6. Improve and enhance</strong></td><td>New market signals and refresh prompts</td><td>When to change the strategy</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub-question" id="s4-strat">AI and category management strategy</h3>
+    <p>AI makes strategy analysis faster, but it does not choose the strategy. A sound <a href="https://www.jaggaer.com/blog/category-management-strategy-golden-rules">category management strategy</a> still starts with alignment to business goals. AI then helps populate established <a href="https://www.jaggaer.com/blog/category-management-strategy-frameworks">category management strategy frameworks</a>, such as Kraljic, SWOT and Porter’s Five Forces, with current data.</p>
+    <div class="jag-cta">
+      <div class="jag-cta-body">
+        <p class="jag-cta-head">Your guide to a successful category strategy implementation</p>
+        <p class="jag-cta-desc">A Jaggaer checklist with the guardrails that move a category strategy off paper and into execution.</p>
+      </div>
+      <a href="https://www.jaggaer.com/download/checklist/implementing-category-strategy" class="jag-cta-btn">Download the Checklist</a>
+    </div>
+    <hr class="section-divider">
+    <h2 id="s5">Artificial intelligence category management: Where people decide</h2>
+    <p><strong>AI should prepare decisions, and people should make them.</strong> Category decisions involve trade-offs between cost, risk, quality and supplier relationships that a model cannot fully weigh. Someone must also be accountable for each outcome.</p>
+    <p><strong><a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers" target="_blank" rel="noopener">Gartner’s December 2026 CPO survey</a> found that only 18% of procurement organizations have fully defined when AI can act alone</strong> and when a person must approve. That was the lowest of the 7 readiness changes Gartner surveyed. The survey covered 213 procurement executives at organizations with at least $500 million in revenue, in March and April 2026. Teams should write these rules before they scale AI agents.</p>
+    <p>Roles are changing too. <strong><a href="https://www.gartner.com/en/newsroom/press-releases/2026-10-08-gartner-survey-shows-chief-procurement-officers-stalling-on-needed-ai-role-redesign" target="_blank" rel="noopener">Gartner’s October 2026 research</a> found that 63% of senior procurement leaders expect AI to significantly improve performance over the next 3 years.</strong> In a separate Gartner survey, only 25% of procurement leaders had redesigned jobs and roles because of AI. For category managers, the shift is away from data preparation and toward judgment, negotiation and stakeholder work.</p>
+    <h3 class="sub-question" id="s5-rules">Rules to set before AI acts</h3>
+    <ul class="article-list">
+      <li><strong>Approval thresholds.</strong> Which actions AI may take alone, and above which spend or risk level a person must approve.</li>
+      <li><strong>Explainable outputs.</strong> Every recommendation shows the data and assumptions behind it.</li>
+      <li><strong>Audit trail.</strong> A record of what AI suggested, who approved it and why.</li>
+      <li><strong>Data access.</strong> Clear limits on which internal and supplier data each AI use case may read.</li>
+      <li><strong>Human review of supplier-facing content.</strong> No AI draft goes to a supplier without a person checking it.</li>
+    </ul>
+    <hr class="section-divider">
+    <h2 id="s6">What data does AI category management need?</h2>
+    <p><strong>AI needs complete, current and consistently classified data from inside and outside the business.</strong> The core inputs are:</p>
+    <ul class="article-list">
+      <li><strong>Spend data.</strong> Invoice and purchase order lines mapped to one category taxonomy.</li>
+      <li><strong>Supplier data.</strong> Master records, performance scores and risk assessments.</li>
+      <li><strong>Contract data.</strong> Prices, terms, volumes and renewal dates.</li>
+      <li><strong>Demand data.</strong> Forecasts, production plans or bills of materials.</li>
+      <li><strong>Market data.</strong> Commodity and producer price indices, exchange rates and supplier news.</li>
+    </ul>
+    <p>Data readiness decides how much value AI returns. <strong>The same <a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers" target="_blank" rel="noopener">Gartner CPO survey</a> found that AI readiness accounts for 65% of the difference in the value procurement organizations capture from AI.</strong> Highly ready organizations were nearly 3 times as likely to get high value, at 36% against 13%.</p>
+    <hr class="section-divider">
+    <h2 id="faq">Frequently asked questions</h2>
+    <details class="faq-item">
+      <summary>What is AI category management? <span class="faq-icon" aria-hidden="true">+</span></summary>
+      <div class="faq-body">It is category management in which AI models do the data-heavy work, such as reading invoice lines and scanning supplier news. For example, a category manager can ask which suppliers drove last quarter’s price rises and get an answer drawn from the spend data. People still own the strategy and its approval.</div>
+    </details>
+    <details class="faq-item">
+      <summary>How is AI used in category management? <span class="faq-icon" aria-hidden="true">+</span></summary>
+      <div class="faq-body">Teams use AI in category management to classify spend, forecast demand and prices, monitor supplier risk and model scenarios. For example, a model can flag that a key supplier’s deliveries are slipping, so the category manager can line up a backup source before stock runs short.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Can AI replace a category manager? <span class="faq-icon" aria-hidden="true">+</span></summary>
+      <div class="faq-body">No. AI can take over data preparation and first drafts, but it cannot own supplier relationships, weigh trade-offs or answer for a decision. The role shifts toward judgment, negotiation and stakeholder work, so teams should plan for that change.</div>
+    </details>
+    <details class="faq-item">
+      <summary>What data does AI category management need? <span class="faq-icon" aria-hidden="true">+</span></summary>
+      <div class="faq-body">Start with spend data. Map invoice and purchase order lines to one category taxonomy and merge duplicate supplier records, so each supplier appears once. Then add contract terms, demand plans and market price indices.</div>
+    </details>
+    <hr class="section-divider">
+    <h2 id="next">Next steps</h2>
+    <p><strong>Start with the data, then add AI one use case at a time.</strong> Classify spend first, connect supplier and contract data next and define where people must approve. Then test forecasting or strategy drafting on 1 or 2 categories before you scale.</p>
+    <div class="jag-cta">
+      <div class="jag-cta-body">
+        <p class="jag-cta-desc jag-cta-note">See how <a href="https://www.jaggaer.com/solutions/category-management">category management software</a> supports each stage of the category management process, from first analysis to strategy refresh.</p>
+      </div>
+    </div>
+
+  </article>
+
+</div>
+
+<script>
+
+const bar = document.getElementById('progress-bar');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = (h.scrollTop || document.body.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+  bar.style.width = pct + '%';
+}, { passive: true });
+
+const sections = document.querySelectorAll('article h2[id]');
+const links = document.querySelectorAll('.toc-link');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const id = e.target.id;
+      links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
+    }
+  });
+}, { rootMargin: '-15% 0px -70% 0px' });
+sections.forEach(s => obs.observe(s));
+</script>
+
+</body>
+</html>
