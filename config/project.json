@@ -5449,7 +5449,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-30T06:58:30.496Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "AI Category Management: 7 Use Cases for Procurement Teams",
+                "meta_description": "See 7 ways AI helps category managers forecast demand, model scenarios, track supplier risk and draft strategy, and where people decide",
+                "slug": "blog-ai-powered-category-management",
+                "updated_at": "2026-12-30T06:59:12.595Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-g8nrjy",
