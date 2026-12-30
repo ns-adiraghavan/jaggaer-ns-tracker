@@ -5406,11 +5406,11 @@
               "title": "AI Category Management: 7 Use Cases for Procurement Teams",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "ai category management",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -5419,10 +5419,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-17T12:08:16.646Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-30T06:58:30.497Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-23T10:01:40.814Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-30T06:58:30.496Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_AI_Powered_Category_Management_Refresh.pdf",
@@ -5439,7 +5444,12 @@
               ],
               "brief_last_updated": "2026-12-23T10:01:40.814Z",
               "review_owner": "m-14bwv",
-              "secondary_keyword": ""
+              "secondary_keyword": "",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-30T06:58:30.496Z",
+              "last_upload_by": "orlagh"
             },
             {
               "id": "piece-g8nrjy",
