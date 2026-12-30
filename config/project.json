@@ -5835,7 +5835,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-30T06:27:46.105Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Spend Analysis KPIs: 10 Metrics to Report (With Formulas)",
+                "meta_description": "The 10 spend analysis KPIs to report, each with a formula and the mistakes that skew it, from \nspend under management to PPV.",
+                "slug": "blog-top-ten-key-performance-indicators-for-successful-spend-analysis",
+                "updated_at": "2026-12-30T06:28:33.414Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-0qxfyf",
