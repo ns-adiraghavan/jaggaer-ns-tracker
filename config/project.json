@@ -5964,11 +5964,11 @@
               "title": "Category Strategy Implementation: Golden Rules and a Checklist",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "not-started",
+              "status": "ed-review",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
-              "revision_count": 0,
+              "revision_count": 1,
               "primary_keyword": "category strategy implementation",
               "geography": "all",
               "created_via": "briefs-tab",
@@ -5977,10 +5977,15 @@
                   "stage": "not-started",
                   "ts": "2026-12-24T13:11:46.494Z",
                   "by": "m-14bwv"
+                },
+                {
+                  "stage": "ed-review",
+                  "ts": "2026-12-31T09:28:29.392Z",
+                  "by": "orlagh"
                 }
               ],
-              "last_updated": "2026-12-24T13:11:50.260Z",
-              "last_updated_by": "m-14bwv",
+              "last_updated": "2026-12-31T09:28:29.392Z",
+              "last_updated_by": "orlagh",
               "brief_files": [
                 {
                   "filename": "JAGGAER_SEO_Brief_Category_Strategy_Implementation_Refresh.pdf",
@@ -5989,7 +5994,12 @@
                   "uploaded_at": "2026-12-24T13:11:50.260Z"
                 }
               ],
-              "brief_last_updated": "2026-12-24T13:11:50.260Z"
+              "brief_last_updated": "2026-12-24T13:11:50.260Z",
+              "deliverable_ext": "html",
+              "return_to_stage": null,
+              "revisions_from": null,
+              "last_upload": "2026-12-31T09:28:29.392Z",
+              "last_upload_by": "orlagh"
             },
             {
               "id": "piece-swc83c",
