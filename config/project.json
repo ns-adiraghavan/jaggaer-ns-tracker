@@ -5820,7 +5820,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-31T07:55:43.139Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Source to Settle Software: What It Is vs Source to Pay",
+                "meta_description": "What is source to settle software? See what it covers from sourcing to final payment, its five\nstages and how it compares with source to pay",
+                "slug": "blog-source-to-settle-software",
+                "updated_at": "2026-12-31T07:57:23.328Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-y51z4k",
