@@ -5901,7 +5901,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-31T06:28:57.033Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "AI in Spend Analytics: 7 Use Cases and How to Test the Results",
+                "meta_description": "How AI in spend analytics classifies and cleans spend data, finds unmanaged spend and 7 checks to test the results before you trust them",
+                "slug": "blog-ai-spend-management-reducing-unmanaged-spend",
+                "updated_at": "2026-12-31T06:29:36.608Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-824j2z",
