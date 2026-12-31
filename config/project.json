@@ -4938,7 +4938,7 @@
               "title": "Direct Spend: What It Is, Categories and How to Manage It",
               "format": "Ad-Hoc Article",
               "assignee": "m-14bwv",
-              "status": "approved",
+              "status": "live",
               "content_type": "ad-hoc",
               "phase": 3,
               "schedule_month": "p3-month-1",
@@ -4971,6 +4971,11 @@
                   "stage": "approved",
                   "ts": "2026-12-29T10:00:18.619Z",
                   "by": "m-72umx"
+                },
+                {
+                  "stage": "live",
+                  "ts": "2026-12-31T11:00:13.230Z",
+                  "by": "m-14bwv"
                 }
               ],
               "last_updated": "2026-12-29T10:00:18.619Z",
@@ -4995,6 +5000,13 @@
                 "slug": "blog-direct-spend",
                 "updated_at": "2026-12-22T11:16:24.300Z",
                 "updated_by": "orlagh"
+              },
+              "publishing": {
+                "published_by": "Prashanth ",
+                "launch_date": "2026-12-31",
+                "live_url": "https://www.jaggaer.com/blog/direct-spend",
+                "performance_data": "",
+                "updated_at": "2026-12-31T11:00:13.230Z"
               }
             },
             {
