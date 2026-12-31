@@ -5999,7 +5999,14 @@
               "return_to_stage": null,
               "revisions_from": null,
               "last_upload": "2026-12-31T09:28:29.392Z",
-              "last_upload_by": "orlagh"
+              "last_upload_by": "orlagh",
+              "seo": {
+                "meta_title": "Category Strategy Implementation: Golden Rules and a Checklist",
+                "meta_description": "How to turn a category strategy into results: the golden rules, who owns what, milestones to set and a checklist to track progress",
+                "slug": "blog-category-management-strategy-golden-rules",
+                "updated_at": "2026-12-31T09:29:13.418Z",
+                "updated_by": "orlagh"
+              }
             },
             {
               "id": "piece-swc83c",
