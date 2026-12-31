@@ -1,0 +1,387 @@
+<!-- uploaded by orlagh at 2026-12-31T06:28:54.795Z -->
+<!-- piece: AI in Spend Analytics: 7 Use Cases and How to Test the Results -->
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI in Spend Analytics: 7 Use Cases and How to Test the Results</title>
+<meta name="description" content="How AI in spend analytics classifies and cleans spend data, finds unmanaged spend and 7 checks to test the results before you trust them.">
+<link rel="canonical" href="https://www.jaggaer.com/blog/ai-spend-management-reducing-unmanaged-spend">
+<meta property="og:title" content="AI in Spend Analytics: 7 Use Cases and How to Test the Results">
+<meta property="og:description" content="How AI in spend analytics classifies and cleans spend data, finds unmanaged spend and 7 checks to test the results before you trust them.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.jaggaer.com/blog/ai-spend-management-reducing-unmanaged-spend">
+<meta property="og:site_name" content="Jaggaer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI in Spend Analytics: 7 Use Cases and How to Test the Results">
+<meta name="twitter:description" content="How AI in spend analytics classifies and cleans spend data, finds unmanaged spend and 7 checks to test the results before you trust them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Plus+Jakarta+Sans:wght@500..800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "AI in Spend Analytics: 7 Use Cases and How to Test the Results", "description": "How AI in spend analytics classifies and cleans spend data, finds unmanaged spend and 7 checks to test the results before you trust them.", "datePublished": "2025-11-13", "dateModified": "2026-12-30", "inLanguage": "en-US", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.jaggaer.com/blog/ai-spend-management-reducing-unmanaged-spend"}, "author": {"@type": "Person", "name": "Visnja Radosavljevic"}, "publisher": {"@type": "Organization", "name": "Jaggaer", "url": "https://www.jaggaer.com"}}
+</script>
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How accurate is AI spend classification?", "acceptedAnswer": {"@type": "Answer", "text": "Ask any vendor how its accuracy figure was measured: by line count or by spend value, and on whose data. A figure from another company's data says little about yours, so ask for a test on a sample of your own lines."}}, {"@type": "Question", "name": "What data does AI spend analytics need?", "acceptedAnswer": {"@type": "Answer", "text": "The full list is in the data section above. If you can connect only 1 source first, choose accounts payable, because every paid invoice passes through it, including purchases made without a purchase order."}}, {"@type": "Question", "name": "Does AI spend analytics replace spend analysts?", "acceptedAnswer": {"@type": "Answer", "text": "No, but the role shifts from preparing data to judging it. Analysts spend less time on manual mapping and more time on taxonomy changes, supplier conversations and explaining findings to budget holders."}}, {"@type": "Question", "name": "Who should own AI spend analytics?", "acceptedAnswer": {"@type": "Answer", "text": "Procurement usually owns the taxonomy and the analysis, while finance owns the ledger data and reconciliation. Name 1 owner for data quality, so corrections reach the model and errors do not return."}}]}
+</script>
+
+<style>
+:root {
+  --color-ink:         #0B0D12;
+  --color-ink-2:       #3a3f4a;
+  --color-ink-3:       #6a7180;
+  --color-red:         #D22428;
+  --color-grey:        #3F434F;
+  --color-border:      #dce0e8;
+  --color-cream:       #eef0f3;
+  --color-light-grey:  #dce0e8;
+  --color-light-blue:  #E9EFF4;
+  --color-white:       #ffffff;
+  --color-teal:        #4D8194;
+  --color-navy:        #1B3A5C;
+  --jai-a:             #5300CE;
+  --purple-tint:       #EAE2F8;
+  --purple-tint-2:     #E0D4F4;
+  --purple-soft:       #D4C4F0;
+  --purple-tint-3:     #F6F2FC;
+  --jai-b:             #E22B83;
+  --jai-gradient:      linear-gradient(90deg, #5300CE 0%, #E22B83 100%);
+  --font-base:         Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display:      'Plus Jakarta Sans', var(--font-base);
+  --font-size-xs:      0.8125rem;
+  --font-size-sm:      0.8125rem;
+  --font-size-base:    1rem;
+  --font-size-lg:      1rem;
+  --font-size-h5:      clamp(1rem, 0.95rem + 0.23vw, 1.13rem);
+  --font-size-h4:      clamp(1.2rem, 1.13rem + 0.38vw, 1.41rem);
+  --font-size-h3:      clamp(1.44rem, 1.32rem + 0.58vw, 1.76rem);
+  --font-size-h2:      clamp(1.73rem, 1.56rem + 0.85vw, 2.2rem);
+  --font-size-h1:      clamp(2rem, calc(1.72rem + 1.05vw), 2.25rem);
+  --font-weight-heading: 600;
+  --line-height-base:  1.7;
+  --line-height-heading: 1.15;
+  --space-2xs: 0.44rem;
+  --space-xs:  0.67rem;
+  --space-s:   clamp(0.75rem, 0.68rem + 0.37vw, 1rem);
+  --space-m:   clamp(1rem, 0.85rem + 0.74vw, 1.5rem);
+  --space-l:   clamp(1.5rem, 1.28rem + 1.11vw, 2.25rem);
+  --space-xl:  clamp(2rem, 1.59rem + 2.04vw, 3.38rem);
+  --space-2xl: clamp(3rem, 2.39rem + 3.05vw, 5.06rem);
+  --border-radius: 1rem;
+  --border-radius-sm: 0.5rem;
+  --border-color: #dce0e8;
+  --border: 1px solid var(--border-color);
+  interpolate-size: allow-keywords;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-base);font-size:var(--font-size-base);line-height:var(--line-height-base);color:var(--color-ink-2);background:var(--color-white);-webkit-font-smoothing:antialiased;}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-display);font-weight:var(--font-weight-heading);line-height:var(--line-height-heading);color:var(--color-ink);letter-spacing:-0.01em;}
+h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;}
+h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;}
+p{color:var(--color-ink-2);line-height:var(--line-height-base);margin-bottom:var(--space-m);font-size:var(--font-size-base);}
+p:last-child{margin-bottom:0;}
+a{color:var(--color-teal);text-decoration:none;border-bottom:1px solid #4D819440;transition:color .2s,border-color .2s;font-weight:400;}
+a:hover{color:var(--color-navy);border-bottom-color:var(--color-navy);}
+ul,ol{padding-left:1.25rem;margin-bottom:var(--space-m);}
+ul li,ol li{color:var(--color-ink-2);font-size:var(--font-size-base);line-height:1.65;margin-bottom:.3rem;}
+strong{color:var(--color-ink-3);font-weight:700;}
+.section-divider{border:none;border-top:var(--border);margin:var(--space-l) 0 0;}
+
+/* Article Header */
+.article-header{padding-top:var(--space-l);margin-bottom:var(--space-m);}
+.article-header-inner{max-width:980px;}
+.article-tags{display:flex;gap:.5rem;margin-bottom:var(--space-m);flex-wrap:wrap;}
+.tag-pill{display:inline-flex;align-items:center;font-family:var(--font-display);font-size:0.8125rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--color-navy);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:999px;padding:.4rem .9rem;}
+.article-header h1{font-size:var(--font-size-h1);font-weight:700;letter-spacing:-0.02em;line-height:var(--line-height-heading);color:var(--color-ink);max-width:980px;}
+.article-meta{display:flex;align-items:center;gap:var(--space-m);margin-top:var(--space-s);padding:.3rem var(--space-m);background:var(--purple-tint);border:1px solid var(--purple-soft);border-radius:var(--border-radius-sm);flex-wrap:wrap;}
+.meta-item{display:flex;align-items:center;gap:var(--space-2xs);font-size:0.8125rem;color:var(--color-ink-2);font-weight:400;}
+.meta-sep{color:var(--color-light-grey);font-size:1rem;line-height:1;}
+
+/* Page Layout */
+.page-wrapper{display:flex;align-items:flex-start;max-width:1480px;margin:0 auto;padding:0 var(--space-m) 0 0;gap:0;}
+
+/* TOC Sidebar */
+.toc-sidebar{width:230px;flex-shrink:0;position:sticky;top:30px;max-height:calc(100vh - 60px);overflow-y:auto;padding:0 var(--space-s) var(--space-l) var(--space-m);scrollbar-width:thin;}
+.toc-sidebar::-webkit-scrollbar{width:3px;}
+.toc-sidebar::-webkit-scrollbar-thumb{background:var(--border-color);}
+.toc-head{background:var(--purple-tint-2);padding:var(--space-xs) var(--space-m);margin-bottom:4px;border-radius:var(--border-radius-sm) var(--border-radius-sm) 0 0;}
+.toc-head-lbl{font-family:var(--font-display);font-size:0.8125rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--jai-a);display:block;}
+.toc-nav{display:flex;flex-direction:column;background:var(--purple-tint-3);border:1px solid var(--purple-soft);border-top:none;border-radius:0 0 var(--border-radius-sm) var(--border-radius-sm);}
+.toc-link{display:block;padding:var(--space-xs) var(--space-m);font-size:0.8125rem;font-weight:400;color:var(--color-ink-3);text-decoration:none;line-height:1.4;border:none;border-bottom:1px solid var(--purple-soft);transition:color .2s,background .2s;}
+.toc-link:last-child{border-bottom:none;}
+.toc-link:hover{color:var(--jai-a);background:var(--purple-tint);}
+.toc-link.active{color:var(--jai-a);font-weight:600;background:var(--purple-tint);border-left:2px solid var(--jai-a);}
+
+/* Article Body */
+article{flex:1;min-width:0;max-width:980px;padding:0 0 var(--space-2xl) var(--space-l);}
+article h2{font-size:var(--font-size-h2);font-weight:600;letter-spacing:-0.015em;color:var(--color-ink);margin:var(--space-l) 0 var(--space-m);line-height:var(--line-height-heading);padding-bottom:var(--space-s);border-bottom:var(--border);}
+article h3{font-family:var(--font-display);font-size:var(--font-size-sm);font-weight:600;color:var(--color-ink);margin:var(--space-l) 0 var(--space-s);line-height:var(--line-height-heading);text-transform:uppercase;letter-spacing:.08em;}
+article h3.sub-question{font-size:var(--font-size-h4);text-transform:none;letter-spacing:-0.01em;font-weight:700;border-bottom:none;padding-bottom:0;}
+
+/* Comparison / data tables */
+.table-wrap{overflow-x:auto;margin:var(--space-m) 0 var(--space-l);border:var(--border);border-radius:var(--border-radius-sm);}
+.data-table{width:100%;border-collapse:collapse;font-size:var(--font-size-base);min-width:520px;}
+.data-table th{background:var(--purple-tint-2);color:var(--color-navy);font-family:var(--font-display);font-weight:700;font-size:0.8125rem;text-transform:uppercase;letter-spacing:.04em;text-align:left;padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--purple-soft);}
+.data-table td{padding:var(--space-s) var(--space-m);border-bottom:1px solid var(--border-color);vertical-align:top;color:var(--color-ink-2);}
+.data-table tr:last-child td{border-bottom:none;}
+.data-table tr:nth-child(even) td{background:var(--color-cream);}
+.data-table td strong,.data-table th strong{color:var(--color-ink);}
+
+/* CTA block */
+.jag-cta{display:flex;align-items:center;justify-content:space-between;gap:var(--space-l);border:1.5px solid var(--color-red);border-radius:14px;background:var(--color-white);padding:var(--space-m) var(--space-l);margin:var(--space-l) 0;transition:box-shadow .2s;flex-wrap:wrap;}
+.jag-cta:hover{box-shadow:0 6px 20px rgba(210,36,40,.1);}
+.jag-cta-body{flex:1;min-width:0;}
+.jag-cta-head{font-size:var(--font-size-base);font-weight:700;color:var(--color-ink);margin:0 0 .3rem;line-height:1.4;}
+.jag-cta-desc{font-size:var(--font-size-base);color:var(--color-ink-3);margin:0;line-height:1.55;}
+.jag-cta-btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-base);font-size:var(--font-size-base);font-weight:700;color:#fff;background:var(--color-red);padding:.65rem 1.4rem;text-decoration:none;border:none;white-space:nowrap;text-align:center;line-height:1.4;flex-shrink:0;border-radius:8px;transition:background .2s;}
+.jag-cta-btn:hover{background:var(--color-grey);color:#fff;border-bottom:none;}
+@media(max-width:580px){.jag-cta{flex-direction:column;align-items:flex-start;}.jag-cta-btn{align-self:stretch;text-align:center;}}
+
+/* FAQ */
+.faq-item{border:var(--border);border-radius:var(--border-radius-sm);margin-bottom:3px;overflow:hidden;}
+.faq-item summary{display:flex;justify-content:space-between;align-items:center;padding:var(--space-s) var(--space-m);font-weight:600;color:var(--color-ink);cursor:pointer;font-size:var(--font-size-base);list-style:none;gap:var(--space-m);background:var(--color-white);transition:background .15s;}
+.faq-item summary:hover{background:var(--color-cream);}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-icon{font-size:1.1rem;color:var(--color-teal);flex-shrink:0;line-height:1;}
+.faq-body{padding:var(--space-s) var(--space-m) var(--space-m);font-size:var(--font-size-base);color:var(--color-ink-2);line-height:1.65;border-top:var(--border);background:var(--color-white);}
+
+/* Responsive */
+@media(max-width:1060px){.toc-sidebar{display:none;}.page-wrapper{padding:0;max-width:100%;}article{max-width:760px;margin:0 auto;padding:var(--space-xl) var(--space-l) var(--space-2xl);}}
+@media(max-width:768px){.article-header{padding:var(--space-l) var(--space-l) 0;}.article-header h1{font-size:clamp(1.75rem,5vw,2.4rem);}article{padding:var(--space-l) var(--space-m) var(--space-2xl);}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}}
+
+.summary-box{background:var(--color-light-blue);border:none;border-left:3px solid var(--color-teal);border-radius:var(--border-radius-sm);padding:var(--space-m) var(--space-l);margin:0 0 var(--space-m);}
+.summary-label{display:block;font-family:var(--font-display);font-size:0.8125rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--color-navy);margin-bottom:var(--space-2xs);}
+.summary-box p{margin:0;color:var(--color-ink);font-size:1.0625rem;}
+.summary-box strong{color:#0B0D12;}
+.chapter-box ul{margin:0;}
+.chapter-box li{margin-bottom:.3rem;color:var(--color-ink-2);}
+
+/* Additions for this article */
+.article-list{margin:var(--space-m) 0 var(--space-l);}
+.article-list li{margin-bottom:.6rem;}
+
+/* Additions for this article */
+article strong{color:#0B0D12;}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+.data-table th:first-child,.data-table td:first-child{min-width:10rem;}
+.jag-cta-btn{white-space:normal;max-width:100%;}
+</style>
+
+</head>
+<body>
+
+<div id="progress-bar" style="position:fixed;top:0;left:0;width:0%;height:3px;background:var(--color-red);z-index:1000;"></div>
+
+<div class="page-wrapper">
+
+  <aside class="toc-sidebar" aria-label="Table of Contents">
+    <div class="toc-head"><span class="toc-head-lbl">Contents</span></div>
+    <nav class="toc-nav" aria-label="Article sections">
+      <a class="toc-link" href="#s1">What is AI in spend analytics?</a>
+      <a class="toc-link" href="#s2">How is AI used in spend analytics?</a>
+      <a class="toc-link" href="#s3">Spend categorization: how AI classifies spend</a>
+      <a class="toc-link" href="#s4">How AI helps reduce unmanaged spend</a>
+      <a class="toc-link" href="#s5">What data does AI spend analytics need?</a>
+      <a class="toc-link" href="#s6">How to test the results</a>
+      <a class="toc-link" href="#s7">How to implement AI in spend management</a>
+      <a class="toc-link" href="#s8">Future trends: agentic AI and its limits</a>
+      <a class="toc-link" href="#faq">Frequently asked questions</a>
+      <a class="toc-link" href="#next">Next steps</a>
+    </nav>
+  </aside>
+
+  <article>
+
+    <header class="article-header">
+      <div class="article-header-inner">
+        <div class="article-tags">
+          <span class="tag-pill">Spend Analytics</span>
+          <span class="tag-pill">AI in Procurement</span>
+        </div>
+        <h1>AI in Spend Analytics: 7 Use Cases and How to Test the Results</h1>
+        <div class="article-meta">
+          <span class="meta-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 8 min read</span>
+          <span class="meta-sep" aria-hidden="true">|</span>
+          <span class="meta-item">Published: <time datetime="2026-12">December 2026</time></span>
+          <span class="meta-sep" aria-hidden="true">|</span>
+          <span class="meta-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> By Visnja Radosavljevic</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="summary-box">
+      <span class="summary-label">Summary</span>
+      <p>AI in spend analytics uses machine learning and generative AI to classify spend, clean supplier data, flag unmanaged spend and suggest savings. It speeds up the work of turning raw purchasing data into analysis. Teams should still test every result for accuracy and coverage before they act on it.</p>
+    </div>
+    <p>Artificial intelligence in spend analytics changes how procurement teams prepare and read their spend data. This post explains 7 ways teams use AI in spend analytics, the data it needs and 7 checks to run before you trust the output. It also covers how AI in spend management helps bring unmanaged spend back under control. For wider context, see our page on <a href="https://www.jaggaer.com/need/ai-in-procurement">AI in procurement</a>.</p>
+    <p>One note on terms. "AI spend analysis" can mean analyzing purchasing data with AI or tracking how much a company spends on AI. This post covers the first meaning.</p>
+    <div class="summary-box chapter-box">
+      <span class="summary-label">This guide covers:</span>
+      <ul>
+        <li>What AI in spend analytics is, and how the models learn</li>
+        <li>7 use cases, from spend classification to unmanaged spend detection</li>
+        <li>The data AI needs, and 7 checks to test its results</li>
+        <li>How to roll out AI in stages, and where agentic AI fits</li>
+      </ul>
+    </div>
+    <hr class="section-divider">
+    <h2 id="s1">What is AI in spend analytics?</h2>
+    <p><strong>AI in spend analytics is the use of AI models to collect, clean, classify and analyze purchasing data.</strong> The models map each invoice or order line to a category, merge duplicate suppliers and flag patterns that people might miss. Analysts then review the output and act on it. For the basics of the discipline, read <a href="https://www.jaggaer.com/blog/what-is-spend-analysis">what is spend analysis</a>.</p>
+    <h3 class="sub-question" id="s1-ml">Spend analytics AI and ML: how machine learning classifies spend</h3>
+    <p>Classic spend analysis relies on fixed rules, such as sending every line that mentions laptops to IT hardware. Machine learning learns from lines that people have already classified and applies those patterns to new data. It handles vague descriptions, new suppliers and spelling variants better than rules alone.</p>
+    <p>Generative AI adds a language layer. It can read free-text descriptions, explain why a line landed in a category and answer plain-language questions about spend. Most teams combine rules, machine learning and human review rather than relying on one method.</p>
+    <div class="jag-cta">
+      <div class="jag-cta-body">
+        <p class="jag-cta-head">How to conduct a spend analysis in 7 steps</p>
+        <p class="jag-cta-desc">A Jaggaer checklist that walks through each step of a spend analysis, from identifying data sources to repeating the cycle.</p>
+      </div>
+      <a href="https://www.jaggaer.com/download/checklist/spend-analysis-steps" class="jag-cta-btn">Download the Checklist</a>
+    </div>
+    <hr class="section-divider">
+    <h2 id="s2">How is AI used in spend analytics?</h2>
+    <p><strong>AI is used in spend analytics for 7 main tasks, grouped here by what they deliver: clean data, control and intelligence.</strong> The first 2 matter most, because every later use case depends on them.</p>
+    <h3 class="sub-question" id="s2-data">AI spend analytics use cases for clean data</h3>
+    <p><strong>1. Spend classification.</strong> Models assign each line to a category in your taxonomy, even when the description is short or unclear. The section on spend categorization below covers this in detail.</p>
+    <p><strong>2. Data cleansing and supplier normalization.</strong> AI merges spelling variants and links subsidiaries to parent companies, so 1 supplier appears once. This step often changes the supplier count, the spend per supplier and the leverage a buyer has.</p>
+    <h3 class="sub-question" id="s2-control">AI spend analysis of purchasing data for control</h3>
+    <p><strong>3. Unmanaged spend detection.</strong> Models compare purchases with contracts, catalogs and preferred supplier lists. They flag off-contract buying, non-preferred suppliers and orders split to stay under approval limits.</p>
+    <p><strong>4. Anomaly and duplicate detection.</strong> AI spots unusual prices, sudden volume jumps and possible duplicate invoices. Each flag goes to a person for review before any action.</p>
+    <h3 class="sub-question" id="s2-intel">AI-powered spend intelligence: forecasts and recommendations</h3>
+    <p><strong>5. Demand and price forecasting.</strong> Models combine past volumes with commodity indices to project future needs and prices. Buyers can then time sourcing events and budget with more confidence.</p>
+    <p><strong>6. Savings recommendations.</strong> AI ranks opportunities such as supplier consolidation, contract renewals and price harmonization. It also feeds <a href="https://www.jaggaer.com/blog/ai-powered-category-management">AI category management</a>, where category and contract decisions are made.</p>
+    <p><strong>7. Natural-language questions and reporting.</strong> Analysts can ask, "Which suppliers drove the rise in packaging spend last quarter?" and get an answer from the data. Summaries help leaders read spend trends without building reports.</p>
+    <hr class="section-divider">
+    <h2 id="s3">Spend categorization: how AI classifies spend</h2>
+    <p><strong>Spend categorization maps every purchase line to a category in a shared taxonomy.</strong> Some teams use a public standard such as UNSPSC, while others build their own taxonomy around how they buy. The taxonomy should be stable before AI starts, because each change forces a reclassification.</p>
+    <p>A typical AI workflow has 4 steps:</p>
+    <ol class="article-list">
+      <li><strong>Train.</strong> The model learns from lines that experts have already classified.</li>
+      <li><strong>Classify.</strong> It assigns each new line a category and a confidence score.</li>
+      <li><strong>Review.</strong> People check low-confidence lines and correct errors.</li>
+      <li><strong>Retrain.</strong> Corrections feed back into the model, so accuracy improves over time.</li>
+    </ol>
+    <p>Confidence scores matter most. They let a team review the uncertain lines instead of checking everything by hand.</p>
+    <hr class="section-divider">
+    <h2 id="s4">How AI helps reduce unmanaged spend</h2>
+    <p><strong>Unmanaged spend is any purchase made outside agreed contracts, catalogs or procurement processes.</strong> It includes maverick buying, tail spend and purchases with no purchase order. It weakens negotiated prices, hides risk and makes budgets harder to control. Reducing it is a core goal of <a href="https://www.jaggaer.com/solutions/spend-management">spend management</a>.</p>
+    <p><strong>Deloitte’s <a href="https://www.deloitte.com/us/en/services/consulting/articles/digital-procurement-transformation-tmt" target="_blank" rel="noopener">analysis of procurement in technology, media and telecom</a> puts the cross-industry figure at 81%.</strong> For TMT teams the page states: "83% have at least half of spend under formal management, slightly ahead of the 81% overall average." The measure covers formal management, not AI use. Even so, up to half of spend can still sit outside formal control, and that is the spend AI helps find.</p>
+    <p>AI helps in 3 ways. It finds unmanaged spend by matching invoices to contracts and catalogs. It explains the cause, such as a missing contract or a hard-to-use catalog. It then tracks whether the fix worked, month by month.</p>
+    <hr class="section-divider">
+    <h2 id="s5">What data does AI spend analytics need?</h2>
+    <p><strong>AI spend analytics needs complete transaction data plus the reference data that gives it meaning.</strong> The core inputs are:</p>
+    <ul class="article-list">
+      <li><strong>Accounts payable and invoice lines.</strong> Supplier, amount, date, description and cost center.</li>
+      <li><strong>Purchase orders.</strong> Requested items, prices, quantities and approvers.</li>
+      <li><strong>Supplier master data.</strong> Legal names, parent companies, locations and identifiers.</li>
+      <li><strong>Contracts and catalogs.</strong> Agreed prices, terms and preferred suppliers.</li>
+      <li><strong>General ledger and card data.</strong> Spend that bypasses purchase orders, such as card purchases and expenses.</li>
+    </ul>
+    <p>Each source needs its own approach. Our guide to <a href="https://www.jaggaer.com/blog/spend-data-analysis-not-one-size">spend data analysis</a> explains why one method does not fit every data set.</p>
+    <h3 class="sub-question" id="s5-quality">Why artificial intelligence in spend analytics depends on data quality</h3>
+    <p>Models learn from the data they receive, so gaps and errors carry straight into the results. <strong>Gartner’s <a href="https://www.gartner.com/en/newsroom/press-releases/2025-07-30-gartner-says-generative-ai-for-procurement-has-entered-the-trough-of-disillusionment" target="_blank" rel="noopener">July 2025 Hype Cycle announcement</a> warned that fragmented and low-quality data across procurement systems can hinder accurate outputs.</strong> It placed generative AI for procurement in the trough of disillusionment.</p>
+    <hr class="section-divider">
+    <h2 id="s6">How to test the results</h2>
+    <p><strong>Test AI output before you act on it, because confident-looking numbers can still be wrong.</strong> <a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers" target="_blank" rel="noopener">Gartner’s December 2026 CPO survey</a> found that only 23% of CPOs reported very high value from AI in purchasing costs and commercial outcomes. The figure was 34% for staff productivity and speed. The survey covered 213 procurement executives at organizations with at least $500 million in revenue, in March and April 2026.</p>
+    <p>Accuracy depends on your own data and taxonomy, so set thresholds by category. Run these 7 checks:</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <caption class="visually-hidden">Seven checks to test AI spend analytics results</caption>
+        <thead><tr><th>Check</th><th>How to run it</th><th>What to look for</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1. Sample accuracy</strong></td><td>Have experts classify a random sample of lines and compare it with the AI result</td><td>Errors grouped in certain categories or suppliers</td></tr>
+          <tr><td><strong>2. Spend-weighted accuracy</strong></td><td>Measure accuracy by spend value, not only by line count</td><td>Large lines that are misclassified</td></tr>
+          <tr><td><strong>3. Coverage</strong></td><td>Measure the share of spend classified to the lowest taxonomy level</td><td>Spend left in unclassified or catch-all categories</td></tr>
+          <tr><td><strong>4. Confidence review</strong></td><td>Check low-confidence lines and a sample of high-confidence ones</td><td>High-confidence lines that are still wrong</td></tr>
+          <tr><td><strong>5. Supplier normalization</strong></td><td>Review merged suppliers and parent links</td><td>Separate companies merged in error, or duplicates left apart</td></tr>
+          <tr><td><strong>6. Ledger reconciliation</strong></td><td>Compare classified totals with accounts payable and ledger totals</td><td>Totals that do not match</td></tr>
+          <tr><td><strong>7. Drift over time</strong></td><td>Repeat the checks each quarter as suppliers and items change</td><td>Accuracy that falls on new data</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub-question" id="s6-acc">Artificial intelligence spend analysis: report accuracy and coverage together</h3>
+    <p>Accuracy shows how many classified lines are correct. Coverage shows how much spend is classified at all. A model can score well on one and badly on the other, so report both, weighted by spend. Track them alongside your other <a href="https://www.jaggaer.com/blog/top-ten-key-performance-indicators-for-successful-spend-analysis">spend analysis KPIs</a>.</p>
+    <hr class="section-divider">
+    <h2 id="s7">How to implement AI in spend management</h2>
+    <p>Roll out AI in stages, so each step proves its value before the next. These steps fit into a wider <a href="https://www.jaggaer.com/blog/what-is-spend-management-process-best-practices">spend management process</a>:</p>
+    <ol class="article-list">
+      <li><strong>Set goals.</strong> Agree on the questions spend analytics must answer and who owns them.</li>
+      <li><strong>Connect the data.</strong> Bring in invoice, order, supplier and contract data from every business unit.</li>
+      <li><strong>Fix the taxonomy.</strong> Agree on categories before classification starts.</li>
+      <li><strong>Pilot on a few categories.</strong> Start with categories that have clear data and visible savings potential.</li>
+      <li><strong>Test the results.</strong> Run the 7 checks and agree on thresholds with finance.</li>
+      <li><strong>Train the team.</strong> Show analysts how to review confidence scores and correct errors.</li>
+      <li><strong>Scale and refine.</strong> Add categories and data sources, and retest each quarter.</li>
+    </ol>
+    <div class="jag-cta">
+      <div class="jag-cta-body">
+        <p class="jag-cta-head">8 steps to get your procurement organization AI-ready</p>
+        <p class="jag-cta-desc">A Jaggaer checklist on collaboration, process automation, data integration and change management before you adopt AI.</p>
+      </div>
+      <a href="https://www.jaggaer.com/download/checklist/procurement-ai-ready-steps" class="jag-cta-btn">Download the Checklist</a>
+    </div>
+    <hr class="section-divider">
+    <h2 id="s8">Future trends: agentic AI and its limits</h2>
+    <p>The next step is agentic AI, where AI agents act on spend insights rather than only reporting them. An agent might spot an off-contract purchase, find the right contract and route a corrected order for approval. Our article on <a href="https://www.jaggaer.com/blog/agentic-ai-continuous-procurement-optimization">agentic AI procurement optimization</a> explains how these agents learn from outcomes.</p>
+    <p>Limits remain. Agents depend on the same clean data and tested classification described above. Each automated action also needs a clear approval rule and an audit trail, so people stay accountable for spend decisions.</p>
+    <hr class="section-divider">
+    <h2 id="faq">Frequently asked questions</h2>
+    <details class="faq-item">
+      <summary>How accurate is AI spend classification? <span class="faq-icon" aria-hidden="true">+</span></summary>
+      <div class="faq-body">Ask any vendor how its accuracy figure was measured: by line count or by spend value, and on whose data. A figure from another company's data says little about yours, so ask for a test on a sample of your own lines.</div>
+    </details>
+    <details class="faq-item">
+      <summary>What data does AI spend analytics need? <span class="faq-icon" aria-hidden="true">+</span></summary>
+      <div class="faq-body">The full list is in the data section above. If you can connect only 1 source first, choose accounts payable, because every paid invoice passes through it, including purchases made without a purchase order.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Does AI spend analytics replace spend analysts? <span class="faq-icon" aria-hidden="true">+</span></summary>
+      <div class="faq-body">No, but the role shifts from preparing data to judging it. Analysts spend less time on manual mapping and more time on taxonomy changes, supplier conversations and explaining findings to budget holders.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Who should own AI spend analytics? <span class="faq-icon" aria-hidden="true">+</span></summary>
+      <div class="faq-body">Procurement usually owns the taxonomy and the analysis, while finance owns the ledger data and reconciliation. Name 1 owner for data quality, so corrections reach the model and errors do not return.</div>
+    </details>
+    <hr class="section-divider">
+    <h2 id="next">Next steps</h2>
+    <p><strong>Pick 1 pilot category and prove the results before you scale.</strong> Choose a category with clear data, run the 7 checks with finance and fix what they reveal. Then add categories one at a time. To run these steps in one place, see our <a href="https://www.jaggaer.com/solutions/spend-analytics">spend analytics software</a>.</p>
+    <div class="jag-cta">
+      <div class="jag-cta-body">
+        <p class="jag-cta-head">Book a demo of Jaggaer Spend Analytics</p>
+        <p class="jag-cta-desc">See AI spend analytics in a live demo with a Jaggaer expert.</p>
+      </div>
+      <a href="https://www.jaggaer.com/book-a-demo" class="jag-cta-btn">Book a demo</a>
+    </div>
+
+  </article>
+
+</div>
+
+<script>
+
+const bar = document.getElementById('progress-bar');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = (h.scrollTop || document.body.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+  bar.style.width = pct + '%';
+}, { passive: true });
+
+const sections = document.querySelectorAll('article h2[id]');
+const links = document.querySelectorAll('.toc-link');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const id = e.target.id;
+      links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
+    }
+  });
+}, { rootMargin: '-15% 0px -70% 0px' });
+sections.forEach(s => obs.observe(s));
+</script>
+
+</body>
+</html>
